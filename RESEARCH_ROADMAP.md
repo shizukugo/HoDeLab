@@ -1,5 +1,12 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 306 (Phase AF).** Complete; AG not started. Decision matrix in [306](research/checkpoints/306-phase-af.md):
+- primary: AG-1, Severn §4 and §7;
+- secondary: AG-2, close Silaev (exact dim 35);
+- later: AG-3 (G₃₄);
+- not recommended: AG-4 (Markman Question 11.4).
+Awaiting the user.
+
 **HEURISTIC — 305 (Phase AE).** Complete; AF not started.
 Recommended next tests:
 1. A blind review of Silaev §5 on T1, then T2.

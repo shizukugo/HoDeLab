@@ -1,5 +1,12 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 306 (Phase AF).**
+1. Split eightfolds as an easier route for nonsplit Q(√−3) sixfolds: blocked. W(A × S) ⇔ W(A), and A_t × X_t is circular.
+2. Refereed routes reach ≤ 12 of 16 dimensions.
+3. Markman's Lemma 11.3 surjectivity fails on fourfold factors (χ(F,F) > 0).
+4. Orchestration deviation: subagents could not spawn subagents, so the orchestrator spawned the blind reviewer.
+5. Erratum appended to ae-run.md: the AE clock times after 13:40 were estimates.
+
 **HEURISTIC — 305 (Phase AE), failures and corrections recorded.**
 1. The AE premise that Silaev's 13 families are where "known methods fail" is not supported by the source. Silaev Thm B claims algebraicity there (unrefereed).
 2. Refereed methods do fail, at exact steps:

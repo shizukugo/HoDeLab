@@ -103,3 +103,5 @@ Final report (keep it short)
   - Updated the seven principal records: RESEARCH_STATE top line, VERIFIED_RESULTS, OPEN_PROBLEMS, FAILED_APPROACHES, ROADMAP, BIBLIOGRAPHY (12 entries) and PROOF_DEPENDENCIES (8 AE nodes; JSON valid).
   - AGENTS.md pointer set to 305, next free 306.
 - **Run ended.** AF not started. Final commit follows this entry.
+
+**Erratum (appended during Phase AF, 2026-12-19 13:41 UTC).** The clock times in the AE progress lines from "13:40 [AE.2]" onward were estimates and were not read from the system clock. `date -u` at the start of Phase AF reads 13:40 UTC, so the AE run ended before about 13:40 UTC, not at "14:35". The order of the steps and the commit hashes are correct.

@@ -1,5 +1,11 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 306 (Phase AF).** See [306](research/checkpoints/306-phase-af.md), decision matrix.
+1. Severn 2610.00246 §4 (51 Schoen suppliers, Lemma 4.3, Milne) and §7. Also the Katz rigidity and Lemma 5.2 inputs.
+2. The exact dim 35 in Silaev Prop. 6.1, and a second referee for gaps G1, G2, G5.
+3. Severn 2610.00387 G₃₄ dominance and cycles.
+4. Markman Question 11.4 and an n = 4 secant object.
+
 **UNVERIFIED-OPEN — 305 (Phase AE).** See [305](research/checkpoints/305-phase-ae.md).
 1. Blind verification of Silaev Prop. 5.1–5.3 and 6.1. His Thm B claims, unrefereed, that W is algebraic on every member of the 13 nonsplit Q(√−3) families.
 2. Algebraicity of W on split Q(√−3) Weil eightfolds A × S. By Lemma 2 this would give every nonsplit Q(√−3) sixfold. Markman's semiregularity is "special to genus 3".

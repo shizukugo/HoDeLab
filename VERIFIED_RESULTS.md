@@ -1,5 +1,12 @@
 # Result register · not a certificate of the conjecture
 
+**COMPUTED / HEURISTIC — 306 (Phase AF); nothing "verified".**
+- (HEURISTIC) A blind review of Silaev Prop. 5.1–6.1 on T1 and T2 found only repairable gaps ([review](research/reviews/af1-silaev-blind-review.md)).
+- (COMPUTED, conditional on cited lemmas) Severn's G32 ρ-factor has class [−2] and period rank 9 ([note](research/notes/af-track-a-audit.md); `af2-severn-g32.py`).
+- (COMPUTED + PROVED) χ(F,F) = 8d(dx²+y²) on the n = 4 K-secant plane locates Markman's obstruction.
+- (PROVED) W(A × S) ⇔ W(A).
+- (PROVED + COMPUTED) Cover families of split eightfolds have dimension ≤ 12 ([note](research/notes/af-track-b-eightfolds.md); `af3-eightfold-check.py`).
+
 **PROVED — 305 (Phase AE), internally checked; exact computation; reviewed adversarially (not blind); not "verified".** [ae-silaev-bottleneck.md](research/notes/ae-silaev-bottleneck.md):
 - Lemma 1: a nonsplit (3,3) hermitian form over Q(√−3) has Witt index 2. So degenerations of nonsplit Weil sixfolds have toric K-rank ≤ 2 (cf. Brosnan, preprint).
 - Lemma 2: algebraicity of W on A × S descends to A. For a nonsplit sixfold A, the product A × S is split iff det S ≡ det A.
