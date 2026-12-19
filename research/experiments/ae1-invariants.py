@@ -395,7 +395,7 @@ def main():
         print('HERMITIAN K-dim=%d det_K h=%s class=%s split=%s (Lemma 1 via s=%d gives -s, same class: %s)'
               % (kd, det, class_label(det), same_class(det, sgn), out['s'], same_class(det, -out['s'])))
         assert not same_class(det, sgn) and same_class(det, -out['s'])
-        Ksig = (sum(dj(n, a, j) for j in units(n) if j % 3 == 1), sum(dj(n, a, j) for j in units(n) if j % 3 == 2))
+        Ksig = (int(sum(dj(n, a, j) for j in units(n) if j % 3 == 1)), int(sum(dj(n, a, j) for j in units(n) if j % 3 == 2)))
         Lpairs = sorted({tuple(sorted((j, n - j))) for j in units(n)})
         print('SIGNATURE K=%s; over L=Q(zeta_%d) by conjugate pairs: %s'
               % (Ksig, n, ', '.join('{%d,%d}:(%s,%s)' % (p, q, dj(n, a, p), dj(n, a, q)) for p, q in Lpairs)))

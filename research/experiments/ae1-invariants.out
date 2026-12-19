@@ -33,7 +33,7 @@ PART order=9 dim=3 lattice_rank=6 quotient C/<sigma^9>: Z/9-cover with exponents
 PART order=18 dim=6 lattice_rank=12 quotient C/<sigma^18>: Z/18-cover with exponents (1, 4, 4, 9) (4 branch points)
 NEWPART rank=12 dim=6; polarization elementary divisors (SNF of E on the saturated new lattice): [1, 1, 1, 1, 1, 1, 2, 2, 6, 6, 6, 6]
 HERMITIAN K-dim=6 det_K h=-4608 class=-2 split=False (Lemma 1 via s=72 gives -s, same class: True)
-SIGNATURE K=(Fraction(3, 1), Fraction(3, 1)); over L=Q(zeta_18) by conjugate pairs: {1,17}:(2,0), {5,13}:(2,0), {7,11}:(1,1)
+SIGNATURE K=(3, 3); over L=Q(zeta_18) by conjugate pairs: {1,17}:(2,0), {5,13}:(2,0), {7,11}:(1,1)
 MOONEN (3.3.1): dim S(mu_n) = 2 versus N-3 = 1 (special iff equal, (3.3.2)); new part alone: sum over unit pairs d_j d_-j = 1
 AUT generic: orbifold Euler mu=11/9; 4-cone overgroups of index>=2 satisfying the necessary covering conditions: none
 DATUM_SYMMETRIES count=2 units_used=[1] moved_points=[1, 2] (permutations pi with a o pi = u a)
@@ -46,7 +46,7 @@ PART order=3 dim=1 lattice_rank=2 quotient C/<sigma^3>: Z/3-cover with exponents
 PART order=6 dim=6 lattice_rank=12 quotient C/<sigma^6>: Z/6-cover with exponents (1, 3, 3, 3, 3, 3, 4, 4) (8 branch points)
 NEWPART rank=12 dim=6; polarization elementary divisors (SNF of E on the saturated new lattice): [1, 1, 1, 1, 1, 1, 1, 1, 3, 3, 6, 6]
 HERMITIAN K-dim=6 det_K h=-1152 class=-2 split=False (Lemma 1 via s=18 gives -s, same class: True)
-SIGNATURE K=(Fraction(3, 1), Fraction(3, 1)); over L=Q(zeta_6) by conjugate pairs: {1,5}:(3,3)
+SIGNATURE K=(3, 3); over L=Q(zeta_6) by conjugate pairs: {1,5}:(3,3)
 MOONEN (3.3.1): dim S(mu_n) = 12 versus N-3 = 5 (special iff equal, (3.3.2)); new part alone: sum over unit pairs d_j d_-j = 9
 AUT generic: mu=8/3; an overgroup with the same Teichmueller dimension has >= 8 cone points, so mu' >= 2 and index <= 4/3 < 2
 DATUM_SYMMETRIES count=240 units_used=[1] moved_points=[1, 2, 3, 4, 5, 6, 7] (permutations pi with a o pi = u a)

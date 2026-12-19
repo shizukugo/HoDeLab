@@ -73,3 +73,18 @@ Final report (keep it short)
   - generic Aut Z/18 and Z/6;
   - T1 has a CM point at t = −1 with Aut ⊇ Z/36.
 - 13:30 [AE.1] Wrote 305a. Next: commit, then AE.2.
+- 13:40 [AE.2] Literature spot-checked directly:
+  - arXiv 2502.03415v2: Lemma 3.1.3, proof of Thm 1.5.1, and the §1.5 remark "semiregularity is special to genus 3";
+  - arXiv 2509.23403v2: §1.1 scope, §11.5 Step 2, §12;
+  - Silaev Zenodo 25101941 (full PDF);
+  - Brosnan arXiv 2609.14169 and Mostaed arXiv 2603.20268 (abstracts);
+  - Voisin math/0112247 (Thm 1, §3 "of Weil type").
+  The scouts' quotes for these sources match what I fetched.
+- 13:45 [AE.3, prepared for AE.2] `ae3-structure.py` → `ae3-structure.out` (0.3 s, deterministic, assertions pass):
+  - Silaev's finite steps check;
+  - collisions: T1 has none unipotent, all compact type; T2 is unipotent only for 3+3;
+  - B det 96 ≡ 2 and B′ det −8 ≡ −2, with the relation det A = −det B = det B′;
+  - Witt index 2;
+  - split eightfolds A(T2) × B′ and A_t × X_t ⊂ J(C_t).
+  `ae1-invariants.py` reprinted the signatures as integers (format only).
+- 13:50 [AE.2] Wrote 305b (failure table). Next: commit, then AE.3 write-up (305c).
