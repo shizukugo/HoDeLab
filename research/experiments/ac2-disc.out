@@ -1,0 +1,238 @@
+SELFTEST Z/6 Silaev (1,1,1,3,4,4,5,5) genus=13 dimV=12 det_K(H)=-18432 sign=- class=NONSPLIT
+reduced records: 226
+RECORD 0 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 3, 3, 3, 6] from=[42, 2] genus=31 dimV=12 det_K(H)=-1492992 sign=- class=split
+RECORD 1 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 3, 3, 3, 10] from=[42, 2] genus=31 dimV=12 det_K(H)=-27620352 sign=- class=split
+RECORD 2 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 3, 3, 7, 8] from=[42, 2] genus=29 dimV=12 det_K(H)=-1492992 sign=- class=split
+RECORD 3 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 3, 5, 7, 7] from=[42, 2] genus=29 dimV=12 det_K(H)=-186624 sign=- class=split
+RECORD 4 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 5, 6, 8] from=[42, 2] genus=24 dimV=12 det_K(H)=-1306368 sign=- class=split
+RECORD 5 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 5, 8, 10] from=[42, 2] genus=24 dimV=12 det_K(H)=-4572288 sign=- class=split
+RECORD 6 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 6, 7, 7, 7] from=[42, 2] genus=31 dimV=12 det_K(H)=-419904 sign=- class=split
+RECORD 7 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 7, 7, 7, 10] from=[42, 2] genus=31 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 8 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 3, 5, 8] from=[42, 2] genus=36 dimV=12 det_K(H)=-16422912 sign=- class=split
+RECORD 9 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 3, 6, 6] from=[42, 2] genus=40 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 10 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 3, 6, 10] from=[42, 2] genus=40 dimV=12 det_K(H)=-83607552 sign=- class=split
+RECORD 11 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 3, 10, 10] from=[42, 2] genus=40 dimV=12 det_K(H)=-41803776 sign=- class=split
+RECORD 12 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 5, 5, 7] from=[42, 2] genus=36 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 13 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 6, 7, 8] from=[42, 2] genus=38 dimV=12 det_K(H)=-131383296 sign=- class=split
+RECORD 14 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 3, 7, 8, 10] from=[42, 2] genus=38 dimV=12 det_K(H)=-746496 sign=- class=split
+RECORD 15 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 5, 6, 7, 7] from=[42, 2] genus=38 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 16 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 5, 7, 7, 10] from=[42, 2] genus=38 dimV=12 det_K(H)=-1327104 sign=- class=split
+RECORD 17 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[3, 7, 7, 8, 8] from=[42, 2] genus=36 dimV=12 det_K(H)=-1492992 sign=- class=split
+RECORD 18 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 5, 5, 6] from=[42, 2] genus=31 dimV=12 det_K(H)=-2286144 sign=- class=split
+RECORD 19 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 5, 5, 10] from=[42, 2] genus=31 dimV=12 det_K(H)=-41803776 sign=- class=split
+RECORD 20 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 5, 8, 8] from=[42, 2] genus=29 dimV=12 det_K(H)=-145152 sign=- class=split
+RECORD 21 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 6, 6, 8] from=[42, 2] genus=33 dimV=12 det_K(H)=-20901888 sign=- class=split
+RECORD 22 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 6, 8, 10] from=[42, 2] genus=33 dimV=12 det_K(H)=-292626432 sign=- class=split
+RECORD 23 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 7, 7, 7, 8] from=[42, 2] genus=36 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 24 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[5, 8, 10, 10] from=[42, 2] genus=33 dimV=12 det_K(H)=-73156608 sign=- class=split
+RECORD 25 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[6, 6, 7, 7, 7] from=[42, 2] genus=40 dimV=12 det_K(H)=-11943936 sign=- class=split
+RECORD 26 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[6, 7, 7, 7, 10] from=[42, 2] genus=40 dimV=12 det_K(H)=-95551488 sign=- class=split
+RECORD 27 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[6, 8, 8, 8] from=[42, 2] genus=31 dimV=12 det_K(H)=-334430208 sign=- class=split
+RECORD 28 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[7, 7, 7, 10, 10] from=[42, 2] genus=40 dimV=12 det_K(H)=-47775744 sign=- class=split
+RECORD 29 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[8, 8, 8, 10] from=[42, 2] genus=31 dimV=12 det_K(H)=-41803776 sign=- class=split
+RECORD 30 field=Q(sqrt-7) id=[21, 1] chi=5 deg=3 classes=[2, 2, 2, 2, 2, 2] from=[42, 2] genus=22 dimV=12 det_K(H)=-373248 sign=- class=split
+RECORD 31 field=Q(sqrt-7) id=[21, 1] chi=5 deg=3 classes=[2, 2, 2, 3, 5] from=[42, 2] genus=19 dimV=12 det_K(H)=-746496 sign=- class=split
+RECORD 32 field=Q(sqrt-7) id=[21, 1] chi=5 deg=3 classes=[2, 2, 2, 4, 4, 4] from=[42, 2] genus=22 dimV=12 det_K(H)=-93312 sign=- class=split
+RECORD 33 field=Q(sqrt-7) id=[21, 1] chi=5 deg=3 classes=[3, 4, 4, 4, 5] from=[42, 2] genus=19 dimV=12 det_K(H)=-93312 sign=- class=split
+RECORD 34 field=Q(sqrt-7) id=[21, 1] chi=5 deg=3 classes=[4, 4, 4, 4, 4, 4] from=[42, 2] genus=22 dimV=12 det_K(H)=-746496 sign=- class=split
+RECORD 35 field=Q(sqrt-7) id=[21, 1] chi=4 deg=3 classes=[2, 2, 2, 2, 2, 2] from=[63, 1] genus=22 dimV=12 det_K(H)=-2612736 sign=- class=split
+RECORD 36 field=Q(sqrt-7) id=[21, 1] chi=4 deg=3 classes=[2, 2, 2, 3, 5] from=[63, 1] genus=19 dimV=12 det_K(H)=-746496 sign=- class=split
+RECORD 37 field=Q(sqrt-7) id=[21, 1] chi=4 deg=3 classes=[2, 2, 2, 4, 4, 4] from=[63, 1] genus=22 dimV=12 det_K(H)=-82944 sign=- class=split
+RECORD 38 field=Q(sqrt-7) id=[21, 1] chi=4 deg=3 classes=[3, 4, 4, 4, 5] from=[63, 1] genus=19 dimV=12 det_K(H)=-373248 sign=- class=split
+RECORD 39 field=Q(sqrt-7) id=[21, 1] chi=4 deg=3 classes=[4, 4, 4, 4, 4, 4] from=[63, 1] genus=22 dimV=12 det_K(H)=-93312 sign=- class=split
+RECORD 40 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 2, 3, 3, 3] from=[84, 2] genus=22 dimV=12 det_K(H)=-501552 sign=- class=split
+RECORD 41 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 2, 7, 7, 7] from=[84, 2] genus=22 dimV=12 det_K(H)=-93312 sign=- class=split
+RECORD 42 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 3, 3, 3, 6] from=[84, 2] genus=31 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 43 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 3, 3, 3, 10] from=[84, 2] genus=31 dimV=12 det_K(H)=-21648384 sign=- class=split
+RECORD 44 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 3, 3, 7, 8] from=[84, 2] genus=29 dimV=12 det_K(H)=-82944 sign=- class=split
+RECORD 45 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 3, 5, 7, 7] from=[84, 2] genus=29 dimV=12 det_K(H)=-373248 sign=- class=split
+RECORD 46 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 5, 5, 5] from=[84, 2] genus=22 dimV=12 det_K(H)=-290304 sign=- class=split
+RECORD 47 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 5, 6, 8] from=[84, 2] genus=24 dimV=12 det_K(H)=-20901888 sign=- class=split
+RECORD 48 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 5, 8, 10] from=[84, 2] genus=24 dimV=12 det_K(H)=-9144576 sign=- class=split
+RECORD 49 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 6, 7, 7, 7] from=[84, 2] genus=31 dimV=12 det_K(H)=-46656 sign=- class=split
+RECORD 50 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 7, 7, 7, 10] from=[84, 2] genus=31 dimV=12 det_K(H)=-2332800 sign=- class=split
+RECORD 51 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[2, 8, 8, 8] from=[84, 2] genus=22 dimV=12 det_K(H)=-2612736 sign=- class=split
+RECORD 52 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 3, 5, 8] from=[84, 2] genus=36 dimV=12 det_K(H)=-746496 sign=- class=split
+RECORD 53 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 3, 6, 6] from=[84, 2] genus=40 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 54 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 3, 6, 10] from=[84, 2] genus=40 dimV=12 det_K(H)=-2985984 sign=- class=split
+RECORD 55 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 3, 10, 10] from=[84, 2] genus=40 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 56 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 5, 5, 7] from=[84, 2] genus=36 dimV=12 det_K(H)=-100030464 sign=- class=split
+RECORD 57 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 6, 7, 8] from=[84, 2] genus=38 dimV=12 det_K(H)=-167215104 sign=- class=split
+RECORD 58 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 3, 7, 8, 10] from=[84, 2] genus=38 dimV=12 det_K(H)=-128397312/25 sign=- class=split
+RECORD 59 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 5, 6, 7, 7] from=[84, 2] genus=38 dimV=12 det_K(H)=-10450944 sign=- class=split
+RECORD 60 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 5, 7, 7, 10] from=[84, 2] genus=38 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 61 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[3, 7, 7, 8, 8] from=[84, 2] genus=36 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 62 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[4, 5, 8, 9] from=[84, 2] genus=30 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 63 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 5, 5, 6] from=[84, 2] genus=31 dimV=12 det_K(H)=-1306368 sign=- class=split
+RECORD 64 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 5, 5, 10] from=[84, 2] genus=31 dimV=12 det_K(H)=-5878656 sign=- class=split
+RECORD 65 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 5, 8, 8] from=[84, 2] genus=29 dimV=12 det_K(H)=-653184 sign=- class=split
+RECORD 66 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 6, 6, 8] from=[84, 2] genus=33 dimV=12 det_K(H)=-10450944 sign=- class=split
+RECORD 67 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 6, 8, 10] from=[84, 2] genus=33 dimV=12 det_K(H)=-114960384 sign=- class=split
+RECORD 68 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 7, 7, 7, 8] from=[84, 2] genus=36 dimV=12 det_K(H)=-27620352 sign=- class=split
+RECORD 69 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[5, 8, 10, 10] from=[84, 2] genus=33 dimV=12 det_K(H)=-83607552 sign=- class=split
+RECORD 70 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[6, 6, 7, 7, 7] from=[84, 2] genus=40 dimV=12 det_K(H)=-11943936 sign=- class=split
+RECORD 71 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[6, 7, 7, 7, 10] from=[84, 2] genus=40 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 72 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[6, 8, 8, 8] from=[84, 2] genus=31 dimV=12 det_K(H)=-290304 sign=- class=split
+RECORD 73 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[7, 7, 7, 10, 10] from=[84, 2] genus=40 dimV=12 det_K(H)=-11943936 sign=- class=split
+RECORD 74 field=Q(sqrt-7) id=[42, 2] chi=8 deg=3 classes=[8, 8, 8, 10] from=[84, 2] genus=31 dimV=12 det_K(H)=-18289152 sign=- class=split
+RECORD 75 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 2, 3, 3, 3] from=[84, 9] genus=22 dimV=12 det_K(H)=-1026432 sign=- class=split
+RECORD 76 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 2, 7, 7, 7] from=[84, 9] genus=22 dimV=12 det_K(H)=-373248 sign=- class=split
+RECORD 77 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 5, 5, 5] from=[84, 9] genus=22 dimV=12 det_K(H)=-5225472 sign=- class=split
+RECORD 78 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[2, 8, 8, 8] from=[84, 9] genus=22 dimV=12 det_K(H)=-163296 sign=- class=split
+RECORD 79 field=Q(sqrt-7) id=[42, 2] chi=7 deg=3 classes=[4, 5, 8, 9] from=[84, 9] genus=30 dimV=12 det_K(H)=-68677632 sign=- class=split
+RECORD 80 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 2, 3, 3, 9] from=[126, 8] genus=64 dimV=12 det_K(H)=-13436928 sign=- class=split
+RECORD 81 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 2, 3, 9, 9] from=[126, 8] genus=64 dimV=12 det_K(H)=-427327488 sign=- class=split
+RECORD 82 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 2, 8, 8, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-53747712 sign=- class=split
+RECORD 83 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 2, 8, 12, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-376233984 sign=- class=split
+RECORD 84 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 2, 9, 9, 9] from=[126, 8] genus=64 dimV=12 det_K(H)=-39739392 sign=- class=split
+RECORD 85 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 2, 12, 12, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-6322176 sign=- class=split
+RECORD 86 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 6, 6, 6] from=[126, 8] genus=64 dimV=12 det_K(H)=-11943936 sign=- class=split
+RECORD 87 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[2, 11, 11, 11] from=[126, 8] genus=64 dimV=12 det_K(H)=-86593536 sign=- class=split
+RECORD 88 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[3, 6, 11, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-65691648 sign=- class=split
+RECORD 89 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[3, 9, 11, 11] from=[126, 8] genus=64 dimV=12 det_K(H)=-188116992 sign=- class=split
+RECORD 90 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[6, 6, 8, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-295612416 sign=- class=split
+RECORD 91 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[6, 6, 12, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-84276412416 sign=- class=split
+RECORD 92 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[6, 8, 9, 11] from=[126, 8] genus=64 dimV=12 det_K(H)=-1182449664/49 sign=- class=split
+RECORD 93 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[6, 9, 11, 12] from=[126, 8] genus=64 dimV=12 det_K(H)=-752467968 sign=- class=split
+RECORD 94 field=Q(sqrt-7) id=[126, 8] chi=14 deg=6 classes=[9, 9, 11, 11] from=[126, 8] genus=64 dimV=12 det_K(H)=-94058496 sign=- class=split
+RECORD 95 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 2, 3, 4, 16] from=[168, 11] genus=85 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 96 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 2, 3, 9, 11] from=[168, 11] genus=85 dimV=12 det_K(H)=-429981696 sign=- class=split
+RECORD 97 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 2, 14, 19] from=[168, 11] genus=71 dimV=12 det_K(H)=-2069286912 sign=- class=split
+RECORD 98 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 3, 3, 4, 15] from=[168, 11] genus=85 dimV=12 det_K(H)=-68677632 sign=- class=split
+RECORD 99 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 3, 3, 8, 11] from=[168, 11] genus=85 dimV=12 det_K(H)=-5971968 sign=- class=split
+RECORD 100 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 3, 12, 19] from=[168, 11] genus=64 dimV=12 det_K(H)=-188116992 sign=- class=split
+RECORD 101 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 3, 14, 18] from=[168, 11] genus=64 dimV=12 det_K(H)=-18579456 sign=- class=split
+RECORD 102 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 4, 7, 16] from=[168, 11] genus=64 dimV=12 det_K(H)=-191102976 sign=- class=split
+RECORD 103 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 4, 9, 14] from=[168, 11] genus=78 dimV=12 det_K(H)=-525533184 sign=- class=split
+RECORD 104 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 7, 9, 11] from=[168, 11] genus=64 dimV=12 det_K(H)=-95551488 sign=- class=split
+RECORD 105 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 8, 9, 9] from=[168, 11] genus=85 dimV=12 det_K(H)=-339738624 sign=- class=split
+RECORD 106 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 11, 16, 19] from=[168, 11] genus=78 dimV=12 det_K(H)=-6115295232 sign=- class=split
+RECORD 107 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[2, 15, 16, 16] from=[168, 11] genus=85 dimV=12 det_K(H)=-382205952 sign=- class=split
+RECORD 108 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[3, 4, 7, 15] from=[168, 11] genus=64 dimV=12 det_K(H)=-21648384 sign=- class=split
+RECORD 109 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[3, 4, 8, 14] from=[168, 11] genus=78 dimV=12 det_K(H)=-11943936 sign=- class=split
+RECORD 110 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[3, 7, 8, 11] from=[168, 11] genus=64 dimV=12 det_K(H)=-47775744 sign=- class=split
+RECORD 111 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[3, 8, 8, 9] from=[168, 11] genus=85 dimV=12 det_K(H)=-191102976 sign=- class=split
+RECORD 112 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[3, 11, 15, 19] from=[168, 11] genus=78 dimV=12 det_K(H)=-191102976 sign=- class=split
+RECORD 113 field=Q(sqrt-7) id=[168, 11] chi=18 deg=6 classes=[3, 15, 15, 16] from=[168, 11] genus=85 dimV=12 det_K(H)=-47775744 sign=- class=split
+RECORD 114 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 4, 10, 15] from=[168, 20] genus=78 dimV=12 det_K(H)=-1337720832 sign=- class=split
+RECORD 115 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 4, 16, 18] from=[168, 20] genus=82 dimV=12 det_K(H)=-1528823808 sign=- class=split
+RECORD 116 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 4, 18, 25] from=[168, 20] genus=82 dimV=12 det_K(H)=-382205952 sign=- class=split
+RECORD 117 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 8, 10, 10] from=[168, 20] genus=85 dimV=12 det_K(H)=-95551488 sign=- class=split
+RECORD 118 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 10, 12, 16] from=[168, 20] genus=82 dimV=12 det_K(H)=-1719926784 sign=- class=split
+RECORD 119 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 10, 12, 25] from=[168, 20] genus=82 dimV=12 det_K(H)=-4395368448/49 sign=- class=split
+RECORD 120 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 12, 18, 21] from=[168, 20] genus=78 dimV=12 det_K(H)=-47775744 sign=- class=split
+RECORD 121 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[2, 17, 18, 18] from=[168, 20] genus=85 dimV=12 det_K(H)=-382205952 sign=- class=split
+RECORD 122 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 4, 8, 15] from=[168, 20] genus=78 dimV=12 det_K(H)=-23887872 sign=- class=split
+RECORD 123 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 4, 16, 17] from=[168, 20] genus=82 dimV=12 det_K(H)=-83607552 sign=- class=split
+RECORD 124 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 4, 17, 25] from=[168, 20] genus=82 dimV=12 det_K(H)=-191102976 sign=- class=split
+RECORD 125 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 8, 8, 10] from=[168, 20] genus=85 dimV=12 det_K(H)=-83607552 sign=- class=split
+RECORD 126 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 8, 12, 16] from=[168, 20] genus=82 dimV=12 det_K(H)=-382205952 sign=- class=split
+RECORD 127 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 8, 12, 25] from=[168, 20] genus=82 dimV=12 det_K(H)=-83607552 sign=- class=split
+RECORD 128 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 12, 17, 21] from=[168, 20] genus=78 dimV=12 det_K(H)=-131383296 sign=- class=split
+RECORD 129 field=Q(sqrt-7) id=[168, 20] chi=24 deg=6 classes=[3, 17, 17, 18] from=[168, 20] genus=85 dimV=12 det_K(H)=-47775744 sign=- class=split
+RECORD 130 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[8, 10, 15] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 131 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[8, 11, 21] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 132 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[8, 16, 18] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 133 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[8, 18, 25] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 134 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[8, 21, 23] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 135 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[9, 10, 21] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 136 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[9, 15, 18] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 137 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[10, 16, 17] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 138 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[10, 17, 25] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 139 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[10, 21, 22] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 140 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[11, 15, 17] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 141 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[15, 17, 23] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 142 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[15, 18, 22] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 143 field=Q(sqrt-7) id=[168, 21] chi=24 deg=6 classes=[17, 18, 21] from=[168, 21]: no subgroup with dim rho^S = 1, class not computed
+RECORD 144 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 3] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 145 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 8] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 146 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 9] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 147 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 10] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 148 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 12] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 149 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 14] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 150 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 15] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 151 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 16] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 152 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 2, 17] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 153 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 2, 6, 11] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 154 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[2, 6, 6, 7] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 155 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[3, 6, 6, 6] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 156 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 8] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 157 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 9] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 158 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 10] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 159 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 12] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 160 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 14] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 161 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 15] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 162 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 16] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 163 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[6, 6, 6, 17] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 164 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[7, 8, 11] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 165 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[7, 9, 11] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 166 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[7, 11, 12] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 167 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[7, 11, 14] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 168 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[7, 11, 15] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 169 field=Q(sqrt-7) id=[168, 23] chi=16 deg=6 classes=[7, 11, 17] from=[168, 23]: no subgroup with dim rho^S = 1, class not computed
+RECORD 170 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 2, 2, 2] from=[168, 42] genus=85 dimV=12 det_K(H)=-6473908224 sign=- class=split
+RECORD 171 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 2, 2, 3] from=[168, 42] genus=99 dimV=12 det_K(H)=-6653739008 sign=- class=split
+RECORD 172 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 2, 2, 4] from=[168, 42] genus=106 dimV=12 det_K(H)=-434471174144/81 sign=- class=split
+RECORD 173 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 2, 3, 3] from=[168, 42] genus=113 dimV=12 det_K(H)=-92073361408 sign=- class=split
+RECORD 174 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 2, 3, 4] from=[168, 42] genus=120 dimV=12 det_K(H)=-1058843656192 sign=- class=split
+RECORD 175 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 2, 4, 4] from=[168, 42] genus=127 dimV=12 det_K(H)=-1703357186048/9 sign=- class=split
+RECORD 176 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 3, 3, 3] from=[168, 42] genus=127 dimV=12 det_K(H)=-207165063168/25 sign=- class=split
+RECORD 177 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 3, 3, 4] from=[168, 42] genus=134 dimV=12 det_K(H)=-53678769700864/81 sign=- class=split
+RECORD 178 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 3, 4, 4] from=[168, 42] genus=141 dimV=12 det_K(H)=-469389996457984/25 sign=- class=split
+RECORD 179 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 4, 4, 4] from=[168, 42] genus=148 dimV=12 det_K(H)=-126600871936 sign=- class=split
+RECORD 180 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 2, 5, 6] from=[168, 42] genus=103 dimV=12 det_K(H)=-18085838848/25 sign=- class=split
+RECORD 181 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 3, 3, 3, 3] from=[168, 42] genus=141 dimV=12 det_K(H)=-3268604329984 sign=- class=split
+RECORD 182 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 3, 3, 3, 4] from=[168, 42] genus=148 dimV=12 det_K(H)=-62057445588992/68121 sign=- class=split
+RECORD 183 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 3, 3, 4, 4] from=[168, 42] genus=155 dimV=12 det_K(H)=-10312216477696/225 sign=- class=split
+RECORD 184 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 3, 4, 4, 4] from=[168, 42] genus=162 dimV=12 det_K(H)=-227306110976 sign=- class=split
+RECORD 185 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 3, 5, 6] from=[168, 42] genus=117 dimV=12 det_K(H)=-158662131712/9 sign=- class=split
+RECORD 186 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 4, 4, 4, 4] from=[168, 42] genus=169 dimV=12 det_K(H)=-266824843264 sign=- class=split
+RECORD 187 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 2, 4, 5, 6] from=[168, 42] genus=124 dimV=12 det_K(H)=-1157493686272/9 sign=- class=split
+RECORD 188 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 3, 3, 3, 3] from=[168, 42] genus=155 dimV=12 det_K(H)=-184146722816/121 sign=- class=split
+RECORD 189 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 3, 3, 3, 4] from=[168, 42] genus=162 dimV=12 det_K(H)=-253201743872/25 sign=- class=split
+RECORD 190 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 3, 3, 4, 4] from=[168, 42] genus=169 dimV=12 det_K(H)=-98702643429376/284089 sign=- class=split
+RECORD 191 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 3, 4, 4, 4] from=[168, 42] genus=176 dimV=12 det_K(H)=-19519552618496/121 sign=- class=split
+RECORD 192 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 3, 5, 6] from=[168, 42] genus=131 dimV=12 det_K(H)=-1525787131904 sign=- class=split
+RECORD 193 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 4, 4, 4, 4] from=[168, 42] genus=183 dimV=12 det_K(H)=-1879769746505728/18225 sign=- class=split
+RECORD 194 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 3, 4, 5, 6] from=[168, 42] genus=138 dimV=12 det_K(H)=-947040288768/11 sign=- class=split
+RECORD 195 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 4, 4, 4, 4, 4] from=[168, 42] genus=190 dimV=12 det_K(H)=-425839296512 sign=- class=split
+RECORD 196 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[2, 4, 4, 5, 6] from=[168, 42] genus=145 dimV=12 det_K(H)=-1525787131904/9 sign=- class=split
+RECORD 197 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 3, 3, 3, 3] from=[168, 42] genus=169 dimV=12 det_K(H)=-414330126336 sign=- class=split
+RECORD 198 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 3, 3, 3, 4] from=[168, 42] genus=176 dimV=12 det_K(H)=-81576998207488/625 sign=- class=split
+RECORD 199 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 3, 3, 4, 4] from=[168, 42] genus=183 dimV=12 det_K(H)=-54507429953536/2025 sign=- class=split
+RECORD 200 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 3, 4, 4, 4] from=[168, 42] genus=190 dimV=12 det_K(H)=-19519552618496/529 sign=- class=split
+RECORD 201 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 3, 5, 6] from=[168, 42] genus=145 dimV=12 det_K(H)=-348563439616/225 sign=- class=split
+RECORD 202 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 4, 4, 4, 4] from=[168, 42] genus=197 dimV=12 det_K(H)=-14179297656832/529 sign=- class=split
+RECORD 203 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 3, 4, 5, 6] from=[168, 42] genus=152 dimV=12 det_K(H)=-3051574263808 sign=- class=split
+RECORD 204 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 4, 4, 4, 4, 4] from=[168, 42] genus=204 dimV=12 det_K(H)=-494894317568 sign=- class=split
+RECORD 205 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[3, 4, 4, 5, 6] from=[168, 42] genus=159 dimV=12 det_K(H)=-841813590016/9 sign=- class=split
+RECORD 206 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[4, 4, 4, 4, 4, 4] from=[168, 42] genus=211 dimV=12 det_K(H)=-9115262779392/625 sign=- class=split
+RECORD 207 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[4, 4, 4, 5, 6] from=[168, 42] genus=166 dimV=12 det_K(H)=-973346963456 sign=- class=split
+RECORD 208 field=Q(sqrt-7) id=[168, 42] chi=3 deg=3 classes=[5, 5, 6, 6] from=[168, 42] genus=121 dimV=12 det_K(H)=-3758096384 sign=- class=split
+RECORD 209 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 2, 2, 3, 3] from=[16, 8] genus=17 dimV=12 det_K(H)=-2304 sign=- class=split
+RECORD 210 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 3, 3, 3, 3] from=[16, 8] genus=21 dimV=12 det_K(H)=-1024 sign=- class=split
+RECORD 211 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 3, 3, 4] from=[16, 8] genus=19 dimV=12 det_K(H)=-2304 sign=- class=split
+RECORD 212 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 3, 3, 5] from=[16, 8] genus=17 dimV=12 det_K(H)=-768 sign=- class=split
+RECORD 213 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 4, 4] from=[16, 8] genus=17 dimV=12 det_K(H)=-512 sign=- class=split
+RECORD 214 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 4, 5] from=[16, 8] genus=15 dimV=12 det_K(H)=-128 sign=- class=split
+RECORD 215 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 5, 5] from=[16, 8] genus=13 dimV=12 det_K(H)=-192 sign=- class=split
+RECORD 216 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 3, 3, 6, 7] from=[16, 8] genus=19 dimV=12 det_K(H)=-2048 sign=- class=split
+RECORD 217 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 4, 6, 7] from=[16, 8] genus=17 dimV=12 det_K(H)=-512 sign=- class=split
+RECORD 218 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[2, 2, 5, 6, 7] from=[16, 8] genus=15 dimV=12 det_K(H)=-1536 sign=- class=split
+RECORD 219 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 3, 3, 3, 3, 6, 7] from=[16, 8] genus=23 dimV=12 det_K(H)=-34816 sign=- class=split
+RECORD 220 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 3, 3, 4, 6, 7] from=[16, 8] genus=21 dimV=12 det_K(H)=-17408 sign=- class=split
+RECORD 221 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 3, 3, 5, 6, 7] from=[16, 8] genus=19 dimV=12 det_K(H)=-512 sign=- class=split
+RECORD 222 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 4, 4, 6, 7] from=[16, 8] genus=19 dimV=12 det_K(H)=-1024 sign=- class=split
+RECORD 223 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 4, 5, 6, 7] from=[16, 8] genus=17 dimV=12 det_K(H)=-1152 sign=- class=split
+RECORD 224 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 5, 5, 6, 7] from=[16, 8] genus=15 dimV=12 det_K(H)=-1152 sign=- class=split
+RECORD 225 field=Q(sqrt-2) id=[16, 8] chi=6 deg=2 classes=[3, 3, 6, 6, 7, 7] from=[16, 8] genus=21 dimV=12 det_K(H)=-9216 sign=- class=split
+GROUP field=Q(sqrt-2) id=[16, 8] deg=2 records=17 split=17 nonsplit=0 not_computed=0
+GROUP field=Q(sqrt-7) id=[21, 1] deg=3 records=10 split=10 nonsplit=0 not_computed=0
+GROUP field=Q(sqrt-7) id=[42, 2] deg=3 records=70 split=70 nonsplit=0 not_computed=0
+GROUP field=Q(sqrt-7) id=[126, 8] deg=6 records=15 split=15 nonsplit=0 not_computed=0
+GROUP field=Q(sqrt-7) id=[168, 11] deg=6 records=19 split=19 nonsplit=0 not_computed=0
+GROUP field=Q(sqrt-7) id=[168, 20] deg=6 records=16 split=16 nonsplit=0 not_computed=0
+GROUP field=Q(sqrt-7) id=[168, 21] deg=6 records=14 split=0 nonsplit=0 not_computed=14
+GROUP field=Q(sqrt-7) id=[168, 23] deg=6 records=26 split=0 nonsplit=0 not_computed=26
+GROUP field=Q(sqrt-7) id=[168, 42] deg=3 records=39 split=39 nonsplit=0 not_computed=0
+SUMMARY records=226 computed=186 split=186 nonsplit=0

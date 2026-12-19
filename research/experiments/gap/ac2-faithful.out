@@ -1,0 +1,6 @@
+ORDERS=[ 8, 16, 24, 32, 40, 56, 80, 104, 112, 120, 160, 168 ]
+FAITHFUL id=[ 16, 8 ] chi=6 deg=2 schur=1 multisets_capped=false weil_data=
+80 with_tuples=45 realized=17 has_S=true
+TOTAL groups_scanned=563 faithful_K_characters=1 weil_data=
+80 with_product_one_tuples=45 in_proper_normal_subgroup=28 realized=
+17 unverified=0
