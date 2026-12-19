@@ -1,0 +1,10 @@
+TOTAL field=Q(sqrt-7) groups_scanned=203 faithful_K_characters=8 weil_data= 3767 with_product_one_tuples=562 realizable=173 not_realizable= 389 realizable_direct=129 realizable_lemmaC=0 realizable_excluded=44 records= 129 witness_capped=0 brute_force_agreements=518 
+TOTAL field=Q(sqrt-2) groups_scanned=3727 faithful_K_characters=20 weil_data= 127043 with_product_one_tuples=10567 realizable=1596 not_realizable= 8971 realizable_direct=113 realizable_lemmaC=1397 realizable_excluded= 86 records=441 witness_capped=0 brute_force_agreements=10001 
+FIELD 1 mode=direct characters=6 weil_data=1703 realizable=129 records=129 groups=6 ids=[21,1] [42,2] [126,8] [168,11] [168,20] [168,42]
+FIELD 1 mode=excluded characters=2 weil_data=2064 realizable=44 records=0 groups=2 ids=[168,21] [168,23]
+FIELD 2 mode=direct characters=2 weil_data=246 realizable=113 records=113 groups=2 ids=[16,8] [48,29]
+FIELD 2 mode=excluded characters=1 weil_data=3646 realizable=86 records=0 groups=1 ids=[96,123]
+FIELD 2 mode=lemmaC characters=17 weil_data=123151 realizable=1397 records=328 groups=12 ids=[64,41] [64,46] [64,152] [64,258] [96,120] [128,91] [128,91] [128,134] [128,137] [128,141] [128,141] [128,142] [128,142] [128,962] [128,962] [128,2023] [128,2023]
+CLASSES field=Q(sqrt-2) mode=direct records=113 split=113 nonsplit=0
+CLASSES field=Q(sqrt-2) mode=lemmaC records=328 split=328 nonsplit=0
+CLASSES field=Q(sqrt-7) mode=direct records=129 split=129 nonsplit=0

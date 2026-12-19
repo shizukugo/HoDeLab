@@ -1,0 +1,29 @@
+NAME id=[ 21, 1 ] structure=C7 : C3 center_order=1
+NAME id=[ 42, 2 ] structure=C2 x (C7 : C3) center_order=2
+NAME id=[ 126, 8 ] structure=S3 x (C7 : C3) center_order=1
+NAME id=[ 168, 11 ] structure=C7 : (C3 x D8) center_order=2
+NAME id=[ 168, 20 ] structure=D8 x (C7 : C3) center_order=2
+NAME id=[ 168, 21 ] structure=Q8 x (C7 : C3) center_order=2
+NAME id=[ 168, 23 ] structure=Q8 : (C7 : C3) center_order=2
+NAME id=[ 168, 42 ] structure=PSL(3,2) center_order=1
+NAME id=[ 16, 8 ] structure=QD16 center_order=2
+NAME id=[ 48, 29 ] structure=GL(2,3) center_order=2
+NAME id=[ 64, 41 ] structure=(C16 : C2) : C2 center_order=2
+NAME id=[ 64, 46 ] structure=C16 : C4 center_order=2
+NAME id=[ 64, 152 ] structure=((C8 : C2) : C2) : C2 center_order=2
+NAME id=[ 64, 258 ] structure=(C2 x QD16) : C2 center_order=2
+NAME id=[ 96, 120 ] structure=QD16 x S3 center_order=2
+NAME id=[ 96, 123 ] structure=C3 : ((C8 x C2) : C2) center_order=2
+NAME id=[ 128, 91 ] structure=(C8 . D8 = C4 . (C8 x C2)) : C2 center_order=2
+NAME id=[ 128, 134 ] structure=((C4 : C8) : C2) : C2 center_order=2
+NAME id=
+[ 128, 137 
+ ] structure=((C2 x C2) . ((C4 x C2) : C2) = (C4 x C2) . (C4 x C2)) : C2 cente\
+r_order=2
+NAME id=[ 128, 141 ] structure=(C4 : Q8) : C4 center_order=2
+NAME id=
+[ 128, 142 
+ ] structure=(C2 . ((C2 x C2 x C2) : C4) = (C4 x C2) . (C4 x C2)) : C2 center_\
+order=2
+NAME id=[ 128, 962 ] structure=(C16 : C4) : C2 center_order=2
+NAME id=[ 128, 2023 ] structure=(((C2 x Q8) : C2) : C2) : C2 center_order=2

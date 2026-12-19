@@ -1,0 +1,64 @@
+CHAR n=16 id=[ 16, 8 ] field=Q(sqrt-2) deg=2 schur=1 S_order=2 primes=
+[ 2 ] all_norms=true mode=direct weil_data=80 with_product_one_tuples=
+45 realizable=17 not_realizable=28 records=17 witness_capped=0
+CHAR n=48 id=[ 48, 29 ] field=Q(sqrt-2) deg=2 schur=1 S_order=2 primes=
+[ 2, 3 ] all_norms=true mode=direct weil_data=166 with_product_one_tuples=
+150 realizable=96 not_realizable=54 records=96 witness_capped=0
+CHAR n=64 id=[ 64, 41 ] field=Q(sqrt-2) deg=4 schur=1 S_order=4 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=380 with_product_one_tuples=
+62 realizable=19 not_realizable=43 records=19 witness_capped=0
+CHAR n=64 id=[ 64, 46 ] field=Q(sqrt-2) deg=4 schur=1 S_order=4 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=229 with_product_one_tuples=
+53 realizable=11 not_realizable=42 records=11 witness_capped=0
+CHAR n=64 id=[ 64, 152 ] field=Q(sqrt-2) deg=4 schur=1 S_order=4 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1496 with_product_one_tuples=
+149 realizable=18 not_realizable=131 records=18 witness_capped=0
+CHAR n=64 id=[ 64, 258 ] field=Q(sqrt-2) deg=4 schur=1 S_order=4 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=16528 with_product_one_tuples=
+877 realizable=136 not_realizable=741 records=20 witness_capped=0
+CHAR n=96 id=[ 96, 120 ] field=Q(sqrt-2) deg=4 schur=1 S_order=4 primes=
+[ 2, 3 ] all_norms=true mode=lemmaC weil_data=5320 with_product_one_tuples=
+495 realizable=114 not_realizable=381 records=20 witness_capped=0
+CHAR n=96 id=[ 96, 123 ] field=Q(sqrt-2) deg=4 schur=1 S_order=0 primes=
+[ 2, 3 ] all_norms=true mode=excluded weil_data=3646 with_product_one_tuples=
+319 realizable=86 not_realizable=233 records=0 witness_capped=0
+CHAR n=128 id=[ 128, 91 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1455 with_product_one_tuples=
+305 realizable=68 not_realizable=237 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 91 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1455 with_product_one_tuples=
+305 realizable=68 not_realizable=237 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 134 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=2417 with_product_one_tuples=
+554 realizable=53 not_realizable=501 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 137 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1653 with_product_one_tuples=
+283 realizable=44 not_realizable=239 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 141 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=2454 with_product_one_tuples=
+536 realizable=114 not_realizable=422 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 141 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=2454 with_product_one_tuples=
+536 realizable=114 not_realizable=422 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 142 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1828 with_product_one_tuples=
+228 realizable=38 not_realizable=190 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 142 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1828 with_product_one_tuples=
+228 realizable=38 not_realizable=190 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 962 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1883 with_product_one_tuples=
+373 realizable=22 not_realizable=351 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 962 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=1883 with_product_one_tuples=
+373 realizable=22 not_realizable=351 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 2023 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=39944 with_product_one_tuples=
+2348 realizable=259 not_realizable=2089 records=20 witness_capped=0
+CHAR n=128 id=[ 128, 2023 ] field=Q(sqrt-2) deg=4 schur=1 S_order=8 primes=
+[ 2 ] all_norms=true mode=lemmaC weil_data=39944 with_product_one_tuples=
+2348 realizable=259 not_realizable=2089 records=20 witness_capped=0
+TOTAL field=Q(sqrt-2) groups_scanned=3727 faithful_K_characters=20 weil_data=
+127043 with_product_one_tuples=10567 realizable=1596 not_realizable=
+8971 realizable_direct=113 realizable_lemmaC=1397 realizable_excluded=
+86 records=441 witness_capped=0 brute_force_agreements=10001

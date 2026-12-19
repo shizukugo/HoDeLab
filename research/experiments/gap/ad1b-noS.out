@@ -1,0 +1,9 @@
+CASE id=[ 168, 21 ] deg=6 wedderga_schur_index=2 odd_fixed_dims=
+[  ] subgroups_with_dim2=7 component=
+[ 1, NF(7,[ 1, 2, 4 ]), 28, [ 6, 23, 14 ] ]
+CASE id=[ 168, 23 ] deg=6 wedderga_schur_index=2 odd_fixed_dims=
+[  ] subgroups_with_dim2=28 component=
+[ 1, NF(7,[ 1, 2, 4 ]), 28, [ 6, 23, 14 ] ]
+CASE id=[ 96, 123 ] deg=4 wedderga_schur_index=1 odd_fixed_dims=
+[  ] subgroups_with_dim2=22 component=
+[ 1, NF(8,[ 1, 3 ]), 24, [ [ 2, 11, 0 ], [ 2, 17, 12 ] ], [ [ 0 ] ] ]

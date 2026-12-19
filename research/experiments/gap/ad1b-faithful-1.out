@@ -1,0 +1,30 @@
+CHAR n=21 id=[ 21, 1 ] field=Q(sqrt-7) deg=3 schur=1 S_order=3 primes=
+[ 2, 3, 7 ] all_norms=false mode=direct weil_data=12 with_product_one_tuples=
+6 realizable=5 not_realizable=1 records=5 witness_capped=0
+CHAR n=42 id=[ 42, 2 ] field=Q(sqrt-7) deg=3 schur=1 S_order=3 primes=
+[ 2, 3, 7 ] all_norms=false mode=direct weil_data=157 with_product_one_tuples=
+59 realizable=35 not_realizable=24 records=35 witness_capped=0
+CHAR n=126 id=[ 126, 8 ] field=Q(sqrt-7) deg=6 schur=1 S_order=6 primes=
+[ 2, 3, 7 ] all_norms=false mode=direct weil_data=108 with_product_one_tuples=
+47 realizable=15 not_realizable=32 records=15 witness_capped=0
+CHAR n=168 id=[ 168, 11 ] field=Q(sqrt-7) deg=6 schur=1 S_order=6 primes=
+[ 2, 3, 7 ] all_norms=false mode=direct weil_data=560 with_product_one_tuples=
+104 realizable=19 not_realizable=85 records=19 witness_capped=0
+CHAR n=168 id=[ 168, 20 ] field=Q(sqrt-7) deg=6 schur=1 S_order=6 primes=
+[ 2, 3, 7 ] all_norms=false mode=direct weil_data=827 with_product_one_tuples=
+129 realizable=16 not_realizable=113 records=16 witness_capped=0
+CHAR n=168 id=[ 168, 21 ] field=Q(sqrt-7) deg=6 schur=2 S_order=0 primes=
+[ 2, 3, 7 ] all_norms=false mode=excluded weil_data=
+1640 with_product_one_tuples=98 realizable=14 not_realizable=84 records=
+0 witness_capped=0
+CHAR n=168 id=[ 168, 23 ] field=Q(sqrt-7) deg=6 schur=2 S_order=0 primes=
+[ 2, 3, 7 ] all_norms=false mode=excluded weil_data=
+424 with_product_one_tuples=80 realizable=30 not_realizable=50 records=
+0 witness_capped=0
+CHAR n=168 id=[ 168, 42 ] field=Q(sqrt-7) deg=3 schur=1 S_order=4 primes=
+[ 2, 3, 7 ] all_norms=false mode=direct weil_data=39 with_product_one_tuples=
+39 realizable=39 not_realizable=0 records=39 witness_capped=0
+TOTAL field=Q(sqrt-7) groups_scanned=203 faithful_K_characters=8 weil_data=
+3767 with_product_one_tuples=562 realizable=173 not_realizable=
+389 realizable_direct=129 realizable_lemmaC=0 realizable_excluded=44 records=
+129 witness_capped=0 brute_force_agreements=518
