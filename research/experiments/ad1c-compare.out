@@ -1,0 +1,20 @@
+AC.2 reduced records (keys): 209
+distinct AC.2 data (id, class multiset), character label ignored: 169
+AC.2 data found among the scan's realizable data: 169
+MISSING (AC.2 datum not realizable in the scan): 0
+AC.2 data that occur under both labels chi and conj(chi): 40
+AC.2 keys whose class labels agree with the scan numbering: 209
+PER GROUP: id realizable_in_scan matched_by_AC2 AC2_data extra(scan only)
+  GROUP [21, 1] 5 5 5 0
+  GROUP [42, 2] 35 35 35 0
+  GROUP [126, 8] 15 15 15 0
+  GROUP [168, 11] 19 19 19 0
+  GROUP [168, 20] 16 16 16 0
+  GROUP [168, 21] 14 14 14 0
+  GROUP [168, 23] 30 26 26 4
+  GROUP [168, 42] 39 39 39 0
+EXTRA (realizable in the scan, not an AC.2 reduction): 4
+  EXTRA [168, 23] [2, 2, 2, 5] generating=504
+  EXTRA [168, 23] [5, 6, 6, 6] generating=504
+  EXTRA [168, 23] [7, 7, 7] generating=504
+  EXTRA [168, 23] [11, 11, 11] generating=504
