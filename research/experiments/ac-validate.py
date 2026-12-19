@@ -1,6 +1,8 @@
 """AC.1 exact validation of the AB.1 discriminant method.
 
 Run: python3 research/experiments/ac-validate.py
+(Phase AE: cover() also returns the form G, the deck matrix M and the kernel basis K;
+the checks run under main(), so ae1-invariants.py can import cover(). Output unchanged.)
 
 For a cyclic cover C: y^n = prod (x - b_i)^{a_i} of P^1 (all b_i on a circle, in
 the given cyclic order, sum a_i = 0 mod n), build the cell structure lifted from
@@ -272,7 +274,7 @@ def cover(n, a):
     assert d.denominator == 1
     s = isqrt(abs(d.numerator))
     assert s * s == abs(d.numerator)
-    return dict(genus=genus, rank_new=rank, s=s)
+    return dict(genus=genus, rank_new=rank, s=s, G=G, M=M, K=K)
 
 def val(x, p):
     v = 0
@@ -287,39 +289,43 @@ def signature(n, a, inH):
     d = {j: -1 + sum(frac(Fr(-j * x, n)) for x in a) for j in units}
     return (sum(d[j] for j in units if inH(j)), sum(d[j] for j in units if not inH(j)))
 
-results = []
-# --- validation: Silaev's nonsplit families over Q(sqrt-3) (2 inert, 3 = N(sqrt-3)) ---
-inH3 = lambda n: (lambda j: j % 3 == 1)
-silaev_6 = [(1,1,1,3,4,4,5,5), (1,1,2,2,3,5,5,5), (1,1,2,3,4,4,4,5), (1,1,3,3,3,4,4,5),
-            (1,2,2,2,3,4,5,5), (1,2,2,3,3,3,5,5), (1,2,2,3,4,4,4,4), (1,2,3,3,3,4,4,4),
-            (1,3,3,3,3,3,4,4), (2,2,2,2,3,4,4,5), (2,2,2,3,3,3,4,5), (2,2,3,3,3,3,3,5)]
-cases = [(18, (1, 4, 4, 9))] + [(6, a) for a in silaev_6]
-for n, a in cases:
-    sig = signature(n, a, inH3(n))
-    out = cover(n, a)
-    assert out['rank_new'] == 12 and sig[0] == sig[1] == 3, (n, a, sig, out)
-    v2 = val(out['s'], 2)
-    cls = 'nonsplit' if v2 % 2 else 'split'
-    results.append(('Q(sqrt-3)', n, a, out['genus'], out['s'], v2, cls))
-    print('VALIDATE n=%d a=%s genus=%d s=%d v2(s)=%d -> %s' % (n, a, out['genus'], out['s'], v2, cls))
-    sys.stdout.flush()
-gate = all(r[-1] == 'nonsplit' for r in results)
-print('GATE (all thirteen reported nonsplit):', gate)
-
-# --- extra test data: rigid CM points over Q(sqrt-7) with n = 21, 42, N = 3 ---
-inH7 = lambda j: (j % 7) in (1, 2, 4)
-for n in (21, 42):
-    seen = set()
-    for a in combinations_with_replacement(range(1, n), 3):
-        if sum(a) % n or gcd(n, *a) != 1:
-            continue
-        sig = signature(n, a, inH7)
-        if sig != (3, 3):
-            continue
+def main():
+    results = []
+    # --- validation: Silaev's nonsplit families over Q(sqrt-3) (2 inert, 3 = N(sqrt-3)) ---
+    inH3 = lambda n: (lambda j: j % 3 == 1)
+    silaev_6 = [(1,1,1,3,4,4,5,5), (1,1,2,2,3,5,5,5), (1,1,2,3,4,4,4,5), (1,1,3,3,3,4,4,5),
+                (1,2,2,2,3,4,5,5), (1,2,2,3,3,3,5,5), (1,2,2,3,4,4,4,4), (1,2,3,3,3,4,4,4),
+                (1,3,3,3,3,3,4,4), (2,2,2,2,3,4,4,5), (2,2,2,3,3,3,4,5), (2,2,3,3,3,3,3,5)]
+    cases = [(18, (1, 4, 4, 9))] + [(6, a) for a in silaev_6]
+    for n, a in cases:
+        sig = signature(n, a, inH3(n))
         out = cover(n, a)
-        assert out['rank_new'] == 12
-        v3 = val(out['s'], 3)
-        cls = 'nonsplit' if v3 % 2 else 'split'
-        print('CM n=%d a=%s genus=%d s=%d v3(s)=%d -> %s' % (n, a, out['genus'], out['s'], v3, cls))
+        assert out['rank_new'] == 12 and sig[0] == sig[1] == 3, (n, a, sig, out)
+        v2 = val(out['s'], 2)
+        cls = 'nonsplit' if v2 % 2 else 'split'
+        results.append(('Q(sqrt-3)', n, a, out['genus'], out['s'], v2, cls))
+        print('VALIDATE n=%d a=%s genus=%d s=%d v2(s)=%d -> %s' % (n, a, out['genus'], out['s'], v2, cls))
         sys.stdout.flush()
-print('all assertions passed')
+    gate = all(r[-1] == 'nonsplit' for r in results)
+    print('GATE (all thirteen reported nonsplit):', gate)
+
+    # --- extra test data: rigid CM points over Q(sqrt-7) with n = 21, 42, N = 3 ---
+    inH7 = lambda j: (j % 7) in (1, 2, 4)
+    for n in (21, 42):
+        seen = set()
+        for a in combinations_with_replacement(range(1, n), 3):
+            if sum(a) % n or gcd(n, *a) != 1:
+                continue
+            sig = signature(n, a, inH7)
+            if sig != (3, 3):
+                continue
+            out = cover(n, a)
+            assert out['rank_new'] == 12
+            v3 = val(out['s'], 3)
+            cls = 'nonsplit' if v3 % 2 else 'split'
+            print('CM n=%d a=%s genus=%d s=%d v3(s)=%d -> %s' % (n, a, out['genus'], out['s'], v3, cls))
+            sys.stdout.flush()
+    print('all assertions passed')
+
+if __name__ == '__main__':
+    main()
