@@ -3,7 +3,7 @@ T1: Gamma_K-coset J = [1, 7, 13] (units fixing sqrt-3)
   j=1 Fermat surface character ja=(1, 4, 4, 9) type (0,2) = type of wedge^2 V_j
   j=7 Fermat surface character ja=(7, 10, 10, 9) type (1,1) = type of wedge^2 V_j
   j=13 Fermat surface character ja=(13, 16, 16, 9) type (2,0) = type of wedge^2 V_j
-  splitting choices x perfect matchings with all pairs Hodge pairs (for every unit u): 27
+  splitting choices x perfect matchings with all pairs Hodge pairs (for every unit u): 27; distinct splitting choices among them: 27 of 27; matchings per choice: [1]
   Silaev Example 5.4 matching [((1, 4, 13), (10, 9, 17)), ((4, 9, 5), (13, 16, 7)), ((7, 10, 1), (16, 9, 11))]: all Hodge pairs, and it is among those found
     pair (1, 4, 13) | (10, 9, 17) : (u, hol(u.x), hol(u.y)) = [(1, True, False), (5, True, False), (7, True, False), (11, False, True), (13, False, True), (17, False, True)]
     pair (4, 9, 5) | (13, 16, 7) : (u, hol(u.x), hol(u.y)) = [(1, True, False), (5, True, False), (7, False, True), (11, True, False), (13, False, True), (17, False, True)]

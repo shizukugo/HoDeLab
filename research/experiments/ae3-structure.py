@@ -113,7 +113,9 @@ def part1():
         for m in perfect_matchings(curve):
             if all(hodge_pair(n, x, y) for x, y in m):
                 good.append((choice, m))
-    print('  splitting choices x perfect matchings with all pairs Hodge pairs (for every unit u): %d' % len(good))
+    print('  splitting choices x perfect matchings with all pairs Hodge pairs (for every unit u): %d; '
+          'distinct splitting choices among them: %d of 27; matchings per choice: %s'
+          % (len(good), len({c for c, _ in good}), sorted({sum(1 for c2, _ in good if c2 == c) for c, _ in good})))
     silaev = [((1, 4, 13), (10, 9, 17)), ((4, 9, 5), (13, 16, 7)), ((7, 10, 1), (16, 9, 11))]
     assert all(hodge_pair(n, x, y) for x, y in silaev)
     assert any(sorted(map(tuple, map(sorted, m))) == sorted(map(tuple, map(sorted, silaev))) for _, m in good)

@@ -88,3 +88,8 @@ Final report (keep it short)
   - split eightfolds A(T2) × B′ and A_t × X_t ⊂ J(C_t).
   `ae1-invariants.py` reprinted the signatures as integers (format only).
 - 13:50 [AE.2] Wrote 305b (failure table). Next: commit, then AE.3 write-up (305c).
+- 14:00 [AE.3] Wrote 305c: structure, openings O1–O4 with sub-problems and sanity checks.
+  - O1 (Silaev's rigid Fermat model) survives as a verification problem for T1/T2.
+  - O2 (pairing to split eightfolds) survives as a reduction for all nonsplit Q(√−3) sixfolds.
+  - O3 and O4 are negative.
+  Next: commit, then AE.4 note, adversarial review, 305.
