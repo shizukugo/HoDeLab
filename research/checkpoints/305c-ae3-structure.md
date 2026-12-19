@@ -78,3 +78,12 @@ The limit Weil class is the toric class tensored with W(B′). W(B′) ⊂ H²(B
 - No blind review in AE.3.
 - Silaev Prop. 6.1 was not re-derived.
 - The CM types of the boundary points were not computed.
+
+---
+
+**Erratum (appended 2026-12-19, after the adversarial review recorded in [ae-silaev-bottleneck.md](../notes/ae-silaev-bottleneck.md) §5a; the text above is unchanged).**
+1. **§4 and the table row O4.** The point t = −1 is CM by Q(ζ₃₆), with a primitive type, and is not of Fermat type of degree ≤ 20 (`ae3-structure.out` Part 4). Only the boundary limits have Fermat degree dividing 18.
+2. **§1, Cor. 5.2 reading.**
+   - "Projecting to W uses the K-action" is replaced: the Pontryagin image already lies in the line ℓ_J ⊂ W ⊗ C.
+   - A missing step is added: the three Γ_K-conjugate terms of the rational Fermat class can cancel in ℓ_J. They are separated by character projectors built from automorphisms, and rationality of Alg ∩ W then gives all of W.
+3. **O2.** The pairing surface S must have class ≡ det A, not only [−2]. The descent is written out as Lemma 2 in the note.

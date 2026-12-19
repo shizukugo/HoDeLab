@@ -227,12 +227,30 @@ def part3(dA, dB, dBp):
     print('T1: A_t x X_t inside J(C_t) is an eightfold of Weil type, signature (4,4), det class %s, split: %s'
           % (class_label(dA1 * dX), same_class(dA1 * dX, 1)))
     assert kX == 2 and sigX == (1, 1) and same_class(dA1 * dX, 1)
+    print()
+
+def part4():
+    print('== Part 4: the CM point t = -1 of T1 ==')
+    # y^18 = x (x^2-1)^4; u = x^2 gives y^36 = u (u-1)^8, i.e. the Z/36-cover with exponents (1, 8, 27)
+    n, a = 36, (1, 8, 27)
+    g = ae1.genus(n, a)
+    assert g == ae1.genus(*T1)
+    U = units(n)
+    dims = {k: dj(n, a, k) for k in U}
+    assert sum(dims.values()) == 6 and all(v in (0, 1) for v in dims.values())
+    Phi = sorted(k for k in U if dims[k] == 1)
+    stab = [u for u in U if sorted((u * k) % n for k in Phi) == Phi]
+    print('t=-1: Z/36-cover (1,8,27), genus %d; rho^2 = sigma, and the sigma-new part is the rho-new part '
+          '(units of Z/18 lift to all %d units of Z/36), dimension %d, L-rank 1' % (g, len(U), sum(dims.values())))
+    print('CM type Phi = %s; stabilizer {u : u Phi = Phi} = %s; primitive: %s' % (Phi, stab, stab == [1]))
+    assert stab == [1]
     print('all assertions passed')
 
 def main():
     part1()
     dA, dB, dBp = part2()
     part3(dA, dB, dBp)
+    part4()
 
 if __name__ == '__main__':
     main()

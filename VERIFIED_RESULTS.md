@@ -1,5 +1,15 @@
 # Result register · not a certificate of the conjecture
 
+**PROVED — 305 (Phase AE), internally checked; exact computation; reviewed adversarially (not blind); not "verified".** [ae-silaev-bottleneck.md](research/notes/ae-silaev-bottleneck.md):
+- Lemma 1: a nonsplit (3,3) hermitian form over Q(√−3) has Witt index 2. So degenerations of nonsplit Weil sixfolds have toric K-rank ≤ 2 (cf. Brosnan, preprint).
+- Lemma 2: algebraicity of W on A × S descends to A. For a nonsplit sixfold A, the product A × S is split iff det S ≡ det A.
+- Exact invariants of T1 = (18;1,4,4,9) and T2 = (6;1,3,3,3,3,3,4,4): polarization types, dets, very general Aut.
+- T2 boundary data, B of class [2] and B′ of class [−2].
+- A_t × X_t ⊂ J(C_t) is a split eightfold.
+- t = −1 is a simple CM point, CM by Q(ζ₃₆).
+- Exact check of the finite steps of Silaev §5.
+Scripts `ae1-invariants.py` and `ae3-structure.py`.
+
 **PROVED — 304a addendum (AD.1 close), internally checked; exact computation; not blind-reviewed.** [ad1-close.md](research/notes/ad1-close.md): every Weil sixfold over $\mathbf Q(\sqrt{-7})$ or $\mathbf Q(\sqrt{-2})$ arising as the $\chi$-part of a $G$-cover of $\mathbf P^1$ (any $G$, branch points anywhere) with Schur index 1 and $|G/\ker\chi|\le168$ is split, for the polarization induced from $JC$. Evidence: exact faithful scans (`ad1c-scan.g`), classes by `ac2-disc.py` (Q(√-7): 129 data and all 147 braid orbits split; Q(√-2): 1 510 data split and every tuple split by Corollary C), Lemma E and Corollary C* (new, internally checked). Commit `3d5898b`.
 
 **PROVED — 304, blind-reviewed (AD.3) where marked.** [Splitness note](research/notes/splitness-note.md): Lemmas 1, 2, A, B, Corollary C and the $F_{21}$ Proposition (every $F_{21}$ Weil sixfold split, every component) PROVED and verified by one blind review ([review](research/reviews/ad3-splitness-review.md)); Lemma D PROVED. COMPUTED (commit `42240f1`): none of the 377 AC.2 data without a witness is realizable; full faithful scan $|G|\le168$: $\mathbf Q(\sqrt{-7})$ 173 realizable data, 129 computed split, 44 index-2; $\mathbf Q(\sqrt{-2})$ 1 596 realizable, 113 computed split, 1 397 split by Corollary C (328 also computed), 86 index-2. No nonsplit class. Pair/bigonal transport relabelled CONDITIONAL. See [304](research/checkpoints/304-phase-ad.md).

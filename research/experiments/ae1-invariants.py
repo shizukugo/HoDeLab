@@ -351,6 +351,19 @@ def main():
     print('GEOMETRIC_FAMILIES (classes modulo S_N and (Z/n)^*): %d' % len(fam))
     for c, members in sorted(fam.items()):
         print('  FAMILY %s <- %s' % (c, members))
+    # Silaev Prop. 3.1 counts 36 Weil-type families for (N; n) = (8; 3, 4, 6). Recount both conventions.
+    from itertools import combinations_with_replacement
+    tot_sn, tot_units = 0, 0
+    per = []
+    for n in (3, 4, 6):
+        data = [a for a in combinations_with_replacement(range(1, n), 8)
+                if sum(a) % n == 0 and gcd(n, *a) == 1 and dj(n, a, 1) == 3]
+        classes = {canon(n, a) for a in data}
+        per.append((n, len(data), len(classes)))
+        tot_sn += len(data)
+        tot_units += len(classes)
+    print('N8_WEIL_DATA (n, count modulo S_8, count modulo S_8 x units): %s; totals %d and %d '
+          '(Silaev Prop. 3.1 states 36 "up to the action of S_N and of (Z/n)^*")' % (per, tot_sn, tot_units))
     print()
 
     for name, (n, a) in (('T1', T1), ('T2', T2)):

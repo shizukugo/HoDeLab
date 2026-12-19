@@ -22,6 +22,7 @@ GEOMETRIC_FAMILIES (classes modulo S_N and (Z/n)^*): 7
   FAMILY (1, 2, 3, 3, 3, 4, 4, 4) <- [(1, 2, 3, 3, 3, 4, 4, 4), (2, 2, 2, 3, 3, 3, 4, 5)]
   FAMILY (1, 3, 3, 3, 3, 3, 4, 4) <- [(1, 3, 3, 3, 3, 3, 4, 4), (2, 2, 3, 3, 3, 3, 3, 5)]
   FAMILY (1, 4, 4, 9) <- [(1, 4, 4, 9)]
+N8_WEIL_DATA (n, count modulo S_8, count modulo S_8 x units): [(3, 1, 1), (4, 4, 4), (6, 31, 22)]; totals 36 and 27 (Silaev Prop. 3.1 states 36 "up to the action of S_N and of (Z/n)^*")
 
 == T1: n=18 a=(1, 4, 4, 9) ==
 GENUS 12  N=4  family_dim=1  cone_orders=(18, 9, 9, 2)

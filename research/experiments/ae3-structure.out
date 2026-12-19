@@ -44,4 +44,8 @@ B' (Weil surface, det class -2) is anisotropic: True
 A(T2) x B': eightfold det class 1, split (det = +1 mod norms): True
 T1: order-6 part X_t of J(C_t) (new part of the Z/6-cover (1,4,4,3)), K via sigma (delta = 2 sigma^2 + 1): K-dim 2, signature (1, 1), det_K h=-72 class -2
 T1: A_t x X_t inside J(C_t) is an eightfold of Weil type, signature (4,4), det class 1, split: True
+
+== Part 4: the CM point t = -1 of T1 ==
+t=-1: Z/36-cover (1,8,27), genus 12; rho^2 = sigma, and the sigma-new part is the rho-new part (units of Z/18 lift to all 12 units of Z/36), dimension 6, L-rank 1
+CM type Phi = [1, 5, 7, 11, 19, 23]; stabilizer {u : u Phi = Phi} = [1]; primitive: True
 all assertions passed

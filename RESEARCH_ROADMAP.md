@@ -1,5 +1,11 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 305 (Phase AE).** Complete; AF not started.
+Recommended next tests:
+1. A blind review of Silaev §5 on T1, then T2.
+2. An exact discriminant and period-rank check of Severn's G₃₂ family with the AC.2/AD machinery.
+Awaiting the user.
+
 **HEURISTIC — 304a addendum.** AD.1 closed for $|G/\ker\chi|\le168$ (both fields, all braid orbits, index-1 characters). AD.2 not started; awaiting the user.
 
 **HEURISTIC — 304.** Phase AD complete: consolidated note written and blind-reviewed; no nonsplit family over $\mathbf Q(\sqrt{-7})$, $\mathbf Q(\sqrt{-2})$ within $|G|\le168$. No further phase. Specialist questions in [304](research/checkpoints/304-phase-ad.md).

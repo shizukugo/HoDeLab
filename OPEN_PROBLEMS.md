@@ -1,5 +1,12 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 305 (Phase AE).** See [305](research/checkpoints/305-phase-ae.md).
+1. Blind verification of Silaev Prop. 5.1–5.3 and 6.1. His Thm B claims, unrefereed, that W is algebraic on every member of the 13 nonsplit Q(√−3) families.
+2. Algebraicity of W on split Q(√−3) Weil eightfolds A × S. By Lemma 2 this would give every nonsplit Q(√−3) sixfold. Markman's semiregularity is "special to genus 3".
+3. A polarization-respecting log-semiregularity argument at toric K-rank 2.
+4. A family of curves dominating the 9-dimensional nonsplit locus. Severn's G₃₂ claim is unrefereed.
+5. Whether a split polarization exists at the T1 CM point t = −1.
+
 **UNVERIFIED-OPEN — 304a addendum.** After AD.1 close: faithful quotients of order above 168; the index-2 characters `[168,21]`, `[168,23]`, `[96,123]`; other fields; $K$ not acting through the centre as $\mathbf Q(\chi)$; sums of isotypic parts; positive-genus bases; other polarizations; Hodge groups. The “other components” item of the splitness note §5 is closed for $|G/\ker\chi|\le168$ ([ad1-close.md](research/notes/ad1-close.md)); the note itself is left as written.
 
 **UNVERIFIED-OPEN — 304.** After Phase AD (see [note §5](research/notes/splitness-note.md)): groups of order above 168; the Schur-index-2 characters `[168,21]`, `[168,23]` ($\mathbf Q(\sqrt{-7})$) and `[96,123]` ($\mathbf Q(\sqrt{-2})$); braid orbits not computed for the directly computed characters; non-central $K$-actions and sums of isotypic parts; Hodge groups of the families. The 303-final items “377 data without a witness” and “branch points in $\ker\rho$” are closed by AD.1 (not realizable; reduced to the faithful scan).

@@ -34,3 +34,10 @@ All of these were fetched by the scout on 2026-12-19. None is refereed, and none
 **CITED ✓.** C. Voisin, [*A counterexample to the Hodge conjecture for Kaehler varieties*](https://arxiv.org/abs/math/0112247), IMRN 2002, Thm 1 and §3: "Our example will be of Weil type". It is a general 4-dimensional complex torus of Weil type for Q(i) on which every analytic coherent sheaf has c₂ = 0. Any argument that would produce Weil classes from coherent sheaves on all Weil-type tori, polarized or not, is therefore false. Every opening in AE.3 is tested against this.
 
 **Unverified / pending.** No blind review. Singerman 1972 and Shioda 1981 were not fetched directly; they are cited through secondary sources. Severn and rStation 56 were not checked beyond their statements.
+
+---
+
+**Erratum (appended 2026-12-19, after the adversarial review recorded in [ae-silaev-bottleneck.md](../notes/ae-silaev-bottleneck.md) §5a; the text above is unchanged).**
+1. **CM-specialization row.** "the point t = −1 are CM and of Fermat type, with degree dividing 18" is wrong for t = −1. With u = x², C₋₁ is the Z/36-cover (1,8,27). Its new part is a simple CM sixfold with CM field Q(ζ₃₆) and primitive type {1,5,7,11,19,23} (`ae3-structure.out` Part 4). It is not of Fermat type of degree ≤ 20, so Shioda's m ≤ 20 does not cover it. The statement remains correct for the boundary limits.
+2. **Markman row.** "det ≡ −2 for every compatible polarization" holds for the very general member (End⁰ = L). At special members with larger End⁰, e.g. t = −1, Silaev Lemma 2.1 allows other classes; this was not computed.
+3. **Schoen 1998 row.** The class reached is the split class [−1]. van Geemen 7.3 and Markman §1 say so, and a sketch via maximal degeneration is in the note §2.

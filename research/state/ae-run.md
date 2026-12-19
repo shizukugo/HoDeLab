@@ -93,3 +93,13 @@ Final report (keep it short)
   - O2 (pairing to split eightfolds) survives as a reduction for all nonsplit Q(√−3) sixfolds.
   - O3 and O4 are negative.
   Next: commit, then AE.4 note, adversarial review, 305.
+- 14:10 [AE.4] Wrote the note `research/notes/ae-silaev-bottleneck.md`.
+- 14:25 [AE.4] Adversarial review (subagent AEReferee): minor revision, with one major error. The note called t = −1 "Fermat degree | 18"; it is in fact CM by Q(ζ₃₆), primitive.
+  - Fixed in the note.
+  - Errata appended to 305b and 305c.
+  - Scripts extended: `ae1` `N8_WEIL_DATA` (36 modulo S₈, 27 modulo units); `ae3` Part 4 (CM type at t = −1).
+  - Report saved verbatim to `research/reviews/ae-bottleneck-review.md`.
+- 14:35 [AE.4] Wrote 305.
+  - Updated the seven principal records: RESEARCH_STATE top line, VERIFIED_RESULTS, OPEN_PROBLEMS, FAILED_APPROACHES, ROADMAP, BIBLIOGRAPHY (12 entries) and PROOF_DEPENDENCIES (8 AE nodes; JSON valid).
+  - AGENTS.md pointer set to 305, next free 306.
+- **Run ended.** AF not started. Final commit follows this entry.

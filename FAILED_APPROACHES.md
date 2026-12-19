@@ -1,5 +1,17 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 305 (Phase AE), failures and corrections recorded.**
+1. The AE premise that Silaev's 13 families are where "known methods fail" is not supported by the source. Silaev Thm B claims algebraicity there (unrefereed).
+2. Refereed methods do fail, at exact steps:
+   - Markman: the X × X̂ start forces det (−1)ⁿ;
+   - Schoen 1988: needs simple exponents;
+   - Schoen 1998: reaches the split class only;
+   - Moonen–Zarhin: dimension ≤ 5;
+   - Hazama: nondegeneracy;
+   - degenerations and CM points: need variational HC.
+3. Error in 305b (first version), corrected by appended erratum: the T1 point t = −1 is CM by Q(ζ₃₆), not of Fermat degree dividing 18.
+4. Silaev's count of 13 families is modulo S_N only for n = 6. There are 7 geometric families.
+
 **HEURISTIC — 304a addendum, corrections recorded.** (1) `ac2-faithful.g` (AC.2) covered only the $\mathbf Q(\sqrt{-2})$ quotient orders dividing survivor orders (12 orders), not all $n\le168$ with $8\mid n$; its “every faithful datum” claim in [ac2-search.md](research/notes/ac2-search.md) is correct only for those orders. The full scan is `ad1c-scan.g`. (2) One witness tuple per branch datum decides only one connected family: 18 of the 129 index-1 $\mathbf Q(\sqrt{-7})$ data have two braid orbits (`ad1c-braid-c.out`). AC.2 and the earlier AD run are left as written.
 
 **HEURISTIC — 304, additions.** (1) Random witness search (AC.2) cannot decide realizability: all 377 data it left open have no generating tuple; the exact Möbius count is needed. (2) wedderga 4.10.5 `SchurIndexByCharacter` returns 1 for the faithful $\mathbf Q(\sqrt{-2})$-character of `SmallGroup(96,123)`, but the index is 2 (certificate in `ad1b-disc.py`); a search for a rank-one rational idempotent there failed, as it must. Schur indices used in AC.2/AD are now certified independently (a subgroup with $\dim\rho^S=1$, or the certificate). (3) AB.1 table entry “not decided” for the rigid point $n=28$: split by the prime-support corollary (2 and 7 are norms); AB.1 left as written. (4) The AC.2 survivor run is not bit-for-bit reproducible for PSL(3,2) (character label 2 vs 3, different witnesses); verdicts unaffected ([304a](research/checkpoints/304a-ad1-exact.md)).
