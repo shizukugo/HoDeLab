@@ -1,0 +1,29 @@
+Node v22.23.2
+M10, 6..10000: first positive cap 45 first integer overlap { d: 113, minC: 87n, maxC: 87n }
+VC6 sextic Hilbert identity n=1..512
+M9, s, c, D(2s) 3 141n 462n
+M9, s, c, D(2s) 4 546n 1287n
+M9, s, c, D(2s) 8 12642n 20349n
+M9, s, c, D(2s) 48 61990650n 79208745n
+KT6 at s=3, e=12: nodes, KH dimension 8748n 8747n
+M11/M17: Hodge dimensions 208 866 208 coordinate avoidance tests 1248
+M15 q, twist/d 2n 3n
+M15 q, twist/d 3n 11n
+M15 q, twist/d 4n 50n
+M15 q, twist/d 5n 274n
+Exact arithmetic checks passed.
+Node v22.23.2 M32: e, circuit sizes, deficiencies (pair, disjoint, kernel, square)
+5 20 21 1 1 1 3
+6 30 31 1 1 1 3
+7 42 43 1 1 1 3
+Kernel example: mixed kernel (1,-2,-3), inverse first normal diagonal -1/4
+Q5: weighted square, meeting and disjoint difference squares 48 24 26
+M37: 2674 parameter estimates; minimum strict margin 7
+M39: 168 Hilbert rows; minimum sampled c=8b ratio 5417/20349; n=2 limiting ratio 205391/524288
+M41: c=4, nonreduced length 512, transverse multiplication Gram determinant -307096807709815603200000000000
+M41: c=5, nonreduced length 1250, transverse multiplication Gram determinant -43788118467563623066372150485543750000000000000000
+M41: c=8, nonreduced length 8192, transverse multiplication Gram determinant -2365006045451163050827769282011783746216826142755484140558983953243040877919010514973552472835838603742412800000000
+M41: c=12, nonreduced length 41472, transverse multiplication Gram determinant -5128373258886102637559411255240076597367899471437891306983976686686803131084597997213442821519732705714012574742749884830989308958780054359921896616398409383196932717053691043025380069238374400000000000000
+P257 incidence margins: 6301,4967,3962,3631,4307,6311 block 1: 24768 -> 24767
+M48 sextic twists (raw,intrinsic,weight 2,weight 3): 10584 5544 2772 1848
+sign(2,4) seed=1 ones=413 middle rank=200, kernel=26, product ranks=903,847

@@ -1,0 +1,5 @@
+# 176 · Actual curve-factor splittings and mixed K3 products
+
+[IX.30](../proofs/ix-cyclotomic-mixed.md), [lattice audit](../reviews/ix-cyclo-lattices-ref.md), [geometric strengthening](../reviews/ix-cyclo-geo-ref.md) and [independent audit of the strengthening](../reviews/ix-odd-half-ref.md). Rational Hermitian transport to actual donors and a partial trace algebraize every mixed Hodge map in the transfer ranges. In particular an Eisenstein input suffices against any K3. For every purely nonsymplectic automorphism of odd order $m\ge5$ change the diagonal subgroup by taking the normalized K3 generator to the power $(m-1)/2$; a low fixed point forces uniruledness. The successful quotients are rationally connected, yielding the stated Chow-motive conclusion. Prior results on fixed CM factors and Gaussian/Eisenstein transfer are credited in the audits; no priority claim. Dense cubic-domain discs have an actual mixed linear input, but rational transcendental rank 12 there, not 21.
+
+在给定范围内，由曲线因子构造了真实的混合对应。奇数阶情形要改变对角子群。三次实乘区域中的圆盘仍有额外除子，不能由此推出皮卡数一的结论。

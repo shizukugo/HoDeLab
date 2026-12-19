@@ -1,0 +1,7 @@
+# K-9 · A different lattice changes the status of the K-8 test
+
+**Conditional theorem.** Use K-8 and K-3. The second surface $Y_*$ in the boundary pair lies on the quadratic locus of [OpenAI, September 30 preprint, Theorem 1.2](https://raw.githubusercontent.com/openai/math/main/preprints/Algebraic-Kuga-Satake-correspondences-and-Hodge-conjectures-on-a-K3-quadratic-locus-September-30-2026/paper.pdf#page=2). If that exact-correspondence assertion is valid, rational HC holds for this mixed pair. This is **not** an unconditional invocation of the preprint.
+
+Indeed $T_{Y_*}=U\oplus\langle 2,-14,-14,-14\rangle$ over $\mathbf Q$. In $U^2\oplus\langle-1\rangle^4$ take the first $U$, $e+f$ of square $2$ in the second $U$, and the following three vectors in the negative four-square summand:
+$$ (3,2,1,0),\quad(-2,3,0,-1),\quad(-1,0,3,2). $$
+Their pairwise inner products vanish and each square is $-14$. This supplies a rational isometric embedding, whereas the seven-dimensional target of K-P5 was excluded by Witt index. The stated preprint requires no integral ample marking in its rational-embedding version. Its conclusion would give K-8 item 4. K-3 together with published K-P5 for the base then supplies every mixed map. ReviewK independently checked the embedding and this conditional implication. This narrows the need for a direct mixed cycle to the unverified geometric input; it does not establish that input. No statement about all pairs follows.

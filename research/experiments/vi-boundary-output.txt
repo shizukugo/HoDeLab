@@ -1,0 +1,3 @@
+Fermat multiplication: dimensions 426 426 det mod 1009 = 591 middle characters: 1751
+Free projective-bundle coefficients with higher roots zero: 66
+Mixed blowup cubic [A,-B,C,-W]: 2 -3 2 -1 positive boundary volume: 3

@@ -1,0 +1,5 @@
+# 189 · A nonnormal cubic action on K3s from a compact quaternionic period surface
+
+[IX.41](../proofs/ix-hurwitz-nonnormal.md), [review and further fields](../reviews/ix-nonnormal-geo-ref.md), [exact deformation scope](../reviews/ix-nonnormal-lattice-ref.md). For the nonnormal cubic of discriminant 148, conics in the plane of unordered pairs of points on a quaternionic line give actual algebraic multiplication on the full rank-twelve variation. The resulting square theorem is not restricted to very general points of one conic. The changed integral model works in every even degree, including degree two, at Picard number ten. Further positive rows in the audit include nonnormal cubics 229, 257 and 321, quartic fields in rank 16 and quintics in rank 20; distinguish the swept and individual-curve rows. Even a nonsplit lattice at a small conic level is not enough to leave the indicated period subdomain.
+
+已在判别式 148 的非正规实三次域上构造代数作用，可取原始二次极化；这里 Picard 数为十。几何复核另给出非正规三次域和秩二十的五次域构造。没有把实三次的秩十二结果移作秩二十一结论。

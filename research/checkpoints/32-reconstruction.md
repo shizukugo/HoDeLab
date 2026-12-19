@@ -1,0 +1,9 @@
+# 32 · Actual branch bounds, simultaneous roots and exceptional covers
+
+After [31](31-substitutions.md), [V5.15–16](../proofs/v-moving-covers.md) separate fixed classes from finite Hodge orbits: the resultant meridian is semistable after blowing up and the off-resultant meridian is nodal with nonzero top period. Thus very general inverse images acquire no additional rational Hodge directions. [V5.17](../proofs/v-cover-gap.md) bounds the **actual** codimension of every extra branch by $k+1$ from below ($\binom{k+2}{2}-3$ when $dk-1$ is prime). For the rank-one V5.14 examples the exceptional tuples with a detecting divisor below twist $6k$ form a closed set with this bound. It need not be empty by this argument.
+
+[Mixed matrix ranks](../proofs/v-excess.md) increase the actual sextic threshold to 57 with **no** $q=0$ hypothesis. [The centralizer bound](../proofs/v-socle.md) gives the distinct $q=0$ quartic range through 64 and a purely complex-algebra counterexample at 74 for the shortened interval. [Radon](../proofs/v-radon.md) and [base recovery](../proofs/v-base.md) refine the low band: a whole space of roots yields support on its common base modulo the ambient square. Through 45, the sole-linear-generator case needs a translated cubic root cone. The resulting total surface degree bound is 24, not a bound on cycle coefficients. Check the independent review for any qualifications.
+
+The proof is not a consequence of an infinitesimal rank bound alone. Remaining problem: neither a section root in the necessary range nor a non-pullback Hodge variation on a special cover is forced at the rank-416 examples. Look beyond bounded marked supports. Retain the free-module trace exclusion and the upper-twist restriction; no rational counterexample has been found.
+
+中文：在实际余维不超过 57 的范围构造低次支撑；若一般点余差为零，四次支撑的范围可至 64。低余维段另有从共同基底恢复曲面的论证。一般有限代换不会增加有理霍奇方向，例外参数需满足随次数增长的实际余维下界。

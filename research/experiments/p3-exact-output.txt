@@ -1,0 +1,14 @@
+v22.23.2
+R1: 10755 cases, 10193 with a witness
+m=28: plane NS(H)=yes NS(2H)=no; shifted norm allowed mod m but not mod 2m
+m=196: plane NS(H)=yes NS(2H)=no; shifted norm allowed mod m but not mod 2m
+m=1372: plane NS(H)=yes NS(2H)=no; shifted norm allowed mod m but not mod 2m
+M4 tautological: d=4, s=98, Vs mod d=2, NS=true
+M4 split: d=4, s=80, Vs mod d=0, NS=false
+B4 oriented: d=13, s=825587, Vs mod d=11, NS=true
+B4 nonoriented: d=13, s=820260, Vs mod d=6, NS=true
+CX plane: d=9, s=84, Vs mod d=0, NS=false
+CX residual: d=9, s=574, Vs mod d=3, NS=true
+CX scroll: d=9, s=214, Vs mod d=3, NS=true
+CX linked scroll: d=9, s=508, Vs mod d=3, NS=true
+CX4: translated squares and triangular padding passed at the boundary, next modulus, 2^13 and 3^8

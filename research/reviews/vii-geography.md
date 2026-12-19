@@ -1,0 +1,34 @@
+# Geography obstruction for real-cubic K3 correspondences
+
+**Verdict: valid.** The numerical equalities and the exception pertain to the **smooth minimal model** of an irreducible component, not to its singular image in \(S^2\) or an arbitrary blowup. Work over \(\mathbf C\), with rational Betti action. Let \(T=T(S)_{\mathbf Q}\) have rank 21 and \(\operatorname{End}_{\mathrm{HS}}T=E\) totally real cubic. Then \(\rho(S)=1\); the Hodge numbers of \(T\) are \((1,19,1)\).
+
+## 1. What the two projections force
+
+Resolve an irreducible surface \(Z\subset S\times S\), with maps \(f_i:\widetilde Y\to S\). Its action is \(b=f_{2*}f_1^*|_T\in E\). If a projection is nondominant, the map to its image factors through a point or, after resolution, the smooth projective normalization of a curve. Restriction on degree two to that curve factors through a Tate structure and is zero on \(T\). Use adjunction for the second projection. Equivalently, the maps on holomorphic two-forms vanish and \(T\) is simple. Thus any nonscalar component requires two generically finite projections, of degrees \(d_1,d_2\).
+
+Each \(f_i^*T\) lies in \(T(\widetilde Y)\): its pairing with a divisor computes the pairing with an algebraic pushforward on \(S\). These images descend isometrically through point blowdowns to \(T(Y)\) on the minimal model, since all exceptional summands are Tate. Write \(F_i\) for the resulting Hodge embeddings. By the projection formula \(F_i^\dagger F_i=d_i\,1\), \(F_2^\dagger F_1=b\). Cup adjoints are used here, not a norm comparison on just one period line. If the images agree, write \(F_1=F_2 c\) with \(c\in E^\times\). Then \(b=d_2 c\) and \(b^\dagger b=d_1d_2\,1\). On a totally real K3 endomorphism field the adjoint is the identity ([Zarhin](https://doi.org/10.1515/crll.1983.341.193)); in the cubic field this also follows because an involution of order two would have fixed field of index two. Thus \(b^2\in\mathbf Q\), forcing \(b\in\mathbf Q\). If \(b\) is nonscalar the images are distinct, and by simplicity their intersection is zero. This is a direct sum of **Hodge structures**, not in general an orthogonal sum with the two original embeddings. It contains two independent holomorphic two-forms and has rank 42. As a sub-Hodge structure of primitive cohomology it is nondegenerate by polarization.
+
+## 2. Counting the remaining cohomology
+
+On \(Y\) put \(p=p_g(Y)\), \(q=q(Y)\), and \(K=K_Y\). We already have \(p\ge2\). Minimality gives \(K\) nef here: if \(K\cdot C<0\), effectiveness of \(K\) implies \(C\) is a component of an effective canonical divisor with \(C^2<0\); adjunction then gives a smooth rational \((-1)\)-curve. In particular \(K^2\ge0\). Noether's formula, \(e(Y)=2-4q+b_2(Y)\), and \(\chi(\mathcal O_Y)=1-q+p\) give
+
+\[
+b_2(Y)=10+12p-8q-K^2.
+\]
+
+The complement to the two copies in \(T(Y)\) has at least \(p-2\) top and \(p-2\) bottom dimensions. Hence \(b_2\ge42+2(p-2)+\rho(Y)\). At \(p=2\) this is at least 43 whereas the formula gives at most 34. At \(p=3\) it gives \(b_2\ge45\), \(q=0\), \(K^2\in\{0,1\}\).
+
+Noether's inequality \(K^2\ge2p-4\) excludes general type; ruled and Kodaira-zero surfaces have \(p\le1\). Here is an elementary check avoiding both citations. Write \(|K|=D+|M|\) with \(D\) fixed and \(|M|\) without fixed curves. If \(K^2=1\), then \(K\cdot M\le1\) and Hodge index gives \(M^2\le1\). A two-dimensional canonical image in \(\mathbf P^2\) then has degree of map at most one, by intersecting two moving members, which would make \(Y\) rational. If the canonical map is composed with a pencil, a general line of \(\mathbf P^2\) contains at least two fibres in its inverse image: the image curve spans \(\mathbf P^2\). Each moving fibre class pairs positively with big nef \(K\), by Hodge index and its nonnegative square. This contradicts \(K\cdot M\le1\). Thus \(K^2=0\). Here \(K\) is nontrivial numerically, and nefness gives \(K\cdot M=0\). The index theorem gives \(M^2=0\), because the movable square is nonnegative. Thus \(|M|\) is basepoint-free and composed with a pencil. The same reasoning applies to every moving pluricanonical system; hence \(\kappa(Y)=1\). Stein factorization yields a connected smooth general fibre \(F\) of square zero, and \(K\cdot F=0\) gives genus one. Its base is \(\mathbf P^1\) since its one-forms inject into those of \(Y\). In fact the moving part of the canonical system is \(|2F|\): it is complete with three sections and pulled back from the base.
+
+The fibre and an ample class are independent, so \(\rho(Y)\ge2\), with no section required. Now \(\chi(\mathcal O_Y)=4\), \(e(Y)=48\), \(b_2(Y)=46\) and the rank bound forces \(\rho(Y)=2\). The remaining rank-two rational Hodge structure \(P\) has types \((2,0)+(0,2)\) and is positive definite for cup product. Thus
+\[
+T(Y)\simeq T^{\oplus2}\oplus P\quad\text{as rational Hodge structures}.
+\]
+Its holomorphic line has only two choices after fixing the plane, its quadratic form, and a marking. There can be no reducible fibre: each proper component of a connected reducible fibre has negative square (intersect it with the total fibre) whereas \(F^\perp\) in the rank-two Néron–Severi lattice is the null line \(\mathbf QF\). Irreducible singular fibres and multiple irreducible fibres are **not** ruled out.
+
+## 3. Scope and an additional exclusion
+
+A signed rational sum of cycles with total action \(\theta\notin\mathbf Q\) must contain at least one nonscalar component. Thus every such representation needs a component of geometric genus at least four or an exceptional minimal properly elliptic component as above. Every collection of general-type components of genus \(p_g\le3\), together with arbitrary components inducing only scalars, misses \(\theta\). These are conditional constraints on any representation; they do not prove that \(\theta\) is algebraic, that the elliptic case exists, or that the bound applies to arbitrary auxiliary correspondences factored through other varieties.
+
+In the elliptic exception neither projection can be Galois, so both degrees are at least three. Indeed, a finite deck group of the induced extension of function fields acts birationally preserving the Iitaka fibration. Its quotient is birational to \(S\) and inherits a rational pencil with connected general fibre dominated by an elliptic curve: one obtains it from the invariant subfield of the Iitaka base, with connectedness after Stein factorization. On any blowup \(S'\to S\) resolving this pencil, \(K_{S'}\) is effective exceptional, and every exceptional prime has positive coefficient. Adjunction for a smooth general fibre gives \(2g-2=K_{S'}\cdot F\ge0\); equality would make all exceptional primes vertical. Then \(F\) is pulled back numerically from a nonzero square-zero class on the Picard-one K3, impossible. Dominating a Picard-one K3 by a *nongalois* genus-one family does not by itself give a pencil on the target.
+

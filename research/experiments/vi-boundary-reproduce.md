@@ -1,0 +1,7 @@
+# Exact diagnostics for the rigid boundary and inverse cubic
+
+Run `node research/experiments/vi-boundary.mjs` at the project root (Node.js v22.23.2); compare with the [captured output](vi-boundary-output.txt). The [self-contained source](vi-boundary.mjs) has no external packages.
+
+* For [M128](../counterexamples/vi-rigid-boundary.md) the input is the integer matrix of multiplication by $(x_0+\cdots+x_5)^{12}:R_6\to R_{18}$ on monomials with all exponents at most four, in lexicographic order. Gaussian elimination modulo 1009 certifies a nonzero integer determinant if the residue is nonzero. The characteristic-zero conclusion here concerns that **matrix** only: neither Betti rationality of a particular complex residue vector, nor existence of a cycle, nor a theorem about varieties in finite characteristic follows from the computation. Betti rationality and the actual marked germ are handled separately in the proof.
+* For [M129](../proofs/vi-positive-classes.md) the polynomial is the product of factors with roots 2 through $j+1$ and $r-j$ further roots zero, for $2\le j\le r\le12$. The test checks the free coefficient at projective-bundle exponent $r-j$; it is not a verification of Hodge–Riemann for a limit metric.
+* For [M130](../proofs/vi-inverse-boundary.md) all intersections are evaluated in $\mathbf Z[a,b]/(a^3,b^4)$, integrating the coefficient of $a^2 b^3$. The input is $[S]=ab^2$, $H=a+b$, $\beta=ab-a^2$. This checks the nonzero-volume equality case without inferring other centers exist.

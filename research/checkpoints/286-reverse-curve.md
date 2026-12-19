@@ -1,0 +1,9 @@
+# 286 · Switching the two curves at simultaneous inertia
+
+[IX.145](../proofs/ix-moving-value.md) survives both independent checks. For one moving sign value and a fixed **good** one the elementary two-push test excludes finite vectors. With only one new value and old branch inertia the conclusion can fail even on an infinite irreducible elliptic system: see the Legendre example and exact tests in [IX.145c](../reviews/ix-affine-center-ref.md). Do not apply the old open proof there.
+
+Instead [IX.145d §§7–8](../reviews/ix-boundary-sectors-ref.md), checked in [IX.145e §§1–3](../reviews/ix-curve-switch-ref.md), reverse the two curves. Spread the class after finite cover of the moving parameter, keep the reverse **complete** curves over an affine open in the old base, and project to the odd–odd sector. The odd direct image one degree below the fibre class then vanishes. Mixed curve HC and Hilbert spread suffice by the injective edge map. This uses a moving branch, not an arbitrary fixed twist. The low-dimensional mixed input uses the split Weil-fourfold theorem of Floccari–Fu; it does not require a general CM theorem. Together with [IX.145b](../reviews/ix-kuga-boundary-audit.md) and the simultaneous-inertia verification of IX.145d this gives rational HC on the indicated compactifications of all twisted relative powers for abelian dimension at most three, with all old monodromies and an arbitrary fixed odd branch set, for very general moving value. In total dimension at most four the conclusion is birationally independent. Higher-dimensional external-input variants stay separate.
+
+[IX.140f](../reviews/ix-sixfold-prym-ref.md) and [140g](../reviews/ix-prym-length-ref.md) address the distinct integral problem for chosen abelian schemes of relative dimension six. Do not promote the new $(1,4,1)$ case from a divisibility computation alone.
+
+旧分支处一般不能照用两个好分支的论证。交换参数曲线和基曲线，用完整的反向覆盖及奇–奇投影，保留指定紧化和非常一般参数的限制。

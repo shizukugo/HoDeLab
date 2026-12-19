@@ -1,0 +1,23 @@
+# C6 · Transitive nodal-family criterion
+
+Combine [C2–C3](../proofs/link-only.md) with [C4–C5](../lemmas/oriented-nodes.md). Let $X$ be a smooth connected projective complex fourfold with $b_2(X)=1$, $A$ very ample, $h=c_1(A)$, $V=\int_X h^4$, and $T$ the torsion exponent of $H_2(X,\mathbf Z)$ (one when trivial). No estimate of the dimension of the primitive rational Hodge space is required for the following equivalence.
+
+**Claim.** The primitive middle algebraic subspace $P_A$ is nonzero if and only if for some integer $d\ge2$ there is a smooth connected complex quasi-projective parameter space with a family of nodal sections of $|A^d|$ such that:
+
+1. the incidence of their $s>0$ nodes is finite étale and connected over the parameter space;
+2. $b_4(D)=2$ for a fiber $D$;
+3. $V T^2 s$ is not a square modulo $d$.
+
+In (1) the finite étale condition concerns the **map**, connectedness its total space, not the individual finite fibers. The conditions involve no test of a chosen homology filling or Hodge period. If $\dim P_H=1$, existence would prove rational HC on this fourfold, not on all fourfolds. For larger $\dim P_H$ a single such family need not detect a prescribed class.
+
+**From a family.** The link pair is locally trivial, and (1) makes the permutation image transitive. By C5 the dimension of the link relation space is $b_4(D)-b_2(X)=1$. The one-dimensional sign test gives a full signed relation. Now C2 applies using (3). Moreover by C4 every orientation-reversing stabilizer loop is excluded on such a family.
+
+**From a known algebraic direction.** Use the single smooth connected surface $Y$ in C3, fixed before $d$, and choose a sufficiently large degree divisible by the indicated prime power. Vary the whole open set of sections through $Y$ having transverse conormal zeros and smooth off $Y$. Take the open in the projective linear system: it is smooth, connected and nonempty. Shrinking to an open for the following incidence arguments is harmless. All nodes lie on $Y$, and the number $s$ is the second Chern number of the twisted conormal bundle, positive and tending to infinity. Their incidence is finite étale: it is proper with simple zero fibers, and the conormal differential is invertible at those zeros.
+
+The conormal values at any two distinct points are independently prescribable: twist to generation, multiply by separating linear forms and pad by forms avoiding the two points, using Serre vanishing for $I_Y^2(d)$ to lift a conormal section. The ordered-pair incidence over $Y\times Y\setminus\Delta$ in the full projective linear system is a projective bundle (constant-rank evaluation kernel). Restriction to the good open is nonempty and irreducible. Thus monodromy is doubly transitive, in particular the node cover is connected. The class of $Y$ orients all local generators consistently: its varying link continuously supplies a primitive generator at each node. In these coordinates monodromy is unsigned and the vector of ones is a relation.
+
+If there were a second independent relation, subtracting its average would give a nonzero vector in the zero-sum representation. For a doubly transitive permutation action this representation is irreducible over $\mathbf C$: its full permutation commutant has dimension two, one per orbit on ordered pairs including the diagonal; the trivial summand has multiplicity one, so the entire complement is one irreducible by complete reducibility. The complexified relation space would then contain a two-coordinate difference. N2's tube-period calculation prohibits this at high degree by separation of two points by the adjoint system. Thus the dimension is exactly one; C5 gives (2). C3 gives (3). This direction uses the short period implication of N2, not N3, Q3, L3 or a Hodge conjecture. It cannot be run starting from an unknown rational Hodge direction instead of $Y$.
+
+**Rejected shortcut.** Do not replace connected incidence and the Betti condition by counting the nodes of a general interpolation problem. Independent point conditions may give no defect at all. Conversely the projective-space grid has a single relation but fails the nonsquare congruence. A transitive family approaching a marked simple Hessian zero at odd order is obstructed by C4.
+
+**Open task CF4.** For the class of fourfolds here with $\dim P_H=1$, construct a family satisfying (1)–(3) without using an initial surface. This is equivalent to HC **on that class of fourfolds**, not a weaker input known from general theory. No reduction of an arbitrary Hodge problem to that class is asserted.

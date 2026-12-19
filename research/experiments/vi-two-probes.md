@@ -1,0 +1,7 @@
+# Reproducing the joint-cylinder and cofactor probes
+
+Node v22.23.2, no packages. From the project root run `node research/experiments/vi-splitting.mjs` and `node research/experiments/vi-cofactors.mjs`. [Splitting input and elimination code](vi-splitting.mjs), [observed output](vi-splitting-output.txt); [closed-gradient input and code](vi-cofactors.mjs), [observed output](vi-cofactors-output.txt). All choices of matrix, monomial order and pivot field are specified in the sources.
+
+The first program verifies an identity over $\mathbf Z$. A nonzero minor modulo 101 proves a characteristic-zero lower bound for the integer polynomial rank; reductions and duality in [M92](../reports/VI_TWO_PROJECTIONS.md) give the corresponding upper bounds and the separate conversion of complex open conditions into rational Hodge examples. The fifth-root search is exact in the cyclotomic quotient; see the [independent geometric proof](../reviews/phase6-fermat-projections.md). These calculations do not verify a Hodge structure over a finite field.
+
+The second computes 36 linearly independent cofactors and a lower bound for the rank of the closedness constraints on 216 unknowns; a true determinant supplies at least one solution. Finite-point sampling can *bound* the whole space from above when sufficiently many independent constraints are exhibited; it never certifies a polynomial identity by non-detection. The [symbolic proof](../proofs/vi-cofactor-prolongation.md) addresses arbitrary $d,N$ independently.

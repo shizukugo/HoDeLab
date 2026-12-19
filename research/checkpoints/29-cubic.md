@@ -1,0 +1,9 @@
+# 29 · A moving root of the first higher moment
+
+Continue [28](28-propagation.md). Full HC-Q remains the target. V5.1–4 survived the first internal review with a correction: quintic Jacobian generators are always ordinary annihilators; IR6 excludes simultaneous higher roots, not annihilators. [V5.5](../proofs/v-prolongation.md) and [V5.6–8](../proofs/v-cubics.md) give a further proof under independent review.
+
+Instead of forcing every cubic annihilator to work, bound the dimension of the quadratic **image** by the rank of its differential. Products into the quotient of the period kernel by the actual tangent cost $q$ coordinates. One nonvanishing exceptional contraction consumes at least three of them. The projective cone of zeros thus has large **reduced** fibers. Differentiate vertically there; an arbitrary horizontal lift only needs to land in the ambient annihilator, not the vertical tangent. This gives the remaining powers and a support through actual codimension 54; a small-excess refinement uses a finite commutative algebra on the middle apolar piece. See the current independent reviews before reuse. [VI](../proofs/v-invariant.md) is a separate route via uniruled quotient correspondences in special invariant families; not a claim about all invariant sextics.
+
+Next obstruction: with a quartic equation, the degree-two rank of the third-power functional may be far smaller than the number of second-power constraints. Need a method to propagate on successive cones without mistaking scheme tangents for actual fibers. For unrestricted classes, IR6 precludes any universal method requiring a successful test in twist below six. No dimension reduction to sextics has been assumed.
+
+中文：新的构造不要求每个三次湮灭式都可用。先控制二次映射的像，再在实际约化的根锥上求导，避免把形式切向量当作可积方向。所得论证只涉及特定的六次超曲面霍奇分支。

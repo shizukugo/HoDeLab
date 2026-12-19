@@ -1,0 +1,7 @@
+# 22 · From the dimension of a Hodge germ to a support
+
+[SG1–SG4](../proofs/iv-sextic-gap.md), following [21](21-period.md): instead of assuming the period ideal is a complete intersection, impose an actual analytic branch of codimension at most 32 for a nonzero primitive rational class on a smooth sextic fourfold. There is an unconditional uniform Zariski-open neighborhood of Fermat, defined without Hodge data by closed graded quotient incidences. A capped-monomial count and a colon-ideal argument there force plane or quadric type. The persistent false-plane locus has codimension at least 34. At the second threshold, actual equality forces the lifting condition in PS. The proposed conclusion is a plane or quadric giving the original class up to rational scaling and ambient correction; SG is under adversarial review. This neither assumes the cycle nor uses the unknown construction from checkpoint 20. The comparison preprint for arbitrary regular sequences is not used on this open set.
+
+Next: test the Hilbert bounds independently, seek a proof without the open-set qualification, and look for other existence inputs when the branch is small in dimension. The sharp obstruction remains: no known upper bound of 32 on the codimension of the germ of an arbitrary rational class, no general solution or counterexample.
+
+中文：六次四维超曲面上，若实际霍奇轨迹有余维至多 32 的分支，则在包含费马点的某个明确的 Zariski 开集上，可尝试从周期重构平面或二次曲面。论证在独立审查中；并非已证明任意霍奇类都满足此余维上界。

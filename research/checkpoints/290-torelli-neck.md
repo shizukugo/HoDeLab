@@ -1,0 +1,5 @@
+# 290 · The integral three-point cluster and a stable Jacobian
+
+The integral sixfold computation [IX.146a](../reviews/ix-sixfold-lattice-ref.md) survives [IX.146e](../reviews/ix-seven-widths-ref.md), with the pre-projective transvection centralizer corrected to $2q^4(q^2-1)$. The three-parameter cluster gives much more than the seven individual cusp lattices: [IX.149](../proofs/ix-torelli-neck.md) computes a saturated flag and an order-three action whose central homology mod three has three *length-three* blocks. The cubed graph form is $\langle2,2,4\rangle$. A stable Jacobian would have to glue six distinct fixed branches at a genus-three component with only five fixed points. [IX.149b](../reviews/ix-neck-torelli-ref.md) verifies the Torelli step and explains why the underlying semiabelian group alone is not an obstruction. The actual separated row labels and the isogeny extension need their respective checks. Neither the geometry nor the arithmetic argument excludes a factor in arbitrary higher genus.
+
+单独七个尖点的整格不能给出这一结论，三点汇合时未分裂的模三作用才强制六个粘合端点。半阿贝尔群本身可以是广义雅可比。

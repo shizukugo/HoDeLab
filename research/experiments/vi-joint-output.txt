@@ -1,0 +1,16 @@
+nodes (w=1) 49,86,22; 94,11,21; 71,47,30; 62,46,27; 61,67,47; 17,85,5; 85,39,92; 86,56,46; 58,86,31; 49,70,35; 9,66,93; 6,32,0; 25,100,24; 78,36,39
+quadrics D1: 10x10 rank 10
+quadrics D2: 4x10 rank 4
+cubic evaluations: 14x20 rank 14
+cubics times cubics: 120x84 rank 70
+gradient equations rank 56
+surface equations: 30x84 rank 30
+independent binary quintics: 4x6 rank 4
+fifth polar: 252x792 rank 246
+even: 246x246 rank 177
+odd: 216x216 rank 176
+normal equations: 216x112 rank 88
+normal plus ten evaluations: 236x112 rank 108
+binary quartics [ [ 1, 23, 0, 81, 17 ], [ 1, 34, 58, 12, 84 ] ]
+Sylvester q1: 7x7 rank 7
+four quadrics times cubics: 80x56 rank 56

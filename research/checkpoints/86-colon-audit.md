@@ -1,0 +1,7 @@
+# 86 · Actual support recovery and independent corrections
+
+**Proved and independently checked (informal).** For a smooth general point of a reduced marked hypersurface branch the one-general-multiplier test recovers exactly all support equations in degrees $a<d/2$, without assuming that the multiplier root lies in the period ideal. The actual tangent, not the linear period kernel, is used. The common base supports the class only modulo the ambient power. Top-dimensional component classes and the ambient power suffice when its dimension is half the dimension of the hypersurface. Algebraicity specializes; one does not freely specialize the radical or the tangent space.
+
+[Complete argument](../proofs/vi-general-colon.md), [independent rank-drop refinement](../reviews/phase6-general-colon.md), [separate review and balanced boundary](../reviews/phase6-balanced-colon.md). Corrected secondary arguments: [joint residual endpoint](../reviews/phase6-residual-transfer.md), [moving four-plane quantifier](../reviews/phase6-weighted-adjoint.md), [single-cone nonuniqueness](../reviews/phase6-inverse-audit.md).
+
+**Gap.** The general multiplier need not have a nonzero kernel. At balanced degree the apolar and non-apolar roots have different obstructions; an isolated square pencil need not supply either kind of root for general multiplier. No existence for an arbitrary marking or counterexample to HC. 中文：一般乘子能够恢复半次数以下的全部支撑方程，但不能保证这些方程非零。公共零集的支撑结论须模去环境类。

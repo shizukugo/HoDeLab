@@ -1,0 +1,57 @@
+# M111 · A mixed line-bundle colon on a variable Hodge branch
+
+**Geometric setting.** $Y$ is smooth connected projective complex of dimension $N+1$, $D$ a very ample line bundle, $X_F$ a smooth zero divisor. Write line bundles additively, $S(A)=H^0(Y,A)$ and $M(A)=H^0(Y,K_Y+A)$. Let $1\le p\le N$ and let $0\ne\alpha$ be a complex evanescent class in $F^pH^N(X_F,\mathbf C)$, transported flatly. Evanescent means killed by the Gysin map to $Y$; its complement is the image of the ambient restrictions by hard Lefschetz on $Y$. The application to rational Hodge classes takes $N=2p$ with rational $\alpha$. Consider any irreducible reduced branch through $F$ of the local locus of membership in $F^p$, using affine equations. At its general smooth point let $W\subset S(D)$ be its **actual** tangent and $c$ its codimension.
+
+Let $A$ be an effective nontrivial line bundle, $B=D-A$, $\Delta=D-2A$ very ample. Assume
+
+1. pole-$p$ residues with numerator in $M(pD)$ span $F^{N+1-p}H^N_{\rm ev}$ for every nearby smooth equation, and $K_Y+pD$ is globally generated;
+
+2. $S(B)\otimes M(pD-A)\to M((p+1)D-2A)$ is onto.
+
+A sufficient condition for the residue assertion is $H^i(Y,\Omega_Y^j(kD))=0$ for all $i,k>0$ and all $j$. For clarity, strictness of residue from $H^{N+1}(Y\setminus X)$ onto the evanescent part with Tate shift asks for $F^{N+2-p}$ upstairs. For a smooth divisor the filtered pole complex in degree $j\ge N+2-p$ is $\Omega_Y^j((j-N-1+p)D)$, zero lower down. Its hypercohomology in degree $N+1$ is represented by global top forms under the stated vanishing. Compare [Schnell §1.2 (2)](https://www.math.stonybrook.edu/~cschnell/pdf/papers/residues.pdf#page=5) and [the ambient threshold analysis](../literature/vi-threshold.md). The same condition holds uniformly for high multiples of a fixed very ample bundle by Serre vanishing.
+
+**Claim.** For general $u\in S(B)$ at a general smooth branch point,
+
+$$\{g\in S(A): gu\in W\}=\{g\in S(A):gS(B)\subset W\}=:H_A.\tag{1}$$
+
+The right hand side consists precisely of the zero section and the sections $g$ such that $\alpha$ is supported on $X_F\cap V(g)$ **modulo ambient cohomology**: its restriction to the complement is the restriction of a class on $Y$. In particular $\operatorname{codim}H_A\le c$. On the reduced common base $Z=X_F\cap V(H_A)$ the class is supported modulo ambient, and $H_A=H^0(Y,\mathcal I_Z\otimes A)$. Here $A$ need not be ample: §3 handles the case of a nonfinite singular-point projection. A nonzero equation cuts properly since $2B=D+\Delta$ is ample. No algebraicity of the ambient Hodge classes is part of (1).
+
+## 1. Differentiating the two-factor incidence
+
+In fact the analytic calculation requires no positivity on $A$. Use the kernel bundle of $(F,u):g\mapsto gu\bmod W_F$ on the maximal-rank open. Its projection to the base of $(F,u)$ is a submersion, including along the zero section. Denote the pairing of a numerator in $M(kD)$ with the tube of the marking, at pole $k$, by $L_k$. Thus $L_p=0$ by the filtration hypothesis, and $L_{p+1}(W M(pD))=0$ by differentiation. Tube representatives may be kept fixed locally; multiplying the denominator out gives the ordinary derivative rule $\dot L_k(P)=L_k(\dot P)-kL_{k+1}(\dot F P)$.
+
+Set $T=M((p+1)D-2A)$, $T'=M(pD-A)$. For each fixed $h\in S(\Delta)$ the claim on this open incidence is
+
+$$ L_{p+1+j}(g^{2j+2}h^jT)=0\qquad(j\ge0).\tag{2}$$
+
+For a vertical lift $v\in S(B)$, $\eta=\dot g$, one has $gv+u\eta\in W$ and $gu\in W$. With $R\in T'$ use $L_{p+1}(g^2vR)=-L_{p+1}(gu\eta R)=0$. Assumption 2 gives the assertion at $j=0$. At $j\ge1$ vertical differentiation of the previous identity gives
+
+$$L_{p+j}(g^{2j-1}\eta h^{j-1}T)=0.$$
+
+Freeze $\eta$ as a fixed section. The preceding (2) at $j-1$ annihilates the two numerators $g^{2j+1}h^jR$ and $g^{2j}\eta h^jR$ identically (the spare factors are $ghR,\eta hR\in T$). Lift an arbitrary $w\in W$ and differentiate. The first numerator error retains $2j$ copies of $g$, and the second is killed by the vertical identity with test $\dot g hR$. Both numerators thus pair to zero at the next pole after multiplication by $w$. Take $w=gv+u\eta$ in the first and $w=gu$ in the second and subtract. The only remaining term is (2) with test $vR$. Surjectivity proves the induction. No choice is differentiated outside its actual bundle.
+
+The Taylor series of the pole-$p$ equations along $F+tg^2h$ vanish by (2) with test $hM(pD)$. Convergence follows by integration over a compact tube in the complement. Assumption 1, flatness of the ambient splitting and orthogonality of dual filtration levels imply membership in $F^p$ on this linear translated system. The argument uses neither rationality nor polarization of the marking here.
+
+## 2. Recovering an actual support
+
+In the system $F+g^2 S(\Delta)$ there are no singular points on $V(g)$ and first jets separate elsewhere by very ampleness of $\Delta$. The singular-point incidence is closed on the full projective $Y$ and is an affine bundle over the complement of $V(g)$, of dimension one less than the affine parameter dimension. If its image is a divisor the projection is generically finite and generically unramified in characteristic zero. Its vertical tangent is the Hessian kernel, hence general singularities have nondegenerate Hessian. Two singularities would impose two different normal hyperplanes on the smooth discriminant because $\Delta$ separates points. Thus meridians are Picard–Lefschetz transformations at a single node.
+
+Any nonzero change of a continuation by such a meridian forces a rational vanishing class to lie in $F^p$ along a transverse disk: the change is a complex scalar multiple of it, and filtration membership continues analytically. For $p>N/2$ use §3. Otherwise choose a global pole-$p$ numerator nonzero at the node. Locally divide the equation by the transverse smoothing section, nonzero at the node, and divide the numerator by its $p$th power. The denominator is then $(f-t)^p$ with $f$ Morse. On the local vanishing tube this is the $(p-1)$st derivative of a simple pole divided by $(p-1)!$; no global division is used. In Morse coordinates the simple-pole sphere period starts with a nonzero multiple of $t^{(N-1)/2}$ by scaling. Its derivative of order $p-1$ has nonzero leading coefficient for $p\le N/2$. This contradicts filtration orthogonality.
+
+Consequently, in the range just proved, all meridians fix every continuation. They normally generate on the discriminant complement. Apply global invariant cycles on a smooth projective compactification of the total incidence, which is smooth even above bad fibers (parameters move the equation value away from $V(g)$). Its restriction over $Y\setminus V(g)$ is an affine bundle. The lowest weight in degree $N$ comes from $Y$ by the smooth compactification theorem. This gives precisely support modulo ambient. If $N=2p$ and the marking is rational, the ambient correction and the support preimage may be taken rational of Hodge type by strictness and semisimplicity.
+
+Conversely a class with support modulo ambient and type $F^p$ remains of type $F^p$ upon all nearby changes $F+gS(B)$. Indeed each ambient class extends by restriction, and by the top-weight homology of the fixed projective support its image is the sum of images of smooth projective resolutions with Gysin shifts. Strictness lifts the given filtration vector to that direct sum plus the ambient source, and each map into the changing smooth fibers is flat by the constant inclusions of the fixed support. At a general point off the other local branches the entire subsystem therefore lies in the selected reduced branch. Its derivative gives (1).
+
+For the common base fix a single general $u$ and put $P=\{g:gu\in W\}$. Every $g\in P$ satisfies (2). Polarize the order-$k$ Taylor equation in the $2k$ copies of $g$ and independently in the $k$ copies of $h$; the products commute in the numerator. Thus the entire translate by $\operatorname{im}(\operatorname{Sym}^2P\otimes S(\Delta))$ persists. If $P\ne0$ its first jets off $V(P)$ separate and first derivatives on the common base are fixed. Apply §3, invariant cycles and restriction to the open. This proves support modulo ambient on $X_F\cap V(P)$. The converse already proved gives $P\subset H_A$ and the reverse inclusion is by definition. Every equation in $S(A)$ vanishing on $Z$ gives back support modulo ambient on its divisor and hence belongs to $H_A$. If $P=0$ the base is $X_F$ itself and $H^0(Y,A-D)=0$.
+
+## 3. Two points about the range
+
+First, the projection of the irreducible singular-point incidence is proper but it may have image of codimension $\ge2$. In this case the complement in affine space is simply connected, so global invariant cycles apply directly. Otherwise its image is a divisor and it is generically finite by dimension. The Hessian and distinct-normal arguments above then apply word for word. This removes the requirement that $A$ itself be ample, for a single equation **and** for the common base. For separation of two evaluations in the summed system, take any index nonvanishing at the first point; if it vanishes at the second the evaluations are already different, and otherwise use $\Delta$. Thus very ampleness of $\Delta$ suffices.
+
+Second, if $N$ is even the exponent $(N-1)/2$ is not integral and the pole-$p$ argument works for every $p$. For odd $N$ and $p>(N+1)/2$ a rational vanishing class in $F^p$ must be zero since $F^p\cap\overline{F^p}=0$; Picard–Lefschetz changes are scalar multiples of rational classes. More generally this disposes of every $p>N/2$. A lower-pole calculation is not needed.
+
+## 4. Numerical interpretation
+
+For $Y$ fixed, $H$ very ample, $D=dH$, $A=\lfloor(d-1)/2\rfloor H$, $p\ge1$, the hypotheses hold for $d$ sufficiently large depending only on $(Y,H)$. The multiplication follows by Castelnuovo–Mumford regularity for the fixed sheaf $K_Y$ twisted by $pd-\lfloor(d-1)/2\rfloor$: its products by the subspace generated by linear forms already suffice. Then $c<h^0(Y,A)$ produces a nonzero divisor support modulo ambient. For $N=4$, rational primitive type $(2,2)$ gives an algebraic representative **modulo ambient**; this is asymptotically the fraction $1/32$ of equation space on any fixed fivefold. The adequate ambient hypothesis for actual algebraicity is that cup by $[D]$ maps the algebraic subspace in degree four onto the algebraic subspace in degree six: if $\alpha=i^*\beta+[Z']$ with $[Z']$ algebraic, push to $Y$ and solve $[D]\beta=-i_*[Z']$ by this hypothesis and hard Lefschetz. It suffices in particular that rational HC in degree four hold on $Y$. No algebraicity of the cohomological inverse for arbitrary $Y$ is used.
+
+A compatible choice of support or a cycle on one general fiber is not postulated. To specialize a divisor, take a projective limit of the nonzero degree-$A$ equations and use compact test cycles away from it. In the nontrivial case with $D-A$ ample the limit cannot vanish on $X_F$ identically, since that would give a section of $A-D$. The ambient restriction on each tested cycle is a fixed linear map from the finite-dimensional group $H^N(Y)$. On a finite basis of test cycles off the limiting divisor, the equations for an ambient correction thus have the same matrix and right-hand side nearby and in the limit. Algebraicity can also be specialized by the countable proper cycle argument on the actual branch. No uniqueness of a special-fiber tangent or support is inferred.

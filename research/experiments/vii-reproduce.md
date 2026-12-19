@@ -1,0 +1,11 @@
+# Phase VII exact experiments
+
+Run from the project root with Node.js (references used Node v22.23.2). No packages, network requests or floating-point period integrals are needed.
+
+`node research/experiments/vii-orbit.mjs` — reconstructs the **signed** integral Lefschetz determinant from Hilbert coefficients and primitive strings, then independently computes the printed-plane period ranks and intersection check. Reference: 591 modulo 1009 for the signed determinant; full rank 426 survives in both flux conventions. The half-squares and sign discrepancies are explained in the [orbit](../reviews/vii-rigidity.md) and [flux](../reviews/vii-flux.md) reports.
+
+`node research/experiments/vii-hecke.mjs` and `node research/experiments/vii-bareiss.mjs` — seed 53, prime 1009, 32 nonisotropic reflections on the 19-dimensional ternary Fermat socle. The two programs use modular elimination and fraction-free integer elimination, respectively; block sizes $54,90,100$ give residues $244,976,372$. The second also checks the three cubic catalecticants. These certify polynomial nonvanishing and the arithmetic in VII.8, not rationality of a complex period or actual Hodge codimension without the graph argument.
+
+`node research/experiments/vii-elliptic.mjs` — rational ranks with BigInt fraction-free elimination for the quasi-smooth Jacobian elliptic surface with $A=t^{16}$ and $B=s^{24}+s^2t^{22}+t^{24}$. At $t=1$, $B'=2s(12s^{22}+1)$; at every critical point $\operatorname{Re} B>0$ (for $s^{22}=-1/12$, $B=1+(11/12)s^2$). A singular cubic there would require $4+27B^2=0$, impossible. At $t=0,s\ne0$ the $s$-partial suffices; at the remaining weighted chart $zy\ne0$. In the binary basis the Jacobian relations have columns $(B_s,A_s),(B_t,A_t)$. The target and domain both have dimension 38. The six test quadratics in file order have kernel dimensions $0,1,1,2,2,0$, including square-free, repeated, simple- and multiple-ramification cases. This tests the scheme-theoretic multiplicity in [VII.20](../proofs/vii-elliptic-exclusion.md); one surface cannot prove the general family bound.
+
+All inputs, predicates and algorithms are in the four scripts. The search for the exact cost function $\Delta(n)$ in VII.14 is **not** one of these experiments. No Lean or external refereeing certification is asserted.

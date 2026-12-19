@@ -1,0 +1,22 @@
+# V5.37 · The entire local Hodge branch of a substitution
+
+**Question.** Could one increase the degree of a difficult class, then move in its actual Hodge branch until it enters the small fractional codimension regime of [V5.28](v-density.md)? On an open class of examples the deformation space can be computed exactly, and every sufficiently small marked deformation remains a substitution.
+
+Let $X=V(F)\subset\mathbf P^5$ be a smooth hypersurface of degree $d\ge6$, $\alpha$ a nonzero primitive rational middle Hodge class, $I$ its period ideal. Suppose
+
+* the actual Hodge codimension at the marking equals the infinitesimal rank $c=h_d$ on some branch through it;
+* $I_{d-1}=J(F)_{d-1}$ and $I_{d-2}=0$.
+
+Let $\phi:\mathbf P^5\to\mathbf P^5$ be given by a base-point-free six-tuple of degree $k\ge1$ forms and $X'=V(F(\phi))$ smooth. Write $D_i=\binom{i+5}5$. Then the period scheme for $\phi^*\alpha$ in smooth equations of degree $dk$ is smooth at this marking and has **actual** codimension
+$$ c'=D_{dk}-6D_k-(D_d-c-36). \tag{13} $$
+Every small marked deformation is obtained by varying $\phi$ and varying $F$ in its marked Hodge germ. After quotienting only by changes of intermediate coordinates, the parameterization is locally an isomorphism: the kernel of the differential is exactly the $36$ infinitesimal intermediate changes of basis. This does not assert global uniqueness of factorizations.
+
+**Proof.** Use $S' = \mathbf C[y_1,\ldots,y_6]$ and identify $S$ with its homogeneous image under $\phi$. The trace and perfect free pairing of [V5.13](v-covers.md) give $I'=I S'$ also for arbitrary $d\ge6$: the complementary degree in the trace test is $3dk-6=k(3d-6)+6(k-1)$, and all other steps are independent of the degree of $F$. In particular
+$$ I'_{dk}=I_d(\phi)+\sum_i F_i(\phi)S'_k. $$
+In the homogeneous free basis used in V5.13 the constant basis vector accounts for the first summand, and the only other contributions are from basis vectors of degree $k$. There are $D_k-6$ of these since the ideal of the six independent substitution coordinates has dimension six in degree $k$. Each contributes $\dim I_{d-1}=6$ dimensions. Thus the full period tangent has dimension $D_d-c+6(D_k-6)$; this is not yet the actual dimension.
+
+The first assumption implies that the base period germ is smooth: independent equations cut a smooth germ of codimension $h_d$ containing the given branch of that same dimension, hence equal to it, with all remaining equations vanishing identically. Its tangent is $I_d$. On the open of pairs in this germ times the six-tuple space where the tuple has no common zero and the inverse-image hypersurface is smooth (the finite map need **not** be étale), consider
+$$ (G,\psi)\longmapsto G(\psi). $$
+The resulting hypersurface family has a morphism to the varying base hypersurfaces, so their transported Hodge markings pull back to the transported marking on the new family by functoriality of cohomology local systems. The differential sends $(v,P)$ to $v(\phi)+\sum F_i(\phi)P_i$, exactly the full tangent above. The kernel has dimension 36, and all pairs $(-\sum_i F_i(Ax)_i,A\phi)$ for constant matrices $A$ lie in it. They are independent since the six coordinates of $\phi$ are linearly independent. Restrict to a smooth transverse slice in the parameter product; its image is a smooth subgerm of the Hodge locus with dimension equal to the full period tangent. The same independent-equations argument proves that this image fills the period germ scheme-theoretically. The intermediate $\mathrm{GL}_6$ action $(G,\psi)\mapsto(G\circ A^{-1},A\psi)$ is free on the tuple factor, and together with that slice gives local product coordinates by the inverse function theorem. This proves (13).
+
+**High-codimension consequence.** For the [V5.14 examples](v-covers.md) with $d=6$, $c=416$, every such germ therefore has $c'=D_{6k}-6D_k-10$. In particular $c'/D_{6k}\to1-1/1296$ as $k\to\infty$, not zero. The independence of the $126$ Hessian products and the two low-ideal hypotheses are open, so the [V5.12 exclusion](v-covers.md) of any whole-class support below degree $6k$ holds throughout a sufficiently small marked neighborhood in the **entire** germ, not only on a prescribed subfamily of substitutions. None of this excludes a new phenomenon at a distant specialization, detection by a different class on a special cover, or a high-twist representative on the original fourfold.

@@ -1,0 +1,7 @@
+# 33 · Actual containment rather than a first-order ideal
+
+[32](32-reconstruction.md) uses only the first cap comparison and the moving cones. A second, much finer algebraic analysis [VH](../proofs/v-hilbert.md) has arrived. [V5.23](../proofs/v-small-surfaces.md) isolates the geometric implication of its normal forms. **Keep the dependency separate** until the classification audits are considered. If the listed forms hold, actual codimension through 59 with general differential rank through 45 forces generation by surfaces of individual degree at most three modulo the ambient square. A square-zero plane pair cannot be the general point of such a branch, and in the two-plane case the actual codimension equals 38. In the rank-45 determinantal alternative the entire reduced degree-three locus must occur. In contrast, the algebraicity range through actual 57 and bounded reconstruction through 45 do not need VH.
+
+The positive results use a rational primitive input, not an existing representing cycle. The rank-416 finite Grassmannian lifts **do** require an existing central value; their degrees are not order-independent. No transfer from a bounded-support result to the general Hodge problem is licensed. Current open challenge: find an algebraic source of a nonzero pairing outside bounded fixed-section methods, or force coherent algebraization with a class-dependent finite cost. Review and final experiment records take precedence over provisional checkpoints.
+
+中文：细分的湮灭理想分类若成立，可进一步从实际霍奇分支推出曲面的几何包含。此推论与无需该分类的实际余维 57 结果分开记录。

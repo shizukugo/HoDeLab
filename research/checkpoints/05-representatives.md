@@ -1,0 +1,9 @@
+# Checkpoint 05 · independent J10 proof and degree obstruction
+
+Resume after 04, with the same rational HC objective. Nothing here assumes N1–N4. [J10-R](../reviews/J10-reconstruction.md) gives an independent two-conic proof. For every positive order $q$, degree $d\ge q+2$ suffices for sharpness; the first-order loss set in equality is a ruling cut. In particular the review does not assume an ample ruling or one fixed equation for every order. The signed product formula there **changes** the support, even within the same Chow class: use the relative line $u+v=0$ disjoint from the centers, minus the three exceptional curves, then take the product with $L$.
+
+[W1](../counterexamples/fixed-window.md) addresses a different quantifier: *all* individually liftable terms in *all* signed rational expressions. On the moving $N$-point blowup times a quadric, central cost two cannot be retained; the proposed sharp replacement costs are $2(N-1)$ for arbitrary Hilbert terms and $2N$ for smooth terms, despite global algebraicity, even for the indicated primitive class. Independent audit requested. The exact Taylor experiment E2 concerns divisors only.
+
+Next step: remove the fixed window, without exchanging the order of quantifiers. The [finite-jet proof](../proofs/finite-flexibility.md) is under review. The absolute reason for looking for nonzero pairings rather than transporting any predetermined surface remains SD4. [U1–U3](../proofs/unrestricted-defects.md) attack the cost of converting relations without sparse support; they do not establish existence.
+
+**中文：** 独立重证给出 J10 的充分次数界和等号情形。原曲面不能提升，但可更换为有符号循环。另一族说明，即使允许任意有理系数和任意多个支撑，也可能必须提高单项次数上界。这不是霍奇猜想的反例。

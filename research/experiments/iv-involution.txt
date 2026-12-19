@@ -1,0 +1,11 @@
+v22.23.2
+degree 6 (+,-): [ 218, 208 ] degree 12 (+,-): [ 885, 866 ]
+{"seed":1,"ones":422,"rank":208,"kernel":10,"ranks":[885,865],"tangentRanks":[208,208,208,208,208,208,208,208,208,208]}
+small sorted boxes at total 12: [ [ [ 4, 4, 4, 0, 0, 0 ], 19 ], [ [ 4, 4, 3, 1, 0, 0 ], 32 ] ]
+minimum outside divisors for outside degree 1..11: [
+  13, 18, 13, 14, 24,
+  25, 16, 16, 25, 25,
+  16
+]
+all sorted outside boxes adding at most 13: [ [ 4, 4, 2, 1, 0, 0 ], [ 4, 4, 0, 3, 0, 0 ] ]
+SG2 high-degree bounds: 4,9,24

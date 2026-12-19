@@ -1,0 +1,19 @@
+# Checkpoint 04 · exact loss in a Hodge-preserving family
+
+**State:** unresolved, no candidate to submit. The original objective is the map in `../../RESEARCH_STATE.md` with rational coefficients on every smooth projective complex variety. Do not read proof of a logical equivalence in `../../PROOF_DEPENDENCIES.json` as proof of its endpoints. Reference text: [Clay / Deligne](https://www.claymath.org/wp-content/uploads/2022/06/hodge.pdf).
+
+## What was secured
+
+- Sparse links: N1–N4 convert given data; Q1–Q3 recover degree; R1–R3 give an equivalent universal existence question. V1's effective Cartier qualification and the reason for retaining an integral multiplier in V2–V3 are in `../reviews/reduction-review.md`.
+- Variations: D-1–D-7 detect dominating supports via bounded windows. J1–J5 express an escape test through partial node retention. G3 rules out dropping generality. J6–J8 then bound and realize the first loss scale without monodromy assumptions. J9 has a sharp cubic example. J10 in `../counterexamples/flat-loss.md` is a separate flat **primitive Hodge** example with exact minimum $d$ over each fixed positive-order jet for sufficiently large degrees. The smooth prescribed witness fails, yet the class has a signed algebraic expression. The two J10 reviews are in `../reviews/loss-review.md`.
+- Mixed K3 pairs: K-3 and K-5 give positive transfers given geometric inputs; K-6 is an upper bound only for the labelled operations. The boundary pair has the alternative K-9 embedding. The preprint supplying the needed exact tensor remains unverified, so no unconditional deduction from it is recorded. See `../reviews/K3-review.md`.
+- Arithmetic: AR-3–AR-5 require bounded inputs off a degree-dependent exceptional set. AR-6 gives the cost of extra directions in an elliptic square. The corrected signed-degree issue and the D-BEK boundary are in `../reviews/parallel-review.md`.
+- E1: `node research/experiments/grid.mjs` with Node.js v22.23.2. Eight exact rank/moment checks and both special-mask tests passed; output in `../experiments/grid-output.txt`. No computation establishes a theorem for all degrees. The formalization limitation and tool inventory are in `../formalization/status.md`.
+
+## Genuine limitation and restart point
+
+The obstruction is mathematical, not a claimed timeout. None of the checked arguments gives a detecting pair on an arbitrary fourfold from rational Hodge type. All successful local deformations start with a subvariety or require an imposed lift, and Hodge constancy by itself does not even move a specified detecting surface. No test shows rational nonalgebraicity of a Hodge class. No Lean proof or independent external review exists. See `../reports/decision.md` before reusing any failed counterexample.
+
+**First question on resumption:** for a smooth family of fourfolds with a flat Hodge class algebraic on one fiber, can polar obstructions occurring in the first nonzero critical values be canceled by changing the smooth signed representatives inside the same degree window? Keep the escape order fixed for that window. Check semiregularity kernels before retaining a specific representative. Reuse J7 to track the obstruction, J10 as a negative control, and D-4a to certify a genuine escaping lift. Do not repeat an unrestricted near-retention strategy: J8 and J10 show precisely why it fails. The independent absolute question SD4 still requires an initial witness with nonzero pairing, even if the variational step succeeds.
+
+**中文：** 当前没有证明或反例。J10 说明：即使本原有理霍奇类在全族中都由代数循环表示，也不能据此提升某个指定的检测曲面。继续时应检验能否在同一次数界内更换有理循环表示，消去最先出现的极部障碍。不能把这种变分问题与一般四维簇上从零开始构造检测循环的 SD4 混为一谈。

@@ -1,0 +1,3 @@
+# 78 · One-square support
+
+[M94](../reports/VI_UNPAIRED.md): on a fourfold, persistence along all graphs of a single square supplies a double-fivefold lift. The branch has at most isolated singularities; the log canonical threshold and rational connectedness give algebraicity for degrees six, eight and the noncone decic, with separate all-degree tests. The unrestricted graph assertion reduces both ways to smooth double covers of $\mathbf P^4$, not a solved problem. [Monodromy and lift](../reviews/phase6-unpaired.md), [ramification and nodal tests](../reviews/phase6-ramification.md). The next task is to produce those graphs instead of assuming them.

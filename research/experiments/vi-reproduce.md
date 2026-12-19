@@ -1,0 +1,25 @@
+# Phase VI · Reproducible integer calculations
+
+[Source](vi-bounds.mjs) · [stdout, including Node version](vi-output.txt). No packages, random input or network. From the project root:
+
+```sh
+node research/experiments/vi-bounds.mjs
+node research/experiments/vi-nodal.mjs
+node research/experiments/vi-ci.mjs
+node research/experiments/vi-frontier.mjs
+```
+
+Use `(node research/experiments/vi-bounds.mjs && node research/experiments/vi-nodal.mjs && node research/experiments/vi-ci.mjs && node research/experiments/vi-frontier.mjs) > research/experiments/vi-output.txt` to regenerate the transcript. The prior [Phase V scripts](v-reproduce.md) remain unchanged.
+
+[Fourth source](vi-frontier.mjs) · [P257](../counterexamples/vi-strict-prolongation.md), [M48](../reports/VI_SEXTIC_EXTENSION.md), [M58](../proofs/vi-sign-curves.md). Check the triangular Hilbert margins, bad-point debit for every possible number of specified points, the missing dimension of the linear block, and the translated, intrinsic and weighted sextic twists. For Fermat, sort exponents lexicographically on the degree-six and degree-twelve boxes with caps four. Split by parity of the first two coordinates in characteristic zero. The deterministic bit vector of M58 §1 (seed 1) specifies an integer functional. Reduction modulo two witnesses invertible minors, including on the kernel via a pivot minor invertible over the local ring at two. This proves existence of the indicated ranks over characteristic zero. The computation does not supply a rational Betti vector, algebraicity, monodromy invariance, or a finite-field proof of any Hodge conjecture.
+
+[Third source](vi-ci.mjs) · [M37](../proofs/vi-divisibility.md), [M39](../proofs/vi-ci-rank.md), [M41](../proofs/vi-artin.md), [M43](../proofs/vi-paired-open.md). For $2\le n\le8$, $1\le b\le12$, $c=8b$ and $8b+1$, check every allowed prime degree and canceled power in the incidence estimate. Multiply finite Hilbert strings to compare with the point count and the expanded marked codimension; compute the low-end ratios and the limiting fourfold constant by integers. For $c=4,5,8,12$ use fraction-free elimination on the ten-dimensional degree-two monomial space of the four-variable truncated ring. The Gram matrix pairs through the power $4(c-1)-4$ of the sum of variables into the top degree. Its invertibility verifies injectivity of the shorter power $2c-2$ on these examples. The length is that of two Artin components, not the number of distinct points. None of these computations proves simultaneous analytic reconstruction or Hodge-locus smoothness.
+
+[Second source](vi-nodal.mjs) · [M32](../reports/VI_NODAL_RECOVERY.md). The plane grid $\{0,\ldots,e-1\}^2$ for $e=5,6,7$ models a transverse degree-$(e,e)$ intersection. Remove the row $y=0$, remove the diagonal $x-y=1$, or restore the extra kernel point $(0,0)$ to the first example. Primitive-row integer elimination checks the evaluation ranks. Products of the two signed binomial-weight vectors times $y$ or $x-y-1$ check the actual dependencies. Compute the complementary evaluation dimensions, the degree-$(e+1)$ ideal dimension of the disjoint example, and the inverse-Hessian identity in a non-axis kernel chart. These are example configurations, not a proof that an analytic period germ is reduced. The [quintic counterexample](../counterexamples/vi-quintic.md) arithmetic checks only squares; its actual existence uses the analytic implicit function theorem.
+
+* [M10](../proofs/vi-transport.md): compare the ceiling of the explicit lower bound with the floor of the weak numerical upper bound using integer binomials for $6\le d\le10000$. The first overlap is an arithmetic possibility only. The computation does not imply the existence of a branch at that degree. Strict inequalities in the proof were checked separately from rounding.
+* [VC6](../proofs/vi-contact.md): compare the sextic Hilbert function to its expanded polynomial for $1\le n\le512$. [M9](../proofs/vi-transport.md) and [KT6](../proofs/vi-independent.md): compare the truncated coefficient of $(1+\cdots+x^{s-1})^6$ with inclusion-exclusion for $3\le s\le48$, also calculate the mixed tuple $(2,4,3,3,3,3)$ and evaluate the nodal count and quotient dimension at $s=3,e=12$. This checks the integers, not smoothness, rank-one genericity, monodromy, or K-theory.
+* [M11](../proofs/vi-rigidity.md) and [M17](../proofs/vi-variation.md): enumerate the capped Fermat blocks of exponent at most four; for every odd degree-six monomial and each coordinate check existence of a fitting degree-three block avoiding that coordinate, and in each block a common multiplier with the all-ones monomial. These finite tests concern the Fermat calculation, not its propagation to other points.
+* [M15](../proofs/vi-orbit.md): compare the recurrence $a_q=q a_{q-1}+(q-1)!$ with the sum of multidegrees through $q=30$. Neither the Chern class identity nor the missing family existence statement is inferred from the sequence.
+
+Exact finite checks are not formal verifications. No Lean or Mathlib proof of the geometry, the underlying Hodge theory or the conjecture is claimed.

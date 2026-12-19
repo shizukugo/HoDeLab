@@ -1,0 +1,24 @@
+# Phase V · Exact computations
+
+Run from the repository root with Node.js. The [transcript](v-output.txt) starts with the actual runtime version. The commands below write no repository files. To regenerate the transcript, run the four commands in order and redirect their combined standard output to `research/experiments/v-output.txt`.
+
+```sh
+node --version
+node research/experiments/v-counts.mjs
+node research/experiments/v-proportions.mjs
+node --input-type=module -e 'import {readFileSync} from "node:fs"; for (const name of ["hilbert","invariant","mark"]) { const s=readFileSync(`research/proofs/v-${name}.md`,"utf8"); const blocks=[...s.matchAll(/```js\r?\n([\s\S]*?)\r?\n```/g)]; if(blocks.length!==(name==="invariant"?2:1)) throw Error(name); for(const [i,b] of blocks.entries()){ console.log(name,i+1); new Function("print",b[1])(console.log) } }'
+```
+
+The last command uses only the locally authored JavaScript blocks of the named research proofs, each in its own scope. No documents downloaded from the literature are run.
+
+* [v-counts.mjs](v-counts.mjs): cap four in six variables. Enumerates every immediate divisor to compute bounded lex growth independently of VH9's maximal-divisor shortcut. Checks the successive V5.4, V5.8, V5.18 and V5.22 inequalities including nonzero excess, the packed coefficients and the two separate quartic bounds. For V5.14 the coefficient list is defined by the lexicographic even degree-six exponents and the displayed deterministic recurrence, seed 83. The matrix has 252 rows, 126 columns $x_l F_{ij}$. Rank modulo 101 lower-bounds rank in characteristic zero by the integer minors. This proves nonemptiness of an algebraic open of coefficient space, not rationality of an arbitrary period. Products of the seed and 16807 stay below $2^{46}$, and elimination uses signed residues below 101 in absolute value.
+* [VH9](../proofs/v-hilbert.md) is the source and input for the independent finite-section dynamic program, including degree-growth, prefix and reversed-complement restrictions. Outputs are bounds on a necessary numerical relaxation, not constructions of arbitrary algebras. The main V5.18, V5.22, V5.24 routes do **not** use that classification.
+* The last two Hilbert checks in `v-counts.mjs` count the possible three-space factorization costs of V5.25 and the single and mixed ranks of V5.26. They do not test that the incidences map with the required dimensions or that a mixed form is nondegenerate; those require the rigidity and complementary-pairing arguments in the proofs.
+* [VI6](../proofs/v-invariant.md): both executable blocks preserve the exact monomial encoding, coefficients, modular reductions, Gram, span and intertwiner tests and the scalar-factor nullspaces. The characteristic-zero implication uses unit pivots and nonzero minors in algebraic frame spaces. Rational polarized frames and actual smooth germs require the separate geometric argument in VI5–7.
+* [VM6](../proofs/v-mark.md): the two seeds, orbit representatives and parity enumeration are in the single source block. Seed one misses two boxes. Seed two tests the full stack on all 62 representatives; this is a nonvanishing-minor proof in characteristic zero followed by a torus degeneration argument, not a statement about Hodge types over a finite field.
+
+* V5.27–33: `v-counts.mjs` counts every even-degree cost up through the socle from each actual codimension 1 through 62. Its negative dimension estimate at 62 means the estimate is silent, not that the projective locus is empty. [v-proportions.mjs](v-proportions.mjs) uses exact `BigInt` binomials for the displayed $(m,d,t)$ inputs and $a=\lfloor pd/20\rfloor$, $1\le p<20$ where positive. The reported $c$ is the largest integer satisfying $c\sum_{j=1}^N\binom{j+t-1}{t-1}D_{r_j}<B_t^+D_d$ for the specified $a$. This only optimizes the **sufficient estimate on the tested grid**. No existence of a marking of any listed codimension follows from the program.
+
+* V5.39: in five variables compute the minimal previous degree-five count and maximal degree-seven and degree-eight counts from each possible hyperplane count 1 through 18. In six variables check the absence of a degree-fourteen functional under the independent $I_2=0$ argument by its three integer inequalities. The two final cost rows are the cases $h\le61$ and $62\le h\le67$, with $I_2=0$ in the latter. The separate quadratic propagation for $I_2\ne0$ is not inferred from the enumeration.
+
+Neither exact arithmetic nor checking paths or graph acyclicity is a certification of the geometric proofs. No Lean or Mathlib result is claimed.

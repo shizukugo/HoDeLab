@@ -1,0 +1,12 @@
+Node v22.23.2; F_241
+n d k nodes rank(k) rank(delete last) rank(k+1) nonzero moments(k)
+2 3 1 4 3 3 4 0
+2 5 5 16 15 15 16 0
+special d=6: all=22, kept=22, restricted=21, smoothing support=3
+2 6 7 25 24 24 25 0
+special d=9: all=49, kept=49, restricted=44, smoothing support=6
+2 9 13 64 63 63 64 0
+3 4 5 27 26 26 27 0
+3 6 11 125 124 124 125 0
+4 4 7 81 80 80 81 0
+5 3 4 32 31 31 32 0

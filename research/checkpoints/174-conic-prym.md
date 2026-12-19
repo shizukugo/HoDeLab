@@ -1,0 +1,5 @@
+# 174 · Full square theorem for linear pencils of double covers
+
+[IX.28](../proofs/ix-pencil-square.md); [conic](../reviews/ix-pencil-conic-ref.md), [mixed](../reviews/ix-pencil-hom-ref.md) and [Prym](../reviews/ix-prym-rank-ref.md) audits. Every genuine linear double-surface pencil over a surface with $p_g=0$ and with smooth projective general model of $p_g=1$ satisfies rational HC for the square of the very general member. In particular this applies to **every** linear sextic K3 pencil. Eliminate the parameter: the original relative product is conic over the product of the bases. The relevant discriminant divisors reduce to Prym correspondences; boundary corrections are algebraic. The mixed version needs the stated character condition. In the transverse Picard-one sextic test nontrivial RM forces a cubic field acting on the full simple Prym of dimension 15, 21 or 27 (over the parameter field). No Picard-one cubic line has yet been exhibited.
+
+任一真正的平面六次曲线线束给出的双平面 K3，其很一般成员的自积满足有理霍奇猜想。关键是消去参数并从判别式上的 Prym 除子构造对应。仍缺皮卡数一且有三次实乘的具体线束。

@@ -1,0 +1,5 @@
+# 186 · A signed cubic return and actual square-two polarizations on the two quartic curves
+
+[IX.38](../proofs/ix-hyper-model.md) and [referee additions](../reviews/ix-hyper-model-ref.md). The two abelian sixfold variations give algebraic factorizations of the primitive quartic action. In II the cubic resolvent of the four-sheet return gives the signed third model. Under the stated whole-parabolic Hodge condition the three marked covers exhaust the alternatives. The signed Jacobian summand carrying the two-form on a rank-one double plane would require genus at least 17. Using Baldi–Binyamini–Daw–Urbanik, Theorem 6.1 (preprint), both curves have analytically dense exact Picard-four jumps with a second ample polarization of square two and algebraic action by the exact cubic field. The algebraic action extends over the degree-two primitive space by divisor products, not by a multiplier-two similarity. The remaining rank-21 degree-two problem asks for the entire primitive part to be transcendental.
+
+两条四次曲线均含解析稠密的光滑双平面；在这些点能控制 Picard 数恰为四、超越秩恰为十八。精确跳跃使用近期预印本的计数定理。带符号的三次逆变换有代数实现；稠密的特殊点不能推出 Picard 数一的对应。

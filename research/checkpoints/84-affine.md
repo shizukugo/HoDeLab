@@ -1,0 +1,5 @@
+# 84 · An affine cup pencil, including its singular part
+
+[M100](../reports/VI_SQUARE_ODE.md). For $N=2n+2,d=2e\ge6,s=(n+1)(d-2)$ use at a general smooth point of a reduced primitive marked branch its actual affine tangent $W$. If $0\ne g\in S_e$ satisfies $g S_{s-e}\subset W S_{s-d}$ on a constant-rank open, all orders of $F+tg^2$ preserve the marking and annihilator. No assumption $gS_e\subset W$. The fixed quotient by $(\nabla F,g)$ gives an affine cup pencil $B_t$ and $B_tx'=-B'_t x/2$. Even if it is singular, polynomial-kernel reduction and real definiteness yield rational sign components with just one finite branch point each.
+
+[Koszul and regular-quotient check](../reviews/phase6-affine-pencil.md), [second review](../reviews/phase6-determinant-pencil.md). One such generator proves algebraicity on sextic and octic fourfolds via M94 and for the indicated noncone decics. In higher degree an arbitrary single double-cover contribution is still open. The test can be empty, in particular on M97.

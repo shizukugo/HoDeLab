@@ -1,0 +1,77 @@
+# M38 · Reconstructing moving complete intersections from a vanishing marking
+
+Internal research manuscript. No priority, formal verification or external certification is claimed. The starting data include a particular **singular limit** of the smooth hypersurfaces. They do not include a detecting cycle on the smooth members. This is not a general realization theorem for arbitrary primitive Hodge classes.
+
+## The statement
+
+Let $n\ge2$, $b\ge1$, $c\ge8b$, $d=2c$ and $K=nd-2n-2$. Work over $\mathbf C$ in $\mathbf P^{2n+1}$, using [M37](../proofs/vi-divisibility.md). Take
+$$ F_0=\sum_{i=1}^n f_i g_i + w^2 D ,\qquad
+ \deg f_i=\deg g_i=c,\quad\deg w=b,\quad\deg D=d-2b. \tag{1} $$
+Assume $H=V(w)$ smooth, $Y_0=V(f_1,\ldots,f_n,w)$ smooth of dimension $n$, $Z=V(f_1,g_1,\ldots,f_n,g_n,w)$ transverse, $D$ nonzero on $Z$, and no singularities of $X_0=V(F_0)$ outside $Z$. Use the separation, weighted quartic test and multiplication test of M37. The weighted test can be replaced by its finite restriction for the particular prescribed weights below. For the residue calculation take a smooth curve cut by all defining equations of $Z$ but one; it suffices to assume this in one order. All these hypotheses hold for very general data, with only finitely many closed exclusions for a fixed weight list. Indeed on $H$ the general $\sum f_i g_i$ is smooth away from $Y_0$ by Bertini, and along $Y_0$ the differential is nonzero except at the common zeros. Vary $D$ for smoothness off $H$. At $Z$ the $2n+1$ defining equations are coordinates and the quadratic form is nondegenerate. There are exactly $M=bc^{2n}$ nodes.
+
+**Theorem.** Fix $0\ne\gamma\in\mathbf Q^M$. For every sufficiently nearby smooth equation $F$ let $\delta_z$ be its oriented local vanishing $2n$-spheres. If $\alpha=\sum\gamma_z\delta_z$ kills the order-$n$ pole residues of **all** degree-$K$ numerators, then all $\gamma_z^2$ equal one nonzero number. Moreover, after varying the forms in (1), there are a form $L$ of degree $b$ and $\tau\ne0$ such that
+$$ F=\sum_{i=1}^n f'_i g'_i+((w')^2-\tau L^2)D',\qquad
+ Y_\pm=V(f'_1,\ldots,f'_n,w'\pm\sqrt\tau L),\qquad
+ \alpha\in\mathbf Q^*([Y_+]-[Y_-]). \tag{2} $$
+The $Y_\pm$ are smooth complete intersections of degree $bc^n$. In particular this constructs representatives for rational Hodge vectors of the stated form, by the pole filtration. No bound on the codimension of the marked Hodge germ is imposed. The equation neighborhood may depend on $\gamma$. Orientations make only finitely many sign choices. The degree and vector restrictions are not silently dropped.
+
+## 1. Normalized periods and a three-term calculation
+
+Use a common affine chart containing $Z$. Denote the ordered coordinate system $(f_1,g_1,\ldots,f_n,g_n,w)$ by $y$ around each point, and let $\mu_z$ be the inverse affine Jacobian determinant there. Write $p_z(F)$ for the nearby critical point and $\rho_z=-F(p_z(F))$. By the holomorphic Morse lemma with parameters the actual row of periods is
+$$ \sqrt{\rho_z}\,B_z(F)\,U_z(F),\quad B_z(F)(1)=1,\quad B_z(F)(P)=P(p_z(F))+\rho_z\Psi_z(F)(P), \tag{3} $$
+where $B_z,\Psi_z$ are holomorphic linear functionals and $U_z$ is a holomorphic unit. The affine constant is homogenized to degree $K$. To check this for general $n$, rescale an oriented tube of the unit sphere in $\sum t_j^2=1$ by $\sqrt{\rho_z}$. The factor is $\rho_z^{(2n+1)/2-n}=\sqrt{\rho_z}$; odd terms integrate to zero by symmetry. The constant integral $I_n$ is nonzero: it is the $(n-1)$-th derivative of a nonzero constant times $a^{(2n-1)/2}$ at $a=1$, divided by $(n-1)!$. The normalized $t_j^2$ moment is $(1+I_{n-1}/I_n)/(2n+1)=1/3$ because $I_{n-1}/I_n=2(n-1)/3$. In the original coordinates the Hessian has $n$ hyperbolic pairs and one last entry $2D_z$, up to the Jacobian change. The Morse linear part times its transpose is twice the inverse Hessian. Consequently, with $D_z=D(z)$,
+$$ U_z(F_0)^2=\kappa\mu_z^2/D_z,\qquad
+ dB_z(w^2 R)=\dot\rho_z\,R(z)/(3D_z) \tag{4} $$
+where $\kappa$ is the same nonzero constant for every node; the second formula is at $F_0$ with numerator held fixed. Values and first spatial derivatives of that numerator vanish at the center, so no Jacobian derivatives enter it. In (3) the vanishing-sphere orientations only choose signs of the roots.
+
+The degree-$K$ relations at the center are $a_z=\mu_z L(z)$ with $L\in T_b$, by M37 duality. For a putative sequence of smooth exceptions take a convergent projective subsequence of the relation coefficients proportional to $\gamma_z U_z\sqrt{\rho_z}$. Work in a projective chart $a_j=1$ nonzero in the limit; scale $L$ accordingly. Put $E=Z\cap V(L)$, containing every zero weight. With $\eta\to0$, $\eta\ne0$ on the sequence, the lifted equations are
+$$ \sum a_z B_z(F)=0,\qquad \rho_z=\eta\,a_z^2/(\gamma_z^2 U_z^2)\quad (\gamma_z\ne0). \tag{5} $$
+For example $\eta=\rho_j\gamma_j^2 U_j^2$. Entries at actual zero weights are zero on the sequence. We will enlarge the analytic incidence by omitting critical equations at exceptional indices, without inferring that this alone describes the input class.
+
+## 2. Central slice: allow *all* defining equations to move
+
+For any subset $E'\subseteq E$ work first at $\eta=0$ with the relation and $\rho_z=0$ off $E'$. The geometric construction consists of all nearby polynomial tuples $(f_i,g_i,w,D)$ in (1) and a projective section $L$ modulo $w$. It maps holomorphically to $(F,[a])$ by the critical points and their residue weights. These are the nodes at the transverse zeros of the tuple, by the Hessian computation and persistence of the critical points. No uniqueness of the tuple is required.
+
+We show that the **image of its differential** is the entire tangent space of the equations just specified. Let $(V,\dot a)$ be a tangent. The evaluations $-V(z)=\dot\rho_z$ supported in $E'$ vanish by duality in degree $s-d\ge b$, $s=K+b$, and separation by M37. Thus
+$$ V=\sum_i(f_i\dot g_i+g_i\dot f_i)+w G $$
+for forms of the required degrees since the complete-intersection ideal is saturated. Subtract actual motions of $f_i,g_i$ and the corresponding coefficient velocities. Now $V=wG$. In the original local coordinates $y$ the critical velocity has only last component $-G_z/(2D_z)$. As $\dot\rho_z=0$, the derivative of $B_z(P)$ is just the derivative of critical evaluation. Test the differentiated relation with $w R$, $\deg R=K-b$. Duality gives
+$$ L G = D Q \quad\text{on }Z,\qquad Q\in T_{2b}. $$
+By M37, $Q=Lh$ in $T$ for $h\in T_b$. Thus $G-Dh$ is supported on $E$ on $Z$ in degree $d-b$ and is zero everywhere there by duality and separation. Write $G-Dh$ as a combination of the $f_i,g_i,w$. Multiplying by $w$ now gives actual changes of $g_i,f_i,D$ and $\dot w=h/2$ (with a chosen lift of $h$). This realizes the equation velocity. The residual pure coefficient velocity is an arbitrary projective degree-$b$ relation, supplied by varying $L$.
+
+All geometric velocities satisfy the equations, giving the claimed equality. Restrict the parameter space to a smooth local slice complementary to the kernel of the differential at the chosen point. The resulting immersion gives a geometric submanifold of the full tangent dimension, say $B$. Independent analytic equations defining the central locus cut out a smooth envelope of this same dimension. Therefore the geometric submanifold equals the entire central germ. This slice construction avoids counting redundant presentations or inferring integrability from the number of tangent constraints.
+
+## 3. A nonzero transverse tangent and the weight constraint
+
+Keep $\eta$ and all the equations in (5), but omit any condition on $a_z$ at zero weights. If every tangent vector had $\dot\eta=0$, the full germ would equal its embedded central slice by the same dimension argument. Thus along a sequence as in (5) there must be a tangent with $\dot\eta=1$ at the limit, irrespective of how fast the given sequence itself approaches the slice. At the center $a_z=\mu_z L_z$. Differentiating on $w^2R$ and using (4), then duality with degree $K-2b$, gives a section $P\in T_{3b}$ such that
+$$ P(z)=L_z^3/\gamma_z^2\qquad(z\in Z). $$
+On zero weights assign any nonzero rational value to $\gamma_z^2$: the derivative term there is zero because $L_z=0$. M37 applied to $LP$ gives $\gamma_z^2=m\ne0$ off $E$. If all weights were nonzero of equal square to start with, this step needs no generic weight test. Enlarge the germ once more to
+$$ \sum a_z B_z=0,\qquad \rho_z=\eta a_z^2/(m U_z^2)\quad(z\notin E). \tag{6} $$
+Its tangent dimension is at most $B+1$ by §2. To finish it is essential to exhibit an actual family attaining that dimension including at limiting sections $L$ that are nonreduced or pass through nodes.
+
+## 4. The comparison pair and its integral coordinates
+
+Add $\tau$ to the sliced tuple family of §2 and replace $w^2D$ in (1) by $(w^2-\tau L^2)D$, with any fixed local holomorphic lift of $L$. Temporarily omit the primes on the tuple. The cycles in (2) remain smooth by openness. At a moving tuple root $z$ of $(f,g,w)$ put $l_z=L(z)$. At this point the value of the deformed equation is $-\tau l_z^2D_z$ and its gradient is divisible by $\tau l_z$. The invertible averaged Hessian gives a critical displacement divisible by $\tau l_z$. Taylor expansion therefore gives the holomorphic factorization
+$$ \rho_z=\tau l_z^2 V_z,\quad V_z\text{ a unit},\quad V_z|_{\tau=0}=D_z. \tag{7} $$
+This division uses no transversality of the zero of $L$ on $H$. First work in the full tuple family, before restricting to the slice. With $L$ avoiding the nodes, smooth paired members are dense by (7) and compactness. The unsigned parameter $\tau$ exchanges the two cycles around zero. Picard–Lefschetz expresses their difference as a sum of the spheres with integer coefficients $m_z$; each local sphere has square $2(-1)^n$ and distinct spheres are orthogonal.
+
+Here is the normalization calculation. For general $L$ the intersection of the two cycles is smooth and clean, namely $V(f_1,\ldots,f_n,w,L)$, by Bertini on $Y_0$. Each cycle has degree $bc^n$. Its self-intersection is
+$$ bc^n [x^n]\,(1+cx)^n(1+bx)/(1+2cx). $$
+The mutual intersection is $b^2c^n[x^{n-1}](1+cx)^n/(1+2cx)$: the excess normal Chern class removes one degree-$b$ factor. Their difference in these two numbers is $bc^n(c-2c)^n=(-1)^n M$. Thus $\sum m_z^2=M$. The same square holds by transport, without assuming smooth mutual intersection on all deformations.
+
+Vary $L$ in a small open set of general sections while holding the original tuple fixed. After choosing root signs the $m_z$ are locally constant there, with the same convention $\sqrt{\rho_z}=\sqrt\tau\,l_z\sqrt{V_z}$ for varying $L$. The limiting relations show that the diagonal multiplier $m_z U_z(F_0)\sqrt{D_z}/\mu_z$ preserves **all** degree-$b$ evaluations (an open set spans). Such a multiplier is scalar. In fact let $x_0$ be the homogenizing coordinate nonzero on $Z$, and write its product with $x_0^b$ as a degree-$b$ evaluation $P$. For any other degree-$b$ form $R$ its product with the multiplier is represented by $P_R$, so $PR=x_0^b P_R$ in $T$, since $2b<c$. Choose $R$ coprime to $x_0$ on $H$; factorization as in M37, or the divisor inequality, gives $x_0^b\mid P$. Thus $P$ is proportional to $x_0^b$. The multiplier is nonzero by the norm calculation, and every integer $m_z$ is nonzero, hence $m_z=\pm1$ for every node.
+
+## 5. Equality of actual lifted germs
+
+Around each limiting tuple, choose signs from one open of general smoothings as above and put
+$$ \tilde a_z=m_z U_z l_z\sqrt{V_z},\qquad a_z=\tilde a_z/\tilde a_j,\qquad \eta=m\tau\tilde a_j^2. \tag{8} $$
+The actual paired period identity holds on an open and extends holomorphically. It extends to the given limiting line by taking such an open in a connected tuple neighborhood of that line. At $\tau=0$ the coefficient map is exactly the central map by the scalar-multiplier argument, also for neighboring tuples: the signs calibrate on the general open and the projective identity extends to its closure. The entry $\tilde a_j$ is a unit by the chart choice. All the equations in (6) hold **including** the omitted ones. By §2 the restriction to the slice at zero is immersive, and $\partial_\tau\eta=m\tilde a_j^2\ne0$ there. Hence the sliced paired image has dimension $B+1$, fills the smooth envelope of (6) and equals its entire germ. No assertion about the projection forgetting $a,\eta$ is needed for this argument.
+
+Every smooth solution from the sequence is consequently on this lifted image. The omitted equations force all its coefficients nonzero and all squares $\gamma_z^2=m$. A specified $[a]$ on a smooth member determines the actual vanishing vector projectively since the row factors in (3) are nonzero. On the comparison family this is the geometric difference by construction and continuation: the smooth locus of a small connected tuple polydisc is path connected and the square-root choice in (7) accounts for orientation changes. Thus the original vector is a rational multiple of the difference, a contradiction to any sequence of exceptions. This proves the theorem.
+
+## 6. Scope of detection
+
+Retain [M33](../proofs/vi-detection.md)'s **connected smooth complex parameter base**, locally Hodge primitive rational marking and based extending-disk hypotheses, in dimension $2n$, replacing its node bound by (1) and the stated M37 tests for the fixed meridian difference. A changing meridian gives a nonzero difference in this vanishing span. The argument applies in a parameter neighborhood with the fixed coordinates up to signs. Orthogonality of monodromy gives $2(\alpha,\alpha-g\alpha)=(\alpha-g\alpha)^2\ne0$ for the **input** $\alpha$; here the square has sign $(-1)^n$. One of the two cycles detects it on that smooth member. Each lies in a degree-$b$ section.
+
+The universal-cover proper-incidence argument of M33 works with the product of the two projective relative Hilbert schemes of the specified complete-intersection Hilbert polynomial: the universal families are flat and their cycle classes are locally constant under smooth transport. Keep a separate containing degree-$b$ equation for each Hilbert factor in this proper incidence. Select components satisfying the fixed signed difference and Gram entries. A limiting subscheme at the original fiber need not itself be a smooth complete intersection; its fundamental class still supplies the corresponding term of the signed representative. By [NF1](../proofs/iv-normal.md), the complete twist-$b$ system has a nonzero rational singularity if $b\ge2$. For $b=1$ the general hyperplane section has nonzero middle primitive cohomology: the degree-$nd-(2n+1)$ piece of its Jacobian ring is nonzero by the Hilbert series $(1+\cdots+t^{d-2})^{2n+1}$. The odd middle restriction from the original hypersurface is zero by weak Lefschetz, so Lefschetz vanishing cycles are nonzero and the same criterion applies.
+
+The two primitive classes are independent. With ambient projection removing $(bc^n)^2/d$ from each Gram entry, the two eigenvalues are $(-1)^n M$ and $(-1)^n M(1-b/c)$, by the same self- and mutual intersection formulas. Thus a changing meridian here also requires at least two primitive rational Hodge dimensions on the original member. The theorem neither constructs such a degeneration for every input nor represents the invariant average. The role of (1) is an independently specifiable geometric boundary condition, not an equivalence with HC-Q.

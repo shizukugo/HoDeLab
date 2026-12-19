@@ -1,0 +1,2 @@
+tau=0 invertible_points=48 independent_cofactors=36 closed_gradient_rank=213 prolongation_upper_bound=3
+tau=1 invertible_points=48 independent_cofactors=36 closed_gradient_rank=215 prolongation_upper_bound=1

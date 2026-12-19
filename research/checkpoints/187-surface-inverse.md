@@ -1,0 +1,5 @@
+# 187 · An algebraic incidence inverse from a two-parameter family
+
+[IX.39](../proofs/ix-incidence-inverse.md); [independent proof and extensions](../reviews/ix-incidence-ref.md). A moving pencil of rational parameter curves through the desired point sweeping a surface, with uniruled total threefolds over the general curves and no period-constant curve through the point, gives an algebraic realization on the fibre of any flat Hodge map, including between different families. A vertically corrected negative section and a compact-support pairing remove the whole boundary, including moving, nonnormal and reducible omitted fibres. Applications give square HC for the very general surface in two-parameter rank-two double-plane families satisfying the coefficient bounds, including the degree-seven extremal chart. No cubic rank-21 example is claimed. For the projective plane-section chart a smooth ambient sextic cannot give one; weighted and more singular charts remain.
+
+把一参数逆变换推广到扫过参数曲面的有理曲线族。修正截面的自交给出精确非零系数；可处理移动坏纤维。带权双平面应用允许参数次数达到七，但须逐项满足权重界，不能删去周期条件。

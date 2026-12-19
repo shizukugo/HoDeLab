@@ -1,0 +1,7 @@
+# 295 · Division points, including torsion / 除法闭包（含所有挠点）
+
+[the monodromy paper](../manuscripts/elliptic-prym-monodromy.md), Theorem B, §§5–8. Fix the division hull of one finitely generated group on the nonisotrivial elliptic curve. Only finitely many actual sections are individually deficient or generically bad. Among distinct individually full members there are only finitely many further exceptional pairs off the orbits $T=\epsilon S+2c$, $\{\epsilon x_i+c\}=\{x_i\}$. This includes arbitrarily high denominators and all torsion, hence also all sections over any one fixed finite extension. It is **not** uniform in the choice of generating group.
+
+The proof compares divided local logarithms before binary reduction, uses a simultaneous relative period lattice, distinguishes diverging directions from bounded coefficients and uses the complexification of finite-jet rank equations on affine phase orbits. With a fixed full partner one must use large **finite** vertical slopes. A reflection example shows why a signed joint theorem needs a symmetry check. Independent reports: [integral labels](../reviews/x-vanishing-perm-ref.md), [lattice](../reviews/x-betti-lattice-ref.md), [orbits](../reviews/x-division-affine-ref.md), [vertical leaves](../reviews/x-division-leaf-ref.md), [links](../reviews/x-division-link-ref.md).
+
+有界自由系数并非有限集。用同一连通覆盖上的相位轨道、全纯子式与垂直铅笔处理任意分母，余有限结论包括秩零的纯挠点群。反射和有限的真实例外必须分开。

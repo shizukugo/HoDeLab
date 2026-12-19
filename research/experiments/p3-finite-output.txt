@@ -1,0 +1,16 @@
+v22.23.2
+CX5: cubic Pluecker degree 108; rounded constant 230168479 checked by squaring
+FC2 type (2): Pluecker degree 20; diagonal factor -2
+FC2 type (3): Pluecker degree 108; diagonal factor -6
+FC2 type (2,2): Pluecker degree 80; diagonal factor -4
+FC2 type (4): Pluecker degree 736; diagonal factor -24
+FC2 type (2,3): Pluecker degree 432; diagonal factor -12
+FC2 type (2,2,2): Pluecker degree 320; diagonal factor -8
+FC2 type (5): Pluecker degree 6125; diagonal factor -120
+FC2 type (2,4): Pluecker degree 2944; diagonal factor -48
+FC2 type (3,3): Pluecker degree 2349; diagonal factor -36
+FC2 type (2,2,3): Pluecker degree 1728; diagonal factor -24
+FC2 type (2,2,2,2): Pluecker degree 1280; diagonal factor -16
+FC3: 6270 exact square-set comparisons; ruling plane requires factor two at modulus 8
+SX: pair determinant 512; residual degree 16, square 128, d=5, s=368, 6s mod 5=3
+SX: marked-line class 10080 h^2; swept degree 60480

@@ -1,0 +1,5 @@
+# 194 · Rational connectedness of the total product and actual algebraic classes
+
+[IX.46](../proofs/ix-moving-products.md), [MRC](../reviews/ix-moving-mrc-ref.md), [vertical and fourfold proofs](../reviews/ix-moving-val-ref.md). For products of varying irreducible holonomy factors with generically injective individual Kodaira–Spencer maps, uniruledness of a projective model forces its rational quotient through the parameter base. All actual invariant rational degree-four Hodge classes on fibres are algebraic. For the K3 square that gives the very general HC; for mixed K3 pairs joint injectivity suffices for invariants. New unconditional applications include the exact anticanonical-pencil valuation test, polynomial double planes of weighted cost at most base dimension and variable sextic fourfolds with low weighted cost (full HC with the stated control of local inertia). Both actual Picard-one cubic quartic families have rationally connected total squares on their original lines. Those polarizations are not of square two.
+
+相对自积的总空间若被有理曲线覆盖，且每个因子都沿全部参数方向有效变化，则有理连通商经过参数底；纤维上的四次不变霍奇类代数。两条三次实乘四次曲面族的相对自积总空间均有理连通。还未由此构造平方为二、皮卡数一的三次实乘族。

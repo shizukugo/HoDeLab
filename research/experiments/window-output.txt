@@ -1,0 +1,23 @@
+Command (project root): node research/experiments/window-multiplicity.mjs
+Dependencies: Node.js only (node:assert/strict). Exit status 0.
+Standard output:
+Node.js v22.23.2; BigInt elimination over Q; sum(ell) <= N
+N k profiles feasible min(k+sum(ell))
+3 1 20 19 2
+3 2 20 19 3
+4 1 70 53 3
+4 2 70 53 4
+4 3 70 53 5
+5 1 252 126 4
+5 2 252 126 5
+5 3 252 126 6
+5 4 252 126 7
+6 1 924 262 5
+6 2 924 262 6
+6 3 924 262 7
+6 4 924 262 8
+6 5 924 262 9
+
+Limits: first-order plane Taylor systems only, for 3 <= N <= 6,
+1 <= k < N and nonnegative ell with sum <= N. No Hilbert scheme,
+cycle lifting theorem or Hodge statement is verified by this run.

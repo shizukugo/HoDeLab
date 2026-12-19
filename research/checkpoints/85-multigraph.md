@@ -1,0 +1,5 @@
+# 85 · From one linear test to a full moving family
+
+[M101](../reports/VI_SATURATED_SUPPORT.md). For any $d\ge6$ let $G_a=\{g:gS_{s-a}\subset W S_{s-d}\}$. If $2a<d$, the full system $F+G_a S_{d-a}$ preserves the class; it is supported modulo ambient on the common base. If $2a=d$, the rational components have separate quadratic forms on $G_a$ and persist on the corresponding full multigraphs. On fourfolds $\dim G_a\ge2$ in the balanced case suffices in **every degree**; one nonzero strict generator suffices. Neither an algebraic representative nor a bound on actual Hodge codimension is assumed. The tests are imposed generically along the marked branch, not just at an isolated rank jump.
+
+[Independent proof and strict-degree shortcut](../reviews/phase6-affine-pencil.md). [The determinant calculation](../reviews/phase6-determinant-pencil.md) is a refinement not used by this conclusion. Next: force this linear test via Hilbert functions and study genuine higher-weight graphs beyond its range. No general existence or nonalgebraicity claim. 中文：已从实际约化分支的线性条件得到移动族；缺口是一般标记未必有这样的非零核。

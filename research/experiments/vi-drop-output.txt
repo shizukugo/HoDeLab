@@ -1,0 +1,6 @@
+Node v22.23.2
+M113: fourth ranks 5 12 31 second minimum 6 fifth minimum at full second 50
+sixth minima: 19 28 32 32 35 35 35 37 37 37 37 42 46 46 49 combined minimum at nonzero quadratic kernel 56
+M117: capped tail 9..24 91 74 55 36 20 10 4 1 0 0 0 0 0 0 0 0
+fifth ceilings at 14,15: 80 71 costs 446 455 447 required <456
+M116: string equalities and nonzero interior checks 14250 zero at s=r=j=2 verified

@@ -1,0 +1,5 @@
+# 01 · Selection
+
+HC-Q as in RESEARCH_STATE.md. Thomas (Theorem 1.1), Brosnan–Fang–Nie–Pearlstein (Theorems 1.3 and 1.6), Saito (Theorems 1, 3), Schnell (Proposition 1) separate pointwise detection on a singular section from existence of the section. The original idea of finding lines in the zero locus meets an integral intersection-cost obstruction: a class supported on nodal fibers has signed square equal to a sum of squares of link coefficients. A bounded square forces sparse support, but adjoint periods force many nodes. Switch to classifying sparse relation supports rather than assuming zeros exist. Inputs: projective complete-intersection duality, elementary Hilbert function, polar equations, monodromy on moving nodes. Risks: singular extracted components, coefficients at fixed nodes, general vs arbitrary section, primitive projection vs algebraicity. Keep absolute, motivated and algebraic classes separate. No conjectural arithmetic input is needed for this route.
+
+中文：从寻找零点直线转向对稀疏结点关系的支撑进行分类；最关键的问题仍是检测截面的存在性。

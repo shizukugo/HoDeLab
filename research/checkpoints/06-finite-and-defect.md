@@ -1,0 +1,9 @@
+# Checkpoint 06 · finite jets and unrestricted conversion
+
+No proof or counterexample to HC-Q. Resume from [05](05-representatives.md). The exact fixed-window counterexample W1 passed independent review, including arbitrary Artin parameters. These are internal mathematical reviews only.
+
+- [P1–P3](../proofs/finite-flexibility.md) change a known cycle on the central fiber, under vanishing or separation, into a smooth connected support minus an ambient correction lifting over each entire finite-order base, with the same multiplier at every order. For fourfolds the vanishing needed is only $H^3(\mathcal O)=0$. The first pro-HKR citation was not safe over $\mathbf C/\mathbf Q$; use the repaired mixed-complex proof, not an infinite direct sum. The remaining problem is to bound the **minimum** degree over unbounded orders, not to keep the original summands. No construction of a first cycle on an unknown class results.
+- [U1–U3](../proofs/unrestricted-defects.md) attach a nonnegative signed primitive Gram form to all rational nodal link relations. With $A=\mathcal O_X(1)$ the orthogonal formula passes the sign and polarization audit. On a fourfold an integral input converts to an effective surface of degree $O_X(d^4+d^2\|r\|^2)$ with the same primitive direction up to sign and a controlled multiplier. Nothing bounds the first detecting input; a rational relation must be cleared before applying the cost formula.
+- Current target: exploit the uncorrected integral identity modulo divisors of $d$ to force a nontrivial ambient primitive image, avoiding both size and assumed support geometry. Test if one divisor can carry an entire independent system of such certificates. Do not assume arbitrary modular relations lift to integral ones.
+
+**中文：** 在明确的消失或分离条件下，已知的中心代数循环可改写为一项光滑支撑减去环境修正，在每个有限阶分别提升，尚无统一次数界。四维情形中，任意已有的整系数结点关系都可定量转为代数循环；仍缺从任意本原霍奇类构造首个有效检测关系的步骤。

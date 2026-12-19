@@ -1,0 +1,41 @@
+# P4–P5 · Compatibility of virtual lifts and the cost of generation
+
+**Informal proof for review.** Use the full hypotheses, notation and corrected product comparison of [P1–P3](finite-flexibility.md) for P4. P5 uses just the smooth projective family and the flat section; no vanishing or separation is needed there. Motivation: an overhead that disappears separately at every order need not disappear in a fixed Hilbert scheme. Test whether the first problem is compatibility, or whether it is already the passage from virtual to bounded actual objects.
+
+## P4 · One compatible virtual system
+
+The **same** integral $z_0$ of P2 lifts to an element of $\varprojlim_r K_0(Y_r)$, with no multiplier depending on $r$. This is a statement about groups of virtual classes, not about a compatible sequence of vector bundles. It does not follow formally from the surjectivity onto that particular element at each stage.
+
+**Proof.** Use derived inverse limits of complexes, or homotopy inverse limits of spectra for K-theory. For a tower these are the fiber of $1-\mathrm{shift}$ on the product. The long exact sequence gives for each cohomological degree $k$ a short exact sequence with left term $\lim^1 H^{k-1}$ and right term $\lim H^k$. In particular a pro-isomorphism on all homology groups induces an equivalence on homotopy limits: the cone has pro-zero homology, and for a pro-zero tower $1-\mathrm{shift}$ is invertible via the sum of powers of the shift, finite in each coordinate. Limits so defined preserve fiber sequences. Use the **actual** map $e$ of P1, not just an abstract isomorphism in the pro-category.
+
+Apply $R\lim$ to the absolute filtered-forms restriction triangle onto the constant central complex. Its degree-$2p$ lifting obstruction for $\gamma$ lies in
+$$ H^{2p} R\lim_r R\Gamma(K^{<p}_{r,\mathbf Q}) $$
+by the full-kernel contraction. Its image for $\mathbf C$ is zero: the compactification class gives a lift to the derived limit via the compatible restriction maps of complexes. Alternatively the compactification class maps into the ordinary limit of these filtered cohomology groups, and the displayed tower exact sequence surjects onto that limit. The central filtered class is uniquely determined over $\mathbf C$. Consequently the obstruction comes from the derived limit of the **positive kernel** of P2.
+
+Filter that kernel by base degree $1\le b\le p-1$. The cohomology of the $b$th graded complex in any degree $k$ is
+$$ V_{b,r}^0\otimes_{B_r}\big( H^{k-b}_{\rm dR}(\mathcal X/S)/F^{p-b}\big)|_{B_r}, $$
+by P2, using $B_r=\mathcal O_{S,s}/\mathfrak m_s^{r+1}$ here as a ring. The transition maps on these groups are **surjective**. Indeed the bundle is locally free, and in fixed formal base coordinates
+$$ V_{b,r}^0=\Omega^b_{\mathbf C/\mathbf Q}\otimes_{\mathbf C}\mathfrak m_{B_r}
+ \ \oplus\!\bigoplus_{j=1}^{b-1}\Omega^j_{\mathbf C/\mathbf Q}\otimes_{\mathbf C}\Omega^{b-j}_{B_r/\mathbf C}. $$
+Both kinds of coefficient module map onto their lower stages. This is a coordinate description of an intrinsic kernel; it does not identify the whole family with a formal product. The derived-limit $\lim^1$ term vanishes on each such graded complex by surjectivity, so $P(u^*)$ still annihilates its degree-$2p$ cohomology by P2. Exact sequences through the $p-1$ layers show that $P(u^*)^{p-1}$ kills the derived-limit obstruction. This does **not** assert a Mittag-Leffler property of the entire absolute K-theory tower.
+
+The single weight-$p$ lift in the derived limit maps into the levelwise product of weight complexes. By the repaired P1 comparison it gives a negative cyclic lift in $\pi_0\operatorname{holim}_r HN(Y_r/\mathbf Q)$ of the character of $z_0$, including its fixed sign and integer multiplier. Indeed the central character of $z_0$ equals the projected rational character times that multiplier, since the target is a rational vector space. In the diagram of homotopy-limit fiber sequences relative to the constant center $Y$, the vertical map of relative terms is an equivalence by the integral relative nilpotent comparison. The boundary of $z_0$ in $\pi_{-1}\operatorname{holim}_r K(Y_r,Y)$ therefore vanishes. Exactness lifts $z_0$ to $\pi_0\operatorname{holim}_r K(Y_r)$, which maps to $\lim K_0(Y_r)$ as claimed. In particular the integral statement never interchanges rationalization and inverse limit.
+
+**Challenge.** The omitted $\lim^1$ for the full tower could not simply be set to zero on grounds of properness: absolute forms include constant differentials over $\mathbf Q$, and their cohomology is not generally finite-dimensional over $\mathbf Q$. This is why the argument takes the positive-kernel filtration *before* declaring any $\lim^1$ zero. Compare [Morrow §3](https://arxiv.org/html/1310.1900v2#S3) in the algebraic-ground-field situation and [Bloch–Esnault–Kerz, Theorem 1.2, Appendix B](https://api.algebraicgeometry.nl/Article/18566/2014-3-015.pdf). Their warning about algebraizing arbitrary systems is not contradicted.
+
+## P5 · A rank-independent cost test in dimension four
+
+Let $\dim Y=4$ and $V=\int_Y h^4$. For any jet $B$ at $s$ call a vector bundle $G$ on $\mathcal X_B$ generated if finitely many sections **on that base change** generate it. Measure its determinant cost by $c(G)=\int_Y c_1(G_0)h^3$ on the center. For a bound $C\ge0$ consider the rational span of
+$$ h^2,\qquad h c_1(G_0),\qquad \operatorname{ch}_2(G_0)\quad (G\text{ generated},\ c(G)\le C). $$
+This span contains the degree-four character of each $G(-l)$ for any twist $l$; no rank, twist, denominator or number of bundles is bounded. If $\alpha_s$ belongs to this span on $B$, it has signed representatives by smooth surfaces individually lifting over $B$ with degree at most
+$$ D(C)=\left\lceil\max\{V,C^2/V\}\right\rceil. $$
+
+**Proof.** Represent $h c_1(G_0)$ by the transverse intersection of a relative hyperplane and a general section of $\det G$, which is generated. Allow an empty intersection to count as zero. For any generated $F$ on the jet, $c_2(F_0)$ is a smooth rank-drop surface class or zero by transverse sections as in P3; no positivity twist is needed because connectedness is not required. The chosen system on the center need only generate at all points: this makes universal matrix evaluation submersive. Use the same sections over the jet for lifts and split disconnected smooth components. For rank less than two use $c_2=0$. The elementary identity
+$$ 2\operatorname{ch}_2(G_0)=c_1(G_0)^2-2c_2(G_0) $$
+follows by the splitting principle. Represent the square by two independent general determinant sections, again transverse on the center and lifted on the jet. To bound the degrees, the kernel of a generating surjection onto $F_0$ has generated dual, whose second class is $c_1(F_0)^2-c_2(F_0)$ and is effective or zero by the same rank-drop construction. Therefore
+$$ 0\le\int_Y c_2(F_0)h^2\le\int_Y c_1(F_0)^2h^2\le c(F)^2/V, $$
+the last inequality by Hodge index on a general complete-intersection surface. Use $F=G$ and $C\le\max\{V,C^2/V\}$. This proves the bound without controlling rank or section count.
+
+**Exact quantifiers.** Membership for one fixed $C$ on the entire order-$r$ neighborhoods for unbounded $r$ is equivalent to algebraicity on the whole family. Indeed $D(C)$ is fixed, so use D-4a at that window, restricting a sufficiently high lift to its prescribed escape jet. Conversely D-2 supplies a rational Chow lift on the smooth total space. In a neighborhood of $s$ its class comes from a rational virtual bundle by the rational Chern character isomorphism. After shrinking to an affine base neighborhood, twist the finitely many bundles to generation and use the character twist formula. These fixed bundles give one finite $C$ on all jets. If the base is a point both implications are direct.
+
+Under P4 membership holds separately for each $r$ for **some** $C_r$ by twisting the bundles in the virtual lift, with no uniform estimate furnished here. The cost test is a reduction of the boundedness question, not a positive answer to it. Uniform control of the determinant of a **virtual difference** would be useless: its two large positive terms may have the same first class, exactly as already happens with the rank-zero character in P2.

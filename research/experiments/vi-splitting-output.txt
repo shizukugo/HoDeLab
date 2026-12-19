@@ -1,0 +1,6 @@
+two splittings: exact over Z
+surface F101 30x84 rank=30 signed_pivots=42
+joint degree 5 F101 252x792 rank=246 signed_pivots=37
+joint degree 6 F101 462x462 rank=353 signed_pivots=66
+fifth-root incidence histogram { '3': 1416, '4': 1224, '6': 480, '7': 900, '9': 576 } signed cases 576
+invisible multiplication F101 246x692 rank=246 signed_pivots=29

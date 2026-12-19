@@ -1,0 +1,9 @@
+# 63 · Canonical projected Chow lift, relative multiplier and costs
+
+[M70](../reports/VI_RELATIVE_CHOW.md): on smooth projective complex fourfolds a symmetric divisor-supported rational Chow projector killing $H^3$ factors through surfaces after a twist. Its projected codimension-two Chow group maps **bijectively** to the Hodge classes in its image. This is not full Chow injectivity. Resolving cycles in the refined composition, not the literal double locus, gives the factorization. Uniformly over the finite-type families of M64/M68, a bounded multiplier and linear cost work on the original single-valued marking base after shrinking. Hilbert multisection degrees never enter the multiplier.
+
+[M71](../reports/VI_UNIFORM_RELATIVE.md): the unbounded descent problem for divisors has a solution by a last hyperplane cut on a complete-intersection curve, using its points both to normalize degree and to kill the Brauer obstruction. The product $tdb$ of torsion exponent, volume and largest elementary divisor suffices. This extends the relative result to all M67 sources. Conversely global invariant cycles on a compactification of the relative square bound the full Hodge norm of every cycle by a family constant times signed cost. For divisor transfers with arbitrary sources a bound on the single mixed degree $\delta_1$ already implies bounded target support, by Hodge index and separate treatment of curve images. See the [review and parity counterexample](../reviews/phase6-cost.md).
+
+**What remains.** The transfer bounds address complexity and descent **after** producing a source, not existence of a source for an arbitrary class. Construct sources intrinsically, and test the unequal-weight surfaces on nonsymmetric deformations.
+
+**中文。** 对有除子支撑且消去三阶上同调的对称周群投影算子，投影后的有理余维二周群与像内霍奇类一一对应。相对提升可控制统一倍数和带重数总次数；没有据此断言一般霍奇类都有这种投影算子。

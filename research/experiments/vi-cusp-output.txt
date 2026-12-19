@@ -1,0 +1,5 @@
+support 56 six unrestricted zero tests passed
+compression F10009 165x165 rank=165
+critical with auxiliaries F10009 501x501 rank=499
+critical plus base motion F10009 585x771 rank=585
+L3(AB^3) 8091

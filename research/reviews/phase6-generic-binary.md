@@ -1,0 +1,88 @@
+# M114 · Generic binary powers: independent audit
+
+SurfaceDefect on [the proposed extension, §4](phase6-all-degree.md), using only [M114 §3](../proofs/vi-all-degree-determinant.md) for the determinant correspondence. No subsequent result is needed.
+
+**Verdict: the extension passes for jointly very general labeled forms in every degree $d\ge4$, with the independent product-one group on each hypersurface.** The Fermat calculation concerns tensors that remain Hodge under variation; it does not compute the Hodge group of the Fermat fiber. Below, §4 replaces the genericity assumption by a four-slot test; §5 removes it for quartics and gives an endomorphism test for odd prime degree. Section 6 identifies the exact all-special problem and exhibits the failure of a naive specialization argument.
+
+## 1. The packets and continuation to the Fermat tuple
+
+Put $r=d-2$, $C_i:t^d=f_i(x,y)$, $H_i=H^1(C_i,\mathbf Q)$ and $V_{i,j}=(H_i)_{\xi^j}$. Write $D=F_r^d$ and $L_j=H^r(D)_{(j,\ldots,j)}$. On a hypersurface whose ordered binary labels are $i_1,\ldots,i_r$, the nonambient invariant cohomology, after adjoining $K_d=\mathbf Q(\xi)$, is the sum of
+$$
+ \bigotimes_{\nu=1}^r V_{i_\nu,j}\otimes L_{-j},\qquad 1\le j<d. \tag{1}
+$$
+The singleton coordinates exclude the zero character on primitive cohomology. There is no sign condition in (1). The graph and transpose of the block map, divided by the finite degree on the appropriate side, give algebraic transfers in both directions. Nothing in the open quotient or boundary argument uses equality of the binary forms. On the source each omitted curve divisor has a fixed ramification point and each omitted Fermat coordinate divisor is fixed by its scaling; the same holds on their intersections. On the target each vanishing binary value admits the connected scalar action on that binary block, and a zero singleton is fixed by its scalar action. Support duality and the finite closed-cover spectral sequence therefore give injective restriction on the relevant nonzero characters. Over the indicated open the graph is the graph of the finite quotient, including its full inverse image: the scaling identities exclude source coordinates at the indeterminacy locus. Thus the quotient identities are valid in cohomology, not merely modulo unspecified supported summands. Tensor the transfers for products. Ambient factors split off by hyperplane classes and their duals since every nonmiddle class is ambient and the primitive projector is algebraic.
+
+Work on the smooth connected product of the square-free parameter spaces, **including** the diagonals of the different labels. Distinct parameter factors still have independent tangent directions when their forms coincide. For each integral weight-zero tensor variation and each integral polarization bound, the space of marked Hodge classes with this bound is finite algebraic over the base by [Cattani–Deligne–Kaplan, Theorem 1.1 and Corollary 1.2](https://arxiv.org/html/alg-geom/9402009v1#S1). Remove the images of nondominating irreducible components. At any remaining point each marked Hodge germ has full dimension: locally the finite space is a disjoint union of analytic loci for fixed flat markings. The given marking is consequently Hodge on an open neighborhood and, by the identity theorem for its projection modulo the Hodge filtration, on the connected universal cover. Clear rational denominators first. There are countably many bounds and tensor words. This argument concerns the **specified determination**, not merely the assertion that some monodromy translate is Hodge at each point.
+
+Transport the tensor to the tuple with all curves Fermat. For a flat tensor of constant type $(p,p)$ the lowering action of the Higgs field vanishes, as does the conjugate raising action. These act as sums over all occurrences of the chosen curve label. They act trivially on the constant Fermat factors. One can work with the entire rational tensor before taking character components.
+
+## 2. The Lie algebra at the Fermat tuple
+
+Suppress the curve index. In the Fermat ring $\mathbf C[x,y,t]/(x^{d-1},y^{d-1},t^{d-1})$ put
+$$
+ p=d-j-1,\quad q=j-1,\quad
+ e_i=t^{j-1}x^iy^{p-1-i},\qquad b_v=t^{j-1}x^{d-2-v}y^{d-j+v}.
+$$
+Here $0\le i<p$, $0\le v<q$; the two degrees are $d-3,2d-3$. Differentiating the simple-pole residue in direction $x^{d-2-s}y^{s+2}$ gives the pole-two numerator by multiplication (the Griffiths residue description; compare [Carlson–Green–Griffiths–Harris, §3(a)](https://www.numdam.org/article/CM_1983__50_2-3_109_0.pdf)). The surviving term from $e_i$ is $b_{s-i}$ exactly when $0\le s-i<q$. Thus up to normalization the lowering matrices are
+$$
+ M_s=\sum_{i+v=s} E_{b_v,e_i},\qquad 0\le s\le r-2.
+$$
+Complex conjugation sends the Fermat character of $e_i$ to that of $b_i$ **in label $d-j$**, and that of $b_v$ to $e_v$ there. The individual character spaces are lines. The conjugate action on label $j$ therefore has precisely the reverse support, with all indicated coefficients nonzero. Equality of the reverse coefficients is unnecessary.
+
+For $p>q>0$, bracketing the two $00$ entries gives, up to scale, $H=E_{b_0,b_0}-E_{e_0,e_0}$. For $q\le s<p$ the $H$-bracket retains only the $b_0,e_s$ entry, and likewise in reverse. In particular obtain the diagonal difference for $b_0,e_q$. Its bracket for $1\le s<q$ singles out $b_0,e_s$ since $i=q$ cannot occur. The first $H$-brackets now yield $b_s,e_0$ by subtraction, also in reverse. The resulting connected two-way graph generates $\mathfrak{sl}_r$ by successive brackets along paths. This includes $q=1$. For $p<q$ use polarization duality.
+
+For $p=q$ the label is self-dual. Normalize the $b_i$ to be symplectically dual to the $e_i$; the off-diagonal blocks are symmetric because the variation preserves the polarization. The $00$ matrices and the $H$-brackets give the symmetric matrices $E_{00}$ and $E_{0i}+E_{i0}$ in both blocks, independently up to scalar. Bracketing lower and upper blocks produces the general-linear block with products of these matrices: these products span all matrix units, since the star-star products are $E_{ij}+\delta_{ij}E_{00}$ for $i,j>0$. Acting by that block gives both full symmetric blocks. This is $\mathfrak{sp}_r$, including $r=2$.
+
+The simultaneous algebra projects onto each specified simple factor. Its radical projects to a solvable ideal in each, hence is zero. A semisimple subdirect product can only couple two factors by an isomorphism: decompose into simple ideals and note that a surjection to a simple factor is supplied by exactly one ideal. For representatives $2\le j<d/2$, the largest rank of a projected $M_s$ is $q$, attained at $s=q-1$. These matrices square to zero. The centralizer dimension of a rank-$a$ square-zero matrix in $\mathfrak{sl}_r$ is $(r-a)^2+a^2-1$ (Jordan partition $2^a1^{r-2a}$), strictly decreasing for $0\le a\le r/2$. A Lie isomorphism preserving the simultaneous generators would preserve their minimum centralizer dimension, impossible for distinct $q$. The symplectic factor has different dimension when $r>2$; for $r=2$ it is alone. Independent labeled directions exclude couplings between curve labels. Opposite characters are contragredient, not independent factors.
+
+These full classical actions depend only on the deck decomposition, labeled direct sum and cup product, all flat. Hence their invariant subspaces transport back. For $d\notin\{4,6\}$ there is a unit $a\not\equiv\pm1\pmod d$. Apply a cyclotomic automorphism carrying $a$ to $1$ to the equations imposing invariance under $\mathfrak{sl}(V_{i,a})$ and its dual action. The rational total tensor is fixed, while the character spaces and paired actions are defined over $K_d$ and permuted. This proves the endpoint constraint. One does **not** apply Galois to a Hodge decomposition or assume that a lone complex packet is rational.
+
+## 3. Algebraic supply, including endpoints
+
+The multilinear first fundamental theorems for $\mathrm{SL}$ and $\mathrm{Sp}$ ([Kraft–Procesi, §§8.4 and 10](https://dmi.unibas.ch/fileadmin/user_upload/dmi/Personen/Kraft_Hanspeter/Classical_Invariant_Theory.pdf)) give pairings and oriented volumes, or just pairings in the symplectic case. A curve diagonal with character projections supplies the coevaluation tensor on opposite labels. M114 supplies each volume with its complementary Fermat line.
+
+For a pair $j,-j$ let $n_+,n_-$ count packets of the two orientations and let $t$ count curve pairings in a multilinear invariant monomial. If $u_+,u_-$ are its numbers of determinants, then
+$$
+ r n_+=r u_++t,\qquad r n_-=r u_-+t.
+$$
+Thus $t$ is a multiple of $r$. Just match the $u_\pm$ volumes to the available Fermat factors and insert $t/r$ opposite Fermat pairs by projected diagonals. In particular, the matching does not require an additional conjecture about tensors of Fermat lines. For the self-dual label, contraction of the determinant with $r/2$ symplectic pairings is nonzero: the top exterior power of the symplectic form is a volume form. This supplies the individual complementary Fermat line.
+
+For $d=4,6$ the endpoint pair is a direct sum of copies of the same imaginary-quadratic CM elliptic Hodge structure. Any linear map in the chosen embedding is in the complex span of rational Hodge maps between these endpoint pairs, algebraic by the weight-one theorem. In one packet choose rank-one slot maps taking a fixed ordered basis term of a source determinant to a prescribed pure tensor and killing all other permutations. This spans the whole endpoint tensor with its Fermat line, including heterogeneous labels. The opposite orientation is identical with conjugate structures.
+
+All projections and contractions have algebraic realizations over the coefficient extension. Since the initial assertion concerns rational classes, faithful scalar extension of the quotient by the rational algebraic-cycle span gives rational descent. This proves the proposed result for every product and all powers at once.
+
+## 4. A pointwise four-slot replacement for very generality
+
+There is a smaller sufficient test that does not require checking high-degree Hodge loci. Let $H=\bigoplus H_i$ and, only for $d=4,6$, remove the two endpoint eigenspaces from each $H_i$ by their rational projector. Set
+$$
+ E=\bigoplus_i\operatorname{End}_{\mu_d}(H_i),\qquad
+ \mathfrak s_{\mathbf C}=\bigoplus_i\left(\bigoplus_{1\le j<d/2}\mathfrak{sl}(V_{i,j})\ \oplus\ \mathfrak{sp}(V_{i,d/2})\right),
+$$
+omitting absent labels and the final factor for odd degree. The special-linear actions include their contragredients. This is the derived algebra of the labeled symplectic deck centralizer, defined over $\mathbf Q$. Identify $E$ with its dual by trace.
+
+**Sufficient condition at a fixed tuple:** every rational Hodge tensor in $E^{\otimes2}$ is $\mathfrak s$-invariant. This involves only four curve slots with two opposite pairs, and in particular holds if those marked tensors remain Hodge on the full parameter space. It implies the all-powers conclusion without any continuation hypothesis on higher tensors.
+
+Indeed let $\mathfrak h$ be the Lie algebra of the connected rational Hodge group of $H$. It is reductive by polarizability, and $\mathfrak h'=[\mathfrak h,\mathfrak h]\subseteq\mathfrak s$. It is a rational Hodge substructure of $E$ under conjugation. A Hodge projector $E\to\mathfrak h'\subset E$ exists by semisimplicity; by the test it commutes with $\mathfrak s$. Thus $\mathfrak h'$ is an ideal of $\mathfrak s$. Moreover every rational Hodge endomorphism in $E$ commutes with $\mathfrak s$, by tensoring it with the identity. On each complex slot the Hodge-group commutant is therefore scalar: a commuting endomorphism there, extended by zero, belongs to the complexification of the rational commutant in $E$ (commuting with a rational algebraic group is a system of rational linear equations). Each slot is irreducible. No simple factor of $\mathfrak s$ can be omitted from the ideal $\mathfrak h'$, since otherwise the corresponding slot of dimension $r\ge2$ would be an irreducible representation of a torus. Hence $\mathfrak h'=\mathfrak s$. The constant removed endpoints when present are CM and do not change this argument: the derived group on the full direct sum projects onto $\mathfrak h'$ and acts trivially on those endpoints. Section 3 applies.
+
+## 5. Two pointwise consequences
+
+**Degree four, all tuples.** The endpoint part is a power of the Gaussian CM elliptic structure and the self-dual part is $H^1$ of the elliptic double cover $v^2=f_i$. Consequently all curve factors are of elliptic-product type. Replace the Fermat lines as in §6 and apply [Kahn, Theorem 1](https://arxiv.org/html/2303.06690v2#Thmthm1) on products of elliptic curves. This proves the extension without any genericity or independence in degree four.
+
+**Odd prime $d\ge5$, a degree-two test.** It suffices that
+$$
+ \operatorname{End}_{\rm HS}\left(\bigoplus_i H_i\right)=\prod_i\mathbf Q(\xi)
+$$
+with the displayed labeled deck action. Equivalently the individual endomorphism algebras are the prescribed fields and there are no cross Hodge maps. Each complex slot is then irreducible for the Hodge group, by the same commutant argument.
+
+On label $2$ the Hodge grading has multiplicities $(r-1,1)$. Write the space $A\oplus B$ with $\dim B=1$. The image Lie algebra is graded by the adjoint action of this grading. If its upper block is $U\subset\operatorname{Hom}(B,A)$, then $B\oplus UB$ is stable under all three graded pieces. Irreducibility forces the entire upper block, and the dual argument gives the entire lower one. Their brackets generate $\mathfrak{sl}_r$. Galois transitivity transports surjectivity to every label for this prime degree.
+
+Different representative labels cannot be diagonally joined: the derived projection of the Hodge grading acts on each slot by its traceless part, since the center acts by scalars. Its centralizer in $\mathfrak{sl}_r$ has dimension $p^2+q^2-1$, strictly distinguishing the representative labels, including the endpoint. A diagonal joining between different curves at the same label would transport to label $2$. There the identifying isomorphism must preserve the traceless grading, hence the upper and lower blocks. It is inner: identify the upper spaces $\operatorname{Hom}(B,A)$ by an isomorphism of the $A$'s after choosing an isomorphism of the lines $B$. After this conjugation the isomorphism fixes the upper space pointwise. The lower space is then fixed as well, since for a lower functional $v$ its values are determined by $[[u,v],u]=2v(u)u$ for every upper vector $u$. This produces a nonzero derived intertwiner between the two label-$2$ slots. The equations for intertwining $\mathfrak h'$ and the deck field on the two rational $H_i$ are rational, so there is a nonzero rational solution. On each matched label the central part of the Hodge grading has the same scalar on the two curves, determined by the common signature. Thus this rational solution also intertwines the Hodge circle, contrary to the assumed endomorphism algebra. The derived algebra is the full product, proving the assertion by §3.
+
+## 6. Exact arbitrary-tuple issue and obstruction to specialization
+
+For any fixed nonempty list, the proposed invariant HC for **all** allowed products is equivalent to the following restricted curve-tensor HC. In tensor words in $H^1(C_i)$ retain just the packets with as many occurrences of $j$ as of $-j$ for each non-self-dual pair, counting across all curve labels, and an even number of self-dual occurrences. Call this the balanced summand. Its total projector is rational, since the condition is Galois-stable.
+
+* From balanced curve HC to hypersurfaces: use the determinant correspondence on one fixed auxiliary curve from the list to replace each $L_{-j}$ by $\bigwedge^r V_{*,-j}$, with algebraic inverse on that line. The new word is balanced. Apply the assumed result and return by the inverse correspondences and (1).
+* In reverse, add projected curve coevaluations to a balanced word until the counts of each opposite pair are equal multiples of $r$ and the self-dual count is divisible by $2r$. Group equal labels in ordered blocks of $r$, with arbitrary original curve choices. Supply the required opposite Fermat lines in pairs by the diagonal of $D$. These are now exactly packets (1) on an allowed product. Apply the assumed result, transfer back, and contract the inserted pairs; the scalars are nonzero by perfect duality. All these operations on separate packets use cyclotomic linear combinations of rational algebraic maps applied to rational Hodge tensors. The rational invariant projector may be applied before using rational HC. No assertion that an arbitrary complex Hodge vector is a combination of rational Hodge vectors is needed.
+
+In particular, the all-special problem is not automatically a Fermat HC problem. The generic proof also **cannot** simply be specialized to all new Hodge classes: at the Fermat curve the graph of $x\mapsto\xi x$ has a balanced $H^1\otimes H^1$ component commuting with the deck transformation. It is nonscalar on $V_2$ (the holomorphic monomials already distinguish eigenvalues for $d\ge5$; for $d=4$ use the holomorphic and antiholomorphic lines). This is a rational Hodge class outside the corresponding classical invariant space. Padding as above carries the example into allowed powers, with a classical-equivariant left inverse. It is itself algebraic, so it obstructs the deformation argument, not HC. Beyond the pointwise cases proved here the argument does not remove all genericity.

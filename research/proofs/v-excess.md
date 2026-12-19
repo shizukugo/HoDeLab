@@ -1,0 +1,33 @@
+# V5.18 · Algebraicity through actual codimension 57
+
+This sharpens [V5.8](v-cubics.md), using rank and determinantal refinements suggested in the independent MiddleRef review. Work throughout on a dense smooth rank-constant open of an irreducible **reduced** Hodge branch of a nonzero primitive rational class on a smooth sextic fourfold. Keep $h=h_6$, $c$ the actual codimension and $q=c-h=\dim(I_6/W)$ with $W$ the actual tangent. No generic reducedness of the period scheme is assumed.
+
+**Statement.** If $c\le57$, the class at the original point is represented by rational combinations of surfaces supported on a single section of twist at most three. There is a nonzero normal-function singularity in that same twist. No upper bound on surface degrees is asserted.
+
+The linear case of V5.2 works since $57-19+5<52$. If $I_1=0$ then $h\ge35$ by V5.4. We split the rest into two arguments.
+
+## A. Quadrics when $35\le h\le48$
+
+The V5.4 table gives $q+h_2\le36$ and $G=I_2\ne0$. Write $T(g,k)=L_2(gk\,\cdot)$ on degree fourteen. Every nonzero such mixed functional has fourth rank at least 34. Indeed V5.8's linear-annihilator argument works verbatim with $gu$ as the direction and $k$ the moving generator. A nonzero rank at most 33 gives a nonzero linear annihilator, hence upper bound $q+h_2-6\le30$, below the packed minimum 31. The mixed functional kills the Jacobian by (2) of V5.2 since a factor in $I$ remains.
+
+If all diagonal errors vanish, propagate directly as in V5.2, since $q<31$. Otherwise $q+h_2\ge34$, which by the same bounds requires $h_2\le16$ (for $42\le h\le48$ one has $q+h_2\le32$). Thus $\dim G\ge5$. Set $D=I_6/W$, $p=34-h_2\ge18$, and form the linear families
+$$ F_g:S_4\to D,\quad u\mapsto[gu],\qquad C_k:D\to I_{10}^*,\quad [v]\mapsto L_2(vk\,\cdot)|_{I_{10}}. $$
+The latter is well-defined by differentiating $L_1(kR)=0$ with $R\in I_{10}$ fixed at the point and $k$ an extended generator. Then $C_kF_g=C_g F_k$. Whenever $T(g,k)$ is nonzero this matrix has rank at least $p$: restricting the degree-ten argument loses at most $h_{10}=h_2$ dimensions.
+
+Suppose no nonzero diagonal root exists. Each $F_g,C_g$ for $g\ne0$ has rank at least $p$, and $p\le q\le p+2$. Every mixed product for two nonzero inputs has rank at least $2p-q>0$ by the elementary composition inequality, thus at least $p$ by the preceding bound. For fixed nonzero $g$, the products as $k$ varies form a linear space of dimension $\dim G\ge5$ of maps $S_4/\ker F_g\to\operatorname{im} C_g$, all nonzero members of rank at least $p$. Thus
+$$ (\operatorname{rank}F_g-p+1)(\operatorname{rank}C_g-p+1)\ge\dim G\ge5. \tag{1} $$
+Indeed the left side is the codimension of the rank-$<p$ locus in the full matrix space, so smaller codimension forces a nonzero intersection by the projective dimension theorem. If both ranks are at most $p+1$ this is impossible. Hence $q=p+2$ and one of the two families has some member of rank $q$. Transpose and interchange if necessary to take $F_g$ surjective for some $g$. Then $\operatorname{im} C_k=\operatorname{im} C_k F_g\subset\operatorname{im} C_g$ for every $k$. The space of $C_k$'s is injectively parametrized by $G$ and now sits in a matrix space with both sides of dimension at most $p+2$. Rank at most $p$ has codimension at most four, including zero codimension when the target is already that small. Thus some nonzero $k$ has rank at most $p$. Applying (1) to this $k$ gives at most three on the left, impossible. A diagonal root exists.
+
+The reduced projective root incidence has a dominating component as in V5.7. Use its smooth submersion open, or just a local holomorphic lift through a general point there. For $j\ge3$ equation (5) of V5.2 has $\dot g(gu)\in I_2$ by the already vanishing second test. Its right-hand side has rank at most $\dim I_2$, so the full fourth rank is at most $q+\dim I_2\le22+21=43$, strictly below the packed fourth rank 65 at degree 18, and hence impossible at every higher degree too. V5.3 applies.
+
+## B. Cubics when $49\le h\le57$
+
+Keep all notation of V5.6 and improve only its estimate of $m$. With $g$ fixed, in the kernel-removal step let $t$ be the dimension of the span in $M_K$ of the forms $(k,u)\mapsto T(g,k)(Ruv)$ as $v$ varies. This is the joint degree-three apolar rank of the **whole image** of $B_R|_K$: its annihilating cubics are the kernel of this map in $v$. The common apolar ideal contains the quintic partials. Its degree-six quotient dimension equals $\operatorname{rank}(B_R|_K)$ by duality of a vector space with its annihilator. Thus the dimension cost of that step is at most $d(t)$ by EQ3. At least $t\ge3$ dimensions disappear from $M_K$. The sum of all such $t$'s is at most $q$. For $0\le t\le8$ the list of $d(t)$ is $0,0,0,1,3,3,4,7,8$. This is nondecreasing and superadditive on this interval, checked directly by the pairs of positive summands at least three and their possible sums up to eight (pairs with a smaller summand use monotonicity).
+
+When the process ends, if $\dim M_K\le1$, every remaining $k$ has $\operatorname{codim}U_k\le1$. Thus $T(g,k)$ kills $I_7 S_5$ by the improved case of V5.6 with the roles swapped. The remaining image has dimension at most $\lfloor h/19\rfloor$ by V5.5 on the shortened interval. Otherwise at most $q-2$ dimensions could have been consumed and the remaining image has dimension at most $e_6$. Consequently for $2\le q\le8$ one can take
+$$ m=\max\{\lfloor h/19\rfloor+d(q),\ e_6+d(q-2)\}. $$
+For $q\le1$ use $\lfloor h/19\rfloor$ directly. For $q=2$ one may also start with $R\in I_7$ instead of $I_6$ in the removal step, leaving one factor of degree two in place of $v$ of degree three. The common **second** rank of the degree-five functionals costs at least two dimensions of $M_K$ by packing $(4,1)$ whenever the image is nonzero. Their common **third** rank is at most two since they all kill $U_g$; cap growth from two in degree three gives at most one in degree five. Thus at most one dimension is lost before reaching the shortened space, giving $m\le\lfloor h/19\rfloor+1$ for $q=2$.
+
+For $49\le h\le54$, $q\le57-h$. The bounds of V5.8 give $m\le10,9,10,11,10,10$ for $h=49,50,51,52,53,54$ respectively, so $q+m<20$ and $m<13\le\dim I_3$. For $55\le h\le57$, $q\le2$ and $m\le4$, whereas $h_9\le46$ gives $\dim I_3\ge10$. Thus V5.7 gives the desired root. The same cubic argument for $q\le2$ works through $h=60$, since then $h_9\le51$ and $\dim I_3\ge5$.
+
+Finally the roots in both arguments specialize on the original marked branch by properness of the finite test incidence. Apply [V5.11](v-singularity.md) at the original point. No equivalence with the general conjecture is being asserted.

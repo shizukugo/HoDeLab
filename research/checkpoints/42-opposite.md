@@ -1,0 +1,9 @@
+# 42 · From a marked Hodge branch to a boundary calculation
+
+[41](41-evaluation.md) did not produce a global marked parameter for an arbitrary input. [M5–7](../proofs/vi-opposite.md) now constructs it for actual algebraic Hodge components of dimension at least six. It uses the finite orbit, normalization in the marking cover and a resolution. Study the locus of pairs where the member is singular at $y$ **and** every derivative along the resolved marked base evaluates to zero there. If it does not dominate the ambient fivefold, the image itself supports the primitive marking modulo ambient on general fibers; specialize the resulting cycles. Ordinary affine vanishing on the resolution would be unjustified: use the IC summand of the finite model, eliminating all exceptional summands by restriction. Horizontal transverse fivefold nodes require a further link calculation. This replaces a codimension inequality by an independent boundary problem, not by an assumption of algebraicity. See the [review ledger](../reviews/phase6.md).
+
+[VC1–7](../proofs/vi-contact.md) gives an additional class-dependent sufficient contact test: presentations can grow with jet order; no uniform bound is needed in the test. Existence of a presentation passing its own bound is missing. A separate [normal-function obstruction](../proofs/vi-boundary.md) and [Euler-pairing investigation](../proofs/vi-independent.md) require their own hypotheses and reviews.
+
+The open universal problem is unchanged. The next test is whether the horizontal link obstruction can be forced to vanish, or a nonlinear family can be found with no such obstruction, at an individual high-rank marking. A projective change of coordinates alone introduces horizontal singularities. No general nonemptiness or rational counterexample.
+
+中文：现在可从实际霍奇分支建立带标记的紧化参数空间，再检验边界临界点是否覆盖整个环境。尚不能排除占优的临界分支，也不能把有限阶存在等同于代数化。

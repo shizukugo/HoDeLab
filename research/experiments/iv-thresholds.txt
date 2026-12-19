@@ -1,0 +1,3 @@
+v22.23.2
+socle18 h6,h3; socle15 h6; 34-term 9-to-6 shadow: 155,34,62,49
+IR11: two pairs >=39; varying unpaired column >=31; last stratum >=12

@@ -1,0 +1,9 @@
+# 41 · Opposite incidence instead of a fixed supporting subsystem
+
+Continue HC-Q from [40](40-compression.md). No proof or counterexample in general. The new [M1–4 argument](../proofs/vi-evaluation.md) concerns **nonconstant** algebraic families carrying a monodromy-invariant degree-four marking. It uses global invariant cycles, then low-degree cohomology in the other projection. For instance a nonlinear net of parameter quadrics in three variables with generically smooth evaluation supplies a supporting discriminant of twist $3d$ on smooth degree-$d$ fourfolds in projective space, hence actual rational normal-function singularities for $d\ge6$ and a dominating signed Hilbert presentation. No subdegree pencil is required. Full invariance must be justified; persistence of Hodge type need not suffice. A constant map, or a parameter projection with singular evaluation everywhere, is not an input. See [Phase VI review](../reviews/phase6.md) for review status and refinements.
+
+The requested independent reconstruction of V5.27, V5.28–30, V5.33 and V5.39 found no new derivative or specialization defect; EQ3 remains an internal input for 67. The spare-factor argument moves a lift on a reduced dominating component. The fixed system enters only when a root has been specialized and Taylor expansion in all its multiples is used to invoke monodromy.
+
+Next: make the opposite projection work for an actual algebraic marking component, not a postulated rational parameterization; find an effective global-marking test and locate nonemptiness beyond the small codimension range. A separate [morphism argument](../proofs/vi-transverse.md) is under adversarial review. Do not infer absence of arbitrary correspondences.
+
+中文：新的双投影论证从参数截面的判别式产生支撑，而不是要求事先存在低次支撑。必须证明标记在整个参数开集上单值，不能把局部霍奇型保持当成单值性。一般存在性尚未解决。

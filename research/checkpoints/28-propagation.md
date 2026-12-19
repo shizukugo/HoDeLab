@@ -1,0 +1,9 @@
+# 28 · Fixed-section propagation, not a tangent criterion
+
+Continue [27](27-frontier.md). Objective: HC-Q for every smooth projective complex variety and codimension. Phase V proof branch: [V5.1](../proofs/v-support.md) and [V5.2–4](../proofs/v-propagation.md). Provisional internal proofs, no external status. No general solution.
+
+On a smooth sextic fourfold take the Hodge germ of a nonzero rational primitive class and a reduced branch of actual codimension $c$. Work at general points with constant period ranks; $q=c-h_6$ measures the codimension of the actual tangent in the period differential kernel. For a degree $a$ annihilator $g$, propagate vanishing at pole $j+2$ with $g^j$ by differentiating along vectors $gu$ in that actual tangent. The first rank cost is at most $q+h_a$, subsequent costs at most $q$; nonzero apolar contractions have lower bounds from EQ3. The Jacobian socle ends the induction. This gives the **entire** subsystem $F+g S_{6-a}$, not just one jet. Its contracted image has isolated singularities even for singular $g$, giving access to Di Gennaro–Franco §3. The full invariant part is supported on $X\cap V(g)$; resolution and Lefschetz (1,1) give actual surfaces. Compact cycles on the complement handle specialization. These are class-dependent supports; we do not bound the surface degrees by the degree of $g$.
+
+The linear and quadratic inequalities cover all actual branches through codimension 48. Independent challenges assigned to SystemRef and PropagationRef; check the Phase V review before reuse. Next: treat the first missing band where the annihilator may have no quadrics. Seek a cubic by isotropy in a small prolongation space, keeping track of its derivatives along an actual branch. High-rank examples with no low generators remain outside this argument.
+
+中文：第 28 号检查点。利用实际分支上的微分和高阶极点传播，把湮灭方程转化为整个固定截面线性系，再用单值群与除子定理构造代数曲面。所得条件不只是切空间余维；尚未覆盖任意霍奇类。

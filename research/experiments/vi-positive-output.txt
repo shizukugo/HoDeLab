@@ -1,0 +1,2 @@
+Node v22.23.2 product Lefschetz blocks: 285 attaining exponent b-1: 25
+Sextic threshold per unit degree: 729; base-change cases: 288 mixed-sum coefficients: 18 18 18

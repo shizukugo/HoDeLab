@@ -1,0 +1,7 @@
+# 88 · From an exterior-square correspondence to the missing cubic tensor
+
+**Internal proof.** For the Eisenstein and Gaussian fields, [M107](../proofs/vi-elliptic-symmetric.md) supplies the second exterior half twist of a one-negative weight-one structure by an algebraic correspondence, in the strict rank ranges $r<10,6$ respectively and at the polarized boundary. The model is a quotient of two moving cyclic curves and a fixed elliptic curve; it has negative canonical degree and is uniruled on a smooth model. [M108](../proofs/vi-gale-determinant.md) supplies the top determinant by a different finite Fermat map.
+
+**M98's final exception closed.** The three non-Galois cubic types embed in the half twist of a common sixfold over the real normal closure times $K$. The missing column and an available row both partition the same six embeddings. [M109](../proofs/vi-cubic-transfer.md) transfers all six rational dimensions, hence rational HC for each smooth fourfold defined by the sum of three binary sextics in disjoint pairs. [Two](../reviews/phase6-elliptic.md) [reconstructions](../reviews/phase6-pasch.md) give the determinant and row routes. No general CM assertion, genericity or predetermined cycle representing the target is used.
+
+**Next gap.** Analyze simultaneous products with non-CM surface factors and primitive quartic CM types; a single fourfold uses at most three distinct four-dimensional period factors. No reduction of arbitrary HC to these examples is known here. 中文：通过六维辅助阿贝尔簇的外平方，将三种不同三次型的共同列改组为已知行，补上分离二元六次四维超曲面的最后一种情形。尚未解决一般猜想。

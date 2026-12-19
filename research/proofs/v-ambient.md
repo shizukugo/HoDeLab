@@ -1,0 +1,39 @@
+# V5.31 · Moving-section detection on a fixed polarized ambient variety
+
+Let $Y$ be a fixed smooth connected projective complex variety of dimension $n=2m+1$, $m\ge2$, and $L$ a fixed very ample line bundle. Write $R_i=H^0(Y,L^i)$ and $M_i=H^0(Y,K_Y\otimes L^i)$. Let $d$ be sufficiently large depending on $(Y,L)$, $X=(F=0)$ smooth in $|L^d|$, $i:X\hookrightarrow Y$. Mark a nonzero rational $(m,m)$ class $\alpha$ in the **vanishing** part $\ker(i_*:H^{2m}(X)\to H^{2m+2}(Y))$. Take the actual codimension $c$ of an irreducible reduced Hodge branch for this marking in the smooth equations in $R_d$, with the ambient variety fixed.
+
+**Claim.** There is $\epsilon>0$ depending only on $(Y,L)$ such that if $c\le\epsilon d^5$ for $m=2$, or $c\le\epsilon d^{m+2}$ for $m\ge3$, there is a rational algebraic class $\gamma$ on $X$ with
+$$ \gamma-\alpha\in i^*\operatorname{Hdg}^{m}(Y),\qquad \int_X\alpha\gamma=\int_X\alpha^2\ne0.\tag{7} $$
+In particular $\alpha$ itself is algebraic if rational Hodge classes of degree $2m$ on $Y$ are algebraic, for example if $Y$ is a smooth complete intersection by weak Lefschetz. With $c\le\epsilon d^{m+1}$ for any $m\ge2$ one can take $\gamma$ in the span of components of the intersection of $X$ with $m$ explicitly tested sections of $L^{\lfloor d/2\rfloor}$. Equation (7) is unconditional detection in its range; it is **not** algebraicity of the vanishing projection of an arbitrary algebraic class without an ambient argument.
+
+[The integral degree refinement](v-degree.md) increases the exponents here to $m+3$ and $m+2$ respectively, without changing the argument on residues.
+
+## 1. Moments and cost
+
+Take $a=\lfloor d/2\rfloor$, $b=d-a$, $r_j=md+jb$ (the canonical twist is now in $M$), $N=2m+4$. On any simply connected marked neighborhood define
+$$ L_j(\omega)=\int_{\mathrm{Tub}(\alpha)}\frac{\omega}{F^{m+j}},\qquad \omega\in M_{(m+j)d}. $$
+Use Poincaré duality for the tube, with a common nonzero normalization. For large $d$, the pole-$m$ residues of $M_{md}$ span $F^{m+1}$ of the vanishing cohomology, and their pairings detect the Hodge locus by rationality and orthogonality. The Griffiths–Green residue calculation in [Schnell §1.2, (2)](https://www.math.stonybrook.edu/~cschnell/pdf/papers/residues.pdf#page=5) applies since $H^q(Y,\Omega_Y^p\otimes L^{kd})=0$ for all $q,k>0$ and $d$ large by Serre vanishing. See [Otwinowska §§1.1.1–2, 1.2.2](https://arxiv.org/html/math/0401092v1#S1.SS1) for the filtration convention and differentiation on fixed tubes. The vanishing summand is flat and orthogonal to the ambient one; hard Lefschetz on $Y$ splits them. It is primitive for $L|_X$ since $i^*i_*\alpha=d\,c_1(L)|_X\cup\alpha$.
+
+Let $W$ be the actual tangent at a smooth general point. For tuples of $t$ sections in $R_a$ impose $L_j(g^j M_{r_j})=0$ for all $g$ in their span and $1\le j\le N$. On the reduced dominating incidence of the preceding tests, (3) of [V5.27](v-tangent.md) gives descent to $M_{r_j}/(W M_{r_j-d})$: use $Q\in M_{r_j-d}$ in that formula, $r_j-d=r_{j-1}-a$. For $j=1$ differentiate $L_0=0$ with numerator $gQ$. The derivative of the numerator vanishes in the pairing because of the preceding test. No vector fields on $Y$ and no base-point-freeness of $W$ are assumed here.
+
+Each quotient has dimension at most $A c$ for a fixed constant $A$. To see this, embed by $L$ in $\mathbf P^u$ with polynomial ring $S$, and choose $p$ sections generating $K_Y L^e$ for fixed large $e$. By Serre vanishing on the kernel of that surjection and the ideal sheaf of $Y$, the $p$ copies of $S_{r_j-e}$ times those generators surject onto $M_{r_j}$; $S_d\to R_d$ is onto as well. The preimage $\widehat W$ of $W$ has codimension $c$ in $S_d$. Multiples of $\widehat W$ map into $W M_{r_j-d}$ in each summand. Since $r_j-e\ge d$ for $d$ large, [V5.28](v-density.md) bounds the quotient by
+$$ p c\,\frac{\dim S_{r_j-e}}{\dim S_d}\le p(2m+3)^u c. $$
+Here $r_j\le md+(2m+4)(d+1)/2\le(2m+3)d$ for $d\ge m+2$. Thus the total cost is at most $A c(\binom{N+t}{t}-1)$ with $A=p(2m+3)^u$.
+
+The projective induction and the exclusion of nonproper tuples in [V5.29](v-density.md) now apply with $R_a$ in place of $S_a$. In fact $R_a$ contains all restricted degree-$a$ forms of the embedding for the Hilbert lower bound, and $R_a\to H^0(X,L^a|_X)$ is injective as $a<d$. For $t=1$ the bad tuple cost is $\dim R_a$, asymptotic to $(L^n/n!)(d/2)^n$. For $t\ge2$ it is at least $\binom{a+2m-t+1}{2m-t+1}$. Choose $\epsilon$ strictly smaller than the respective leading constants divided by the displayed cost multiplier for $t=m-1$ and $t=m$. This gives a proper tuple on the original fiber satisfying the finite tests.
+
+## 2. Why the tests terminate without a polynomial Jacobian ring
+
+The bundle $E_d$ of first-order differential operators $L^d\to L^d$ fits in $0\to\mathcal O_Y\to E_d\to T_Y\to0$ by value and symbol. Evaluation $P\mapsto P(F)$ gives a surjection $E_d\to L^d$, since $F$ and its first derivatives have no simultaneous zero. Take the Koszul complex of this nowhere-vanishing section of $E_d^* L^d$, twisted by $K_Y L^{r_j}$. For $j>N$ it gives a surjection
+$$ H^0(Y,K_Y L^{r_j-d}\otimes E_d)\longrightarrow M_{r_j}. $$
+Indeed every higher cohomology of the terms $K_Y L^{r_j-ld}\otimes\bigwedge^l E_d$ vanishes for $1\le l\le n+1$: $r_j-(n+1)d\ge d/2$, and $\bigwedge^l E_d$ is an extension of $\bigwedge^l T_Y$ by $\bigwedge^{l-1} T_Y$. Serre vanishing on these finitely many fixed bundles is uniform in $d$. Exactness and acyclicity give the required surjectivity.
+
+Write a lift of $\omega\in M_{r_j}$ locally as a sum of $\eta\otimes P$ with $P=\xi+u$ in a frame of $L^d$ ($\xi$ the symbol, $u$ a regular function); set $k=m+j$. The sum of the forms $\iota_\xi(g^j\eta)/F^{k-1}$ is globally defined on $Y\setminus X$ by the symbol map and cancellation of twists. In a frame, adding its exterior derivative divided by $k-1$ to $g^j\omega/F^k$ gives a form with denominator $F^{k-1}$ and numerator the sum of
+$$ u g^j\eta +\frac{1}{k-1}\,\mathrm d(\iota_\xi(g^j\eta)). $$
+Indeed $\mathrm dF\wedge\iota_\xi(g^j\eta)=\xi(F)g^j\eta$. These local expressions glue after restoring the denominator because the form and exact correction are global. They are regular and divisible by $g^{j-1}$ in every frame, so the new numerator is $g^{j-1}\eta'$ for a global $\eta'\in M_{r_{j-1}}$ if $g\ne0$; $g=0$ needs no argument. The preceding test kills its integral, and the exact correction integrates to zero. This proves all later tests on this fiber. Polarization and convergent Taylor expansion give persistence on $\Lambda=\mathbf C F+\sum g_i R_b$.
+
+## 3. Recovering what is algebraic
+
+Use the graph argument of [V5.30](v-density.md) with $Y$ in place of projective space and the very ample map of $L^b$ in place of the Veronese. Quotient by the image of **all** $H^{2m}(Y)$ on the common open. Proper pushforward from the graph to $Y$ kills the global invariant classes in this quotient. The restriction kernel is supported on the common base $Z$. Its contribution has no $(2m,0)$ part, whereas $h^{2m,0}(X)\ge h^0(K_Y L^d)-h^0(K_Y)$ by adjunction, unbounded compared with $h^{2m,0}(Y)$. Hence the same simple moving quotient exists, and the persistent marking lies in the sum of the supported and ambient images. The ambient image is flat along the smooth family just as the images of $H_{2m}(Z)$ are. This argument works on the specified special fiber as well.
+
+Choose a rational Hodge lift to the sum of ambient cohomology and cohomology of resolutions of $Z$ by polarizable splitting. For $t=m-1$ or $m$ the supported term is algebraic by Lefschetz $(1,1)$ or top-dimensional homology respectively; call it $\gamma$. The other term is the restriction of a rational Hodge class on $Y$. Orthogonality to the ambient and the primitive sign rule give (7). No algebraicity of an inverse Lefschetz correspondence is used or inferred.

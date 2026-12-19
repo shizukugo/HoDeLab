@@ -1,0 +1,40 @@
+# V5.28–30 · An actual-codimension estimate in every even dimension
+
+Keep the hypotheses and notation of [V5.27](v-tangent.md), in particular $m\ge2$, $d\ge2m+2$, $c$ **actual** codimension for a primitive rational middle marking of a smooth degree-$d$ hypersurface in $\mathbf P^{2m+1}$. Write $n=2m+1$, $D_i=\dim S_i=\binom{i+n}{n}$. These implications require neither generic reducedness of the period scheme nor a conjecture on Hilbert functions of complete intersections.
+
+## V5.28 · A positive fraction for fourfolds, and coniveau in general
+
+For any homogeneous ideal $K$, $\dim(S/K)_r/D_r$ is nonincreasing in $r$. Indeed pass to a monomial initial ideal. Delete a uniformly random occurrence of a variable from a uniformly random monomial of degree $r+1$. A fixed degree-$r$ monomial with exponents $u_i$ occurs as output with probability $\sum_i (u_i+1)/((r+1)D_{r+1})=1/D_r$. A standard monomial stays standard after deletion. Thus for $r\ge d$, $P_r\le c D_r/D_d$, since the tangent ideal generated in degree $d$ has codimension $c$ there.
+
+It follows that
+$$ \frac{c}{D_d}<\frac{D_a}{\sum_{j=1}^N D_{r_j}} \tag{4} $$
+forces support on a section of twist $a$, by V5.27. In particular, choose $a=\lfloor d/2\rfloor$. Then $N\le2m+4$, $D_a/D_d\ge 2^{-n}$ (factor by factor), and $D_{r_j}/D_d\le (2m+2)^n$ for $j\le N$ since $r_N\le2s$. Thus it suffices that
+$$ c<\frac{D_d}{(2m+4)(4m+4)^{2m+1}}.\tag{5} $$
+In particular **every** sequence with $m$ fixed, $d\to\infty$ and $c=o(d^{2m+1})$ eventually has such support. In dimension four this is algebraicity for all such sequences, even for a fixed sufficiently small positive fraction of the coefficient dimension. This is a statement about all branches in the stated range, not about the fraction of classes or hypersurfaces meeting that range. The support alone in higher dimension is not algebraicity.
+
+## V5.29 · Simultaneous test and the dimension of the exceptional tuples
+
+The estimates here are the ones from linear Noether normalization alone. See [V5.33](v-degree.md) for a strictly stronger version using the degree of each component.
+
+Take $1\le t\le m$. Put
+$$ C_t=t h_a+\sum_{j=2}^N\binom{j+t-1}{t-1}P_{r_j},\qquad B_t=\begin{cases}D_a&t=1,\\ \binom{a+2m-t+1}{2m-t+1}&t\ge2.\end{cases} $$
+If $C_t<B_t$ there is an ordered tuple $g_1,\ldots,g_t\in S_a$ on the given fiber such that
+
+1. every element of their span satisfies (2) of V5.27;
+2. $Z=X_F\cap V(g_1,\ldots,g_t)$ is a proper complete intersection of dimension $2m-t$.
+
+In fact work on $\mathbf P(S_a^{\oplus t})$ with simultaneous scaling; the all-zero tuple is excluded. Set $g=\sum z_i g_i$. The degree-$j$ tests are polynomial identities in the auxiliary $z_i$. At the first stage the kernel costs $t h_a$. At every subsequent stage apply (3) of V5.27 with fixed arbitrary $z$, lifting the **tuple** along the reduced preceding incidence. The differentiated identity holds for all $z$, so every coefficient factors through the same degree-$r_j$ quotient. At most $\binom{j+t-1}{t-1} P_{r_j}$ equations are needed on each fiber of a dominating component. This works even at a dependent tuple or zero value of $g$; use of the full span does not require local coordinates on a Grassmannian. The induction and specialization of V5.27 give a closed projective set of solutions on the original fiber of dimension at least $tD_a-1-C_t$.
+
+For a **fixed** smooth $X_F$ the tuples failing proper intersection have codimension at least $B_t$. At $t=1$ the restriction is injective in degree $a<d$ and only zero fails. For $t\ge2$ stratify by the first failing equation, say $i$. The earlier proper sequence cuts a pure-dimensional scheme on the Cohen–Macaulay $X_F$ with finitely many irreducible components, each of dimension $2m-i+1$. The failure condition is vanishing on at least one of their reduced supports. Any integral projective variety of dimension $e$ has degree-$a$ Hilbert function at least $\binom{a+e}e$ by homogeneous Noether normalization with linear forms. The union over the finitely many components has this same lower codimension bound, uniform for every previous proper prefix. The bound survives allowing the prefix to vary by the fiber dimension theorem (the strata are constructible by projective fiber dimension); later entries are free. Minimize over $i\le t$. This proves the claimed bound in affine tuples and after removing zero and projectivizing. Because the solution locus has strictly larger dimension, some solution is proper **on the original fiber**, with no need for openness under specialization.
+
+## V5.30 · Algebraicity, not just restriction
+
+For $t=m-1$, the inequality of V5.29 implies algebraicity of the marked class. For $t=m$, one actually recovers representatives from the integral components of $Z$ of total degree at most $d a^m$, with the ambient power allowed. In both cases the mixed identities imply persistence on $\Lambda=\mathbf C F+\sum_i g_i S_b$: polarize the $j$ occurrences of $g$ and expand the Taylor series for an arbitrary change $\sum g_i u_i$. This is stronger than persistence on $t$ unrelated smaller systems.
+
+Use the common-base proof [V5.20](v-radon.md) in dimension $2m$. Explicitly, $O=\mathbf P^{2m+1}\setminus V(g_1,\dots,g_t)$ embeds into the projective image by recovering the point from any nonzero Veronese block; restrict the target open also by requiring the recovered point in $O$. The graph resolution is an isomorphism there. A general member intersects $O$ in its complement of $Z$, including the original member (if $F\in\sum g_i S_b$ then $Z=V(g_1,\dots,g_t)$). The common open quotient of middle cohomology modulo ambient has a nonzero $(2m,0)$ contribution: the supported part comes by resolution from subvarieties of dimension at most $2m-1$, so has no such component. With $N'$ the dimension of $\mathbf P(\Lambda)$, the shifts of the resolved graph direct image and incidence in V5.20 are now $[2m+1]$ and $[N'-1]$, giving $H^{2m}(M_H)[N']$ in perverse degree zero. The unique full-image intersection-complex summand gives at most one nonconstant simple local system there by projective Radon transform; summands over the complement die after restriction, and the global invariant cycles come from the resolution and vanish modulo ambient on the open. The quotient is therefore irreducible. The orbit of a persistent rational Hodge class cannot project onto it because of its nonzero top form. Flatness of the images of $H_{2m}(Z)$ and of the ambient power in the smooth family specializes support modulo ambient to the original member, exactly as in V5.20.
+
+When $\dim Z=m$, top homology is generated by the integral components and Bézout bounds their total degree as stated. When $\dim Z=m+1$, the resolution-image theorem [F6](../foundations/scope.md) and splitting of pure polarizable rational Hodge structures lift the class modulo ambient to type $(1,1)$ on resolutions of those components (and fundamental classes of any dimension-$m$ pieces). Lefschetz $(1,1)$ and proper pushforward conclude. There is no use of the Hodge conjecture on a lower-dimensional variety here.
+
+For example with $t=m-1$, $m\ge3$, $a=\lfloor d/2\rfloor$, the explicit sufficient condition
+$$ c\,(2m+2)^{2m+1}\left[\binom{2m+4+t}{t}-1\right]<\binom{a+m+2}{m+2} \tag{6} $$
+follows by summing the costs using V5.28 and the hockey-stick identity. Thus **all** such classes with $c=o(d^{m+2})$ are eventually algebraic for fixed $m$; the inequality also allows a small positive constant times $d^{m+2}$. With $t=m$ the analogous exponent for components directly is $m+1$. For $m=2$ use the stronger (5). These are sufficient bounds, not classifications of components. The construction uses exact complex periods and standard algebraic operations on finite projective incidences. The $(1,1)$ step is an existence theorem and is not a numerical decision procedure.

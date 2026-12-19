@@ -1,0 +1,9 @@
+# Checkpoint 08 · changing the pro-system
+
+Read [07](07-residue.md) for the independent absolute problem. The compatible-lift step P4 in [compatible-virtual.md](../proofs/compatible-virtual.md) has passed an independent informal reconstruction using the repaired product comparison of P1. In the setting of P1–P2, e.g. a smooth projective family of fourfolds over a smooth connected quasi-projective complex base with $H^3(\mathcal O)=0$ at the center, starting with a central algebraic value of a global flat Hodge class, one fixed multiple of the indicated pure K-class lifts compatibly. P3 gives actual smooth signed representatives at each order. Neither proof gives a bounded determinant cost for generated terms as in P5. That boundedness, existentially among all choices, would be equivalent to global algebraicity of the flat section.
+
+[FT1–FT6](../lemmas/flex-transfer.md) give semiregularity, extension and tensor criteria. The quotient-correspondence example FT5 transfers a primitive difference of two individually obstructed K3 graphs in the least possible degree window 24. FT6 and W1 show why no fixed-factor enlargement works in general. The [quartic specialization](../literature/continuation-jets.md) gives another example with degree one excluded; the author results and project deductions are separated there.
+
+[P6](../counterexamples/compatible-cost.md) challenges the stronger proposal to bound the complexity of **a specified** compatible virtual system. It uses a constant elliptic-product fourfold and an absolute differential rank, not a hypothetical second counterexample to HC. Independent audits requested. An optimizing argument must permit changing the compatible lift. The absence of a source of the first algebraic value remains logically independent of all of these variations.
+
+**中文：** 在明确假设下，相容虚类的提升已通过内部复核，但统一次数控制仍未得到。K3 图像之差在最优次数界内可更换表示；另一些族则没有通用的固定倍数放大界。要区分指定相容系统的复杂度与所有可选表示中的最小代价。

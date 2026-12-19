@@ -1,0 +1,5 @@
+# Correction SG2 · degree-11 shadow
+
+Rejected text: “For $2\le b\le11$ the minimum is strictly larger than 13.” The original experiment with Node v22.23.2, `node research/experiments/iv-involution.mjs`, first obtained ranks 208, 885 and 865, then failed an equality-case assertion at the vector `[4,4,0,3,0,0]`, expected `[4,4,2,1,0,0]`. The proposed uniqueness of the extension of the 444 box was false. The 443 box with a new third variable has 16 divisors of degree six, of which 3 are already counted; it also adds exactly 13.
+
+This invalidated the original shadow bound proof and put SG2–SG4 on hold. Repair: handle both types, using their different overlaps at degrees 8, 10 and 11. The IR1 ranks do not use the shadow argument. Neither previous phases nor PS depends on SG2. The corrected enumeration retains both equality cases rather than skipping the failing input.

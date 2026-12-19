@@ -1,0 +1,7 @@
+# 23 · Invariant variation versus bounded detectors
+
+[IR1–IR4](../proofs/iv-involution.md) attacks the missing existence step in the other direction. No algebraic class is used to select the fourfold. Near Fermat, negate three coordinates; the invariant real primitive variation loses $(4,0)$ and the derivative onto its $(3,1)$ space can be made onto. A binary rank witness in the integral monomial tables gives ranks 208, 885, 865, with a 10-dimensional invariant kernel; the proof lifts unit minors, **not** cycles or Hodge theory, to characteristic zero. Rational density and the kernel's product space then give rank-one fibers with primitive generator of arbitrarily large norm and full Hodge codimension 416. This defeats every uniform bound on surface degree and nodal twist; no single fiber is shown to defeat *all* bounds. Separate mathematical review ongoing.
+
+The adjoining SG2 experiment exposed an omitted equality case $(44;3)$; see [failed argument](../rejected/iv-second-box.md). The dimension conclusion has been repaired by counting both overlaps. Re-run the complete exact certificate after all changes. PS1–PS3 independently checked, with improved slot bound and full-cube converse. Next: target correspondences with a larger variable image, not fixed pure Hodge subspaces; assess the residual Hilbert comparison and sources.
+
+中文：通过对称族中的实霍奇变分和精确秩计算，可检验一个统一有界构造的根本障碍。量词是每个上界都有相应例子，而不是同一例子排除所有上界。小余维证明漏计的等号情形已单独记录并修正。

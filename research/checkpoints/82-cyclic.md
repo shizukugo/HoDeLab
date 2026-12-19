@@ -1,0 +1,5 @@
+# 82 · An independent cyclic transfer and its arithmetic boundary
+
+[M98](../proofs/vi-split-sextics.md): on $X=V(f_1(x)+f_2(y)+f_3(z))\subset\mathbf P^5$ for squarefree binary sextics, the rational conjecture holds except for the specified remaining CM configuration. It holds whenever two forms are equal. The two $H^1$ slots and the Fermat differential each contribute one minus sign; the [alternating-slot construction](../proofs/vi-alternating-triples.md) with M64 works also in the $(2,4,4)$ case. [Classification review](../reviews/phase6-cyclic.md). No external certification or priority claim.
+
+The unresolved $(3,3,3)$ types have a common $E=\mathbf Q(\zeta_3)F_0$, $F_0$ a non-Galois totally real cubic, but three different negative labels. The six-dimensional common-label rational Hodge space is not supplied by Schoen's fourfold theorem. Need one nonzero projected rational cycle, not a larger space of Hodge tensors. Next: use the alternating construction outside the split family and test whether the field restriction can be bypassed.

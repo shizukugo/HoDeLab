@@ -1,0 +1,7 @@
+# 50 · Three relations at the square
+
+The full rational Hodge conjecture remains open. [M35](../reports/VI_SQUARE_RECOVERY.md) treats a fixed rational vanishing vector at a nodal degree-$(e+1)$ equation on $\mathbf P^5$ with plane normal derivatives $(A,B,0)$, $e^2$ transverse plane nodes and no other singularities. At very general data for $e\ge7$ the central relations are $\mu L$ with $[L]\in\mathbf P^2$. Over that space one can recover two planes meeting along a line, for every sufficiently near smooth solution of the period equations for that fixed vector. The geometric family is the factorization $F|_{\mathbf P^3}=(w^2-\tau L^2)D$. The key is to retain the projective coefficients rather than trying to invert a rank minor. At the indices on the limiting line omit up to two critical-value equations. Geometric parameters still attain the full tangent dimension. This recovers the omitted equations and forces equality of nonzero squares. There is no one-neighborhood claim over unbounded input norms.
+
+Independent verification is in progress. The next issue is genuine: for $e=5,6$ the binary map on lines need not be injective on **every** line. A tangent bound along a good line is not enough. Test higher transverse periods on a quadratic vanishing on both actual comparison planes. The invariant summand remains the general obstruction regardless of this local extension.
+
+中文：在节点数达到平方、中心关系空间为三维时，保留射影关系参数可以重构相交于一条直线的平面。该结果有明确的一般位置假设，只处理固定的消失圈向量，不处理任意标记。

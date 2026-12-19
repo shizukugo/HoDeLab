@@ -1,0 +1,5 @@
+# 02 · Sparse theorem drafts
+
+Read `../proofs/sparse-support.md` → `../proofs/nodal-links.md` → `../lemmas/node-count.md`. These give proposed claims N1–N4 and Q1–Q3: an existing relation on $o(d^{n+1})$ nodes forces algebraic supports of degree $E=O(s/d^n)$ and the link coefficients come from those supports. `../lemmas/vertical-energy.md` rules out a bounded integral multiplier on zero pencils under smooth-total-space/nodal hypotheses. `../hypotheses/detection.md` formulates the missing SD condition and a two-parameter induction. At this checkpoint these are informal draft arguments, not independently certified. Main adversarial targets: residual base locus, varying complete intersections, fixed-node signs, exceptional correction and integral coefficients. A construction of sparse detection without assuming a paired cycle is still missing. Next: attack existence via a modified parameter-space condition, check a family with exact arithmetic and record review outcomes.
+
+中文：已保存稀疏支撑、结点计数、积分交数障碍及等价归约的论证草稿。检测截面的存在性仍未解决，不能将归约当作证明。

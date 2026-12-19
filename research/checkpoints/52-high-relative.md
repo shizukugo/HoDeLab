@@ -1,0 +1,9 @@
+# 52 · Moving complete intersections beyond small relative codimension
+
+**HC-Q unresolved.** [M37](../proofs/vi-divisibility.md) proves simultaneous divisibility even for nonreduced limiting sections, by canceling the common prime power using point duality **before** the one-prime rank estimate. [M38](../reports/VI_MOVING_CI.md) applies it to the degree-$2c$ equation $F_0=\sum_{i=1}^n f_i g_i + w^2D$ in $\mathbf P^{2n+1}$, $n\ge2$, $\deg f_i=\deg g_i=c\ge8b$, $\deg w=b$. At the specified general data it recovers moving complete intersections of degree $bc^n$ from a fixed rational vanishing vector killing the pole-$n$ tests, without input cycles on the smooth fiber. The number of nodes is $bc^{2n}$. This is not a degeneration existence theorem. For a changing meridian, retain the connected smooth **parameter base** of M33 and both containing equations in the proper incidence.
+
+[M39](../proofs/vi-ci-rank.md) computes the actual and infinitesimal codimension: $h_d+h_{d-b}-2h_b$ for the point Hilbert function. It uses the geometric lower family and the auxiliary graph on the smooth open, not just the derivative. At $c=8b$ the actual fraction exceeds $1/4$ in every dimension, tends to $205391/524288$ for fourfolds as $b\to\infty$, and the fixed-dimension limits tend to one. The smooth parameterization of comparisons is not obtained by assuming that the target vector already has an algebraic presentation.
+
+Next: remove the chosen singular limit. On a smooth hypersurface test redundancy in the degree-$c$ annihilator and use the next pole to force a tangency at a recovered zero-dimensional complete intersection. Do not assume that the full apolar ideal is a complete intersection or that a cubic test truncated to three degree slots descends modulo all its possible high generators.
+
+中文：任意偶数维的指定退化出现了真正的高相对余维结果。标记的实际余维超过方程空间维数的四分之一，支持随输入而变。尚不能由任意霍奇类产生这种退化；下一目标是摆脱指定奇异极限。

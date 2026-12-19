@@ -1,0 +1,30 @@
+# Relative algebraicity of the recovered isometry
+
+**Verdict: passes** over a connected smooth complex algebraic base carrying the two actual smooth projective polarized K3 families. The conclusion is a rational Chow class on their relative product after at most a sign cover, with the prescribed **Betti** action on every fiber. No global flat representative by subschemes, equality of chosen fiber cycles in Chow, or descent of a sign-changing class to the original base follows. If the input is only a coarse moduli stratum, first supply families, for example by working over the equation incidence; the sign cover by itself is not a construction of universal families.
+
+## 1. Flatness and Hodge type of the line
+
+Write \(V,V'\) for the primitive degree-two variations with cup forms. The recovery must use **parallel** data: constant rank for an arbitrary varying system of equations alone would not suffice. Here is an explicit recovery avoiding that issue. Suppose the graph lemma at the specified point gives one of \(W=\mathbf QA\), \(W=\bigwedge_A^2 V\), or \(W=\bigwedge_A^2 V\oplus\mathbf QA\) under the cup identification, where \(A:V\to V'\) is an isometry. In rank one take \(W(2)\). In the other two ranks take the kernel of
+
+\[
+\mathrm{Hom}(V,V')\longrightarrow
+\mathrm{Hom}\bigl(\bigwedge^2 V,(V\otimes V')/W\bigr),\qquad
+B\longmapsto [u\wedge v\mapsto u\otimes Bv-v\otimes Bu\bmod W].
+\]
+
+This is a parallel morphism of weight-zero Hodge structures, since \(W\) is a flat Hodge subspace. At the initial point identify the second slot by \(A\) and set \(C=A^{-1}B\). For a kernel member, \(u\odot Cv-v\odot Cu\) is a multiple of the inverse-form tensor. Its rank is at most four, so that multiple is zero in dimension 21. Reducing modulo \(\mathbf Qu\) in both slots and choosing \(v\) independent of \(u\) forces \(Cu\in\mathbf Qu\). Thus \(C\) is scalar and the kernel is exactly \(\mathbf QA\). In every case the recovered rank-one local system has type \((0,0)\) everywhere, including at Picard jumps. In particular the alternating image need not contain the isometry it determines.
+
+The polarizations transport the identity \(A^\dagger A=1\). Every loop therefore acts on the rational line by \(\pm1\). The connected cover for the kernel of this character is finite étale of degree one or two by Riemann existence. On it choose the parallel continuation of the actual rational isometry, not necessarily an integral lattice generator. This gives a Hodge isometry on every fiber. Equivalently, if one has already proved parallel recovery but not Hodge compatibility of the equations, the fixed part theorem on this smooth algebraic cover propagates the Hodge type at the starting point.
+
+## 2. Getting a single cycle over the base
+
+Call the oriented base \(S\), and write \(p:Y=\mathcal S_1\times_S\mathcal S_2\to S\). At every point extend the primitive isometry by \(h_1\mapsto h_2\), possible over \(\mathbf Q\) because the primitive summands are the orthogonal complements of polarizations of equal square. [Buskin, Theorem 1.1](https://arxiv.org/abs/1510.02852) applies to this full rational Hodge isometry. One can require the **entire** class in \(H^4(Y_s)\) to be exactly the pure primitive tensor \(a_s\) of \(A_s\): on double planes apply \((1-\iota_i)/2\) in both factors, where \(\iota_i\) is the deck involution. This kills the outer Künneth terms and the polarization and is the identity on primitive degree two. The \(a_s\) form one global flat section.
+
+Take all finite products of relative Hilbert schemes of two-dimensional subschemes, with rational coefficients on the slots. These choices are countable; allow repeated slots and arbitrary signs. Each product is projective over \(S\). For a clean constancy argument take a projective resolution of each reduced irreducible component before testing equality with \(a\). The resolution is surjective, and all pulled-back universal subschemes are still flat over the resolved base. Their structure sheaves on the smooth relative product have global \(\operatorname{ch}_2\) restricting to the fundamental top-cycle classes with multiplicities: base flatness gives ordinary derived fiber restriction, and lower-dimensional components contribute nothing in degree four. Global class restriction and the pullback of \(a\) are parallel, so equality holds on the whole connected resolution or nowhere. This also handles singular Hilbert points without assuming that the original Hilbert space was smooth.
+
+The images of the matching resolutions are closed algebraic subsets by properness, and together cover \(S(\mathbf C)\) by fiberwise Buskin. Smooth connected \(S\) is irreducible; Baire on a coordinate ball rules out a countable cover by proper closed algebraic subsets. Thus one matching component dominates (indeed surjects). This is the only existence input for the multisection.
+
+Take a closed point of its generic fiber and the reduced closure of that point. Over a nonempty open \(U\subset S\) this is finite étale of some degree \(d\), after shrinking in characteristic zero. Pull the signed universal cycle to this cover of \(U\), push to \(Y_U\), and divide by \(d\). On each fiber there the resulting class is the average of \(d\) copies of \(a_s\), hence \(a_s\). Close the cycle termwise in \(Y\), obtaining \(Z\in\mathrm{CH}^2(Y)_{\mathbf Q}\). Its ordinary Betti class restricts to a flat section of \(R^4p_*\mathbf Q\) by smooth proper local topological triviality. Since it agrees with \(a\) on \(U\), it agrees everywhere. For each fiber the embedding in \(Y\) is regular by smoothness of the base and family; refined pullback of \(Z\) has precisely this restricted cycle class. Excess-dimensional intersections of a closure with special fibers are therefore harmless, but a naive scheme-theoretic slice need not be the claimed cycle.
+
+Neither a multisection finite over every point nor the invariant cycles theorem in its surjectivity direction is needed. The argument uses pointwise algebraicity at every fiber, not the variational Hodge conjecture starting from one algebraic fiber.
+

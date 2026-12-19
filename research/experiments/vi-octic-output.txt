@@ -1,0 +1,1 @@
+quartic restriction, weights 0..7, integral minors: 11904 -238080 11904 -249984 -31992 398784 -43648 -101184

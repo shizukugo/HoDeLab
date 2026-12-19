@@ -1,0 +1,13 @@
+Checkpoint 04 — verification receipt
+
+Node.js v22.23.2
+7 root records, 12 populated folders, 54 local links, 41 distinct bibliography keys: PASS
+77 nodes, 138 proof edges: acyclic; no rejected/open/unverified dependency in reviewed results; HC-Q open: PASS
+Grid rank/moment and special-mask assertions, exact output reproduction: PASS
+
+The graph check was a depth-first traversal of the needs edges in PROOF_DEPENDENCIES.json with reference and status checks. It did not count the separately recorded logical implications as proof edges. The bibliography checks were structural (including key uniqueness and brace balance), not verification of sources. These administrative checks do not establish mathematical correctness.
+
+Mathematical experiment: node research/experiments/grid.mjs
+Source, exact parameters, interpretation and saved output: research/experiments/.
+Independent informal assessments: research/reviews/.
+No formally verified mathematical theorem or candidate solution.
