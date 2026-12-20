@@ -1,5 +1,11 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 307 (Phase AG).** Complete; AH not started. Decision in [307](research/checkpoints/307-phase-ag.md):
+- AH-0: close Severn G32 (second review of Lemma 4.3 and Prop. 4.6; review §6; reviewed repairs of Lemmas 4.2 and 5.1; Schoen composite-m question) — do first or alongside;
+- AH-1: audit Severn G₃₄ (2610.00387) — GO, conditional on AH-0;
+- AH-2 (optional): Silaev L0 citation and committed T1 invariant counts.
+Awaiting the user.
+
 **HEURISTIC — 306 (Phase AF).** Complete; AG not started. Decision matrix in [306](research/checkpoints/306-phase-af.md):
 - primary: AG-1, Severn §4 and §7;
 - secondary: AG-2, close Silaev (exact dim 35);

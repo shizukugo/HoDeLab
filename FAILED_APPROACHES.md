@@ -1,5 +1,10 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 307 (Phase AG).**
+1. Description invalidated (not the result): Severn's text before Lemma 4.3 says Schoen's Sublemma 2.9 fails only when every exponent is m/2 and 4|m. Blind review: FALSE as a description of Schoen (it covers only order-p characters). Repair: Lemma 4.3 for every ramified supplier. Location: hexagon:2610.00246v3 p. 10.
+2. Silaev Cor. 5.2 as printed (addition map s : C^r → J(C)) and Prop. 6.1 "by Q-simplicity": invalid as written; repaired by R1–R3 (second blind review). Silaev's text, not our records, is affected.
+3. No defect found in earlier checkpoints this phase. 306's "Atlas indices not fetched" for Lemma 5.2 is now superseded: the S5 reviewer fetched ATLAS data (2026-12-20).
+
 **HEURISTIC — 306 (Phase AF).**
 1. Split eightfolds as an easier route for nonsplit Q(√−3) sixfolds: blocked. W(A × S) ⇔ W(A), and A_t × X_t is circular.
 2. Refereed routes reach ≤ 12 of 16 dimensions.

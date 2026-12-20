@@ -1,5 +1,11 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 307 (Phase AG).** See [307](research/checkpoints/307-phase-ag.md).
+1. Severn G32: reviewed repairs of Lemma 4.2 (apply Lemma 4.3 to all 45 ramified suppliers) and Lemma 5.1 (codifferential citation; Zariski-open clause); second blind review of Lemma 4.3 and Prop. 4.6; blind review of §6 (Lemma 6.2, Prop. 6.3).
+2. Schoen 1988 Sublemma 2.9: as printed it excludes only characters of order p; does Schoen handle composite m elsewhere? (HEURISTIC observation, one reviewer + visual check.)
+3. Silaev: a fetched reference for L0 (Magnus/Fox model = geometric monodromy for unequal exponents); committed T1 invariant counts; second review of Prop. 5.3.
+4. Severn 2610.00387 (G₃₄): audit, especially the degeneration / product step not covered by the G32 audit.
+
 **UNVERIFIED-OPEN — 306 (Phase AF).** See [306](research/checkpoints/306-phase-af.md), decision matrix.
 1. Severn 2610.00246 §4 (51 Schoen suppliers, Lemma 4.3, Milne) and §7. Also the Katz rigidity and Lemma 5.2 inputs.
 2. The exact dim 35 in Silaev Prop. 6.1, and a second referee for gaps G1, G2, G5.

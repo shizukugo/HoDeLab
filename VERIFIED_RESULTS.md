@@ -1,5 +1,11 @@
 # Result register · not a certificate of the conjecture
 
+**COMPUTED / HEURISTIC — 307 (Phase AG); nothing "verified".**
+- (COMPUTED) Severn's 51-supplier character identity (Prop. 4.5) recomputed row by row from G32; X*(T) = Z^44 ⊕ (Z/2)^4 ([note](research/notes/ag-comp-checks.md); `ag2-severn-{chars,rows,table,match}`).
+- (HEURISTIC) Blind reviews of Severn §§2–4, 7 and §5 (Lemmas 5.1–5.3): no FALSE step; Lemma 4.2 and Lemma 5.1 repairable gaps ([S4S7](research/reviews/ag1-severn-s4-s7-blind.md), [S5](research/reviews/ag1-severn-s5-blind.md)).
+- (COMPUTED, conditional on the Magnus-model citation L0) Silaev Prop. 6.1: dim Lie(Mon⁰) = 35 exactly for all 12 N = 8 families (`ag2-silaev-dim35.py`).
+- (HEURISTIC) Second blind review of Silaev's repaired Cor. 5.2 and Prop. 6.1: R1–R3 closed ([review](research/reviews/ag2-silaev-second-blind.md)).
+
 **COMPUTED / HEURISTIC — 306 (Phase AF); nothing "verified".**
 - (HEURISTIC) A blind review of Silaev Prop. 5.1–6.1 on T1 and T2 found only repairable gaps ([review](research/reviews/af1-silaev-blind-review.md)).
 - (COMPUTED, conditional on cited lemmas) Severn's G32 ρ-factor has class [−2] and period rank 9 ([note](research/notes/af-track-a-audit.md); `af2-severn-g32.py`).

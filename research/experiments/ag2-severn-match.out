@@ -1,0 +1,7 @@
+recomputed rows found: 51 ; archive consistency flags all true: True
+Table 1 (n, |H'|, m, q, s, h, d, exponents up to (Z/m)^x): rows disagreeing with the recomputation: none (all 51 agree)
+free columns: printed 44, recomputed 44 ; equal as multisets up to sign: True
+  distinct printed free columns: 44 (so the coordinate <-> pair matching is forced)
+printed column 3 equals the recomputed column of rho, sign included: True
+torsion columns 45..48 mod 2: equal as multisets to the recomputed quaternionic columns mod 2: True
+dimension of the matched tau for printed coordinates 1..44: [[1], [4], [4], [4], [5], [5], [5], [6], [10], [10], [10], [15], [15], [20], [20], [20], [20], [20], [20], [20], [20], [24], [30], [30], [30], [30], [36], [36], [36], [40], [40], [40], [45], [45], [45], [60], [60], [60], [60], [60], [64], [64], [80], [81]]
