@@ -1,5 +1,12 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 312 (Phase AL).** See [312](research/checkpoints/312-phase-al.md).
+1. AM-b: do the three N′ = 12 descent Nielsen classes (Q(√−5) W(H₄)·μ₄ (b)(I); Q(√−15) G₂₇ R¹², W(H₄)×μ₃ (c)(I)) have a Hurwitz component without the monodromy obstruction? Needed: a component-free certificate or a component count, and a blind review of the certificate argument.
+2. Algebraicity of Weil classes on the full domains over Q(√−5) and Q(√−15): class R, inert-involving classes, split eightfolds. All unclaimed within the AL-1 coverage; no exact cover source is known.
+3. Reflection-free sources of degree ≥ 9 (sixfolds) or ≥ 14 (eightfolds) with Q(χ) = K outside the searched spaces.
+4. AL-1 coverage gaps: journals, MathSciNet, zbMATH, rStation discussions; Markman's journal status.
+5. Still open from 311: the Q(i) transfer-route gates (items 1–2 there).
+
 **UNVERIFIED-OPEN — 311 (Phase AK).** See [311](research/checkpoints/311-phase-ak.md).
 1. AL-1 (decisive gate): does rStation 66 Thm B at M = 2 hold, i.e. are the Weil spaces algebraic on every smooth member of the q = 0 components of (𝓑, 𝓑, R¹⁶)? Alternative: an independent proof in the Severn §§4–5 supplier framework.
 2. AL-2: blind review of rStation 67 §2 (Theorem B, hypersurface transfer). AL-3: blind review of AK-2's rank-15 argument.

@@ -1,0 +1,254 @@
+AL-2 exact scout for K = Q(sqrt-5) (discriminant -20; ramified primes 2, 5; K in Q(zeta_20)).
+Conventions: sixfold target = K-dim 6, Hodge (3,3), r_eff >= 12 (family dim >= 9); eightfold target = K-dim 8, (4,4),
+r_eff >= 19 (dominant, dim >= 16) or r_eff = 18 (hypersurface, dim 15).
+
+== Part 1: cyclic covers y^m = prod (x - t_j)^{a_j} ==
+Chevalley-Weil: on the eigenspace where y -> zeta_m y acts on forms by zeta^k: h10_k = -1 + sum_j <-k a_j/m>,
+h01_k = -1 + sum_j <k a_j/m> (when some k a_j != 0 mod m), dim = N_k - 2, N_k = #{j : m does not divide k a_j}.
+Gal(Q(zeta_20)/K) = {1,3,7,9} mod 20 (exactly the k with sigma_k(sqrt-5) = sqrt-5): True
+For 1 <= d <= 240: K is contained in Q(zeta_d) iff 20 | d, and then 8 | phi(d) (in general: 20 | d => phi(20) | phi(d)): True
+Hence the K-carrying part of H^1 of ANY cyclic cover of P^1 is a sum of Q(zeta_d)-pieces with 20 | d, each of Q-dim
+phi(d)(N_d - 2) = 0 mod 8.  A K-Weil sixfold has Q-dim 12, not = 0 mod 8: impossible (PROVED, any m).
+An eightfold piece needs Q-dim 16 = phi(d)(N_d - 2): (d, N_d) in {(20, 4), (40, 3), (60, 3)} (phi(d) = 8, 16, 16).
+m = 20, 3 <= r <= 6: 8340 connected covers (exponent multisets); sum of h10_k = genus for all: True; K-dims of the K-carrying part that occur: [4, 8, 12, 16]; K-dim 6 occurs: False
+   pieces of K-dim 8 with K-Hodge (4,4): 100; their (d, N_d, period-domain dim) values: [((20, 4, 2), 28), ((20, 4, 4), 72)]
+m = 40, 3 <= r <= 5: 24932 connected covers (exponent multisets); sum of h10_k = genus for all: True; K-dims of the K-carrying part that occur: [8, 12, 16, 20, 24, 28, 32, 36]; K-dim 6 occurs: False
+   pieces of K-dim 8 with K-Hodge (4,4): 1532; their (d, N_d, period-domain dim) values: [((20, 4, 2), 384), ((20, 4, 4), 1108), ((40, 3, 0), 40)]
+m = 60, 3 <= r <= 4: 8100 connected covers (exponent multisets); sum of h10_k = genus for all: True; K-dims of the K-carrying part that occur: [8, 12, 16, 20, 24]; K-dim 6 occurs: False
+   pieces of K-dim 8 with K-Hodge (4,4): 2584; their (d, N_d, period-domain dim) values: [((20, 4, 2), 584), ((20, 4, 4), 1776), ((60, 3, 0), 224)]
+d = 20, N_d = 4: 369 residue patterns, 155 with K-Hodge (4,4); max period-domain dim of the Q(zeta_d)-structure = 4; moduli of the N_d points = 1; both < 16
+d = 40, N_d = 3: 266 residue patterns, 78 with K-Hodge (4,4); max period-domain dim of the Q(zeta_d)-structure = 0; moduli of the N_d points = 0; both < 16
+d = 60, N_d = 3: 600 residue patterns, 404 with K-Hodge (4,4); max period-domain dim of the Q(zeta_d)-structure = 0; moduli of the N_d points = 0; both < 16
+Part 1 verdict (PROVED + COMPUTED): no cyclic cover of P^1 of any degree has a K-Weil sixfold as a sum of isotypic pieces;
+a K-dim 8 (4,4) piece exists (d = 20, N = 4; d = 40, 60, N = 3) but carries Q(zeta_d) (degree 8 or 16 > 2), so its generic
+endomorphism field is not K, and its period image has dimension <= N_d - 3 <= 1 < 16.
+
+== Part 3: rStation 115 Thm 3 (b): G'' = W(H4).mu4, F = Q(sqrt5, i), K = Q(sqrt-5) ==
+Model: W(H4) in the root basis, column action, s_i = I - e_i (row i of the Cartan matrix A), A = [[2,-t,0,0],[-t,2,-1,0],
+[0,-1,2,-1],[0,0,-1,2]], t = (1+sqrt5)/2; invariant Hermitian form h0 = A (positive definite); G'' = <W, iI>.
+Python model: |W(H4)| = 14400 (permutations of the 120 roots), -I in W: True, |G''| = 2|W| = 28800
+GAP: |W| = 14400, |G''| = 28800, 68 classes, exponent 60; every class of G'' is determined by (coset of W, characteristic polynomial over F): True
+reflection classes: 1, size 60, spectrum (0_3,1/2)
+Table 1 (b) reconstruction: class multisets of G'' with sum rank(g - 1) = 14 = 6 + 2u', N' >= 11, a point outside W
+(twisted), h^{1,0}(U^t) = -4 + sum ages(U^t) = 3 for all 16 units t mod 60, nonzero product-one count:
+   form I   N' = 12: iW(0_2,1/2_2)|C|=480, iW(0_2,1/2_2)|C|=480 + 10 reflections ; product-one count 302423813967052800
+   form II  N' = 11: W(0_2,1/2_2)|C|=64, iW(0_2,1/2_2)|C|=480, iW(0_2,1/2_2)|C|=480 + 8 reflections ; product-one count 37802976745881600
+   form II  N' = 11: W(0_2,1/3,2/3)|C|=72, iW(0_2,1/2_2)|C|=480, iW(0_2,1/2_2)|C|=480 + 8 reflections ; product-one count 33592405996339200
+   form II  N' = 11: W(0_2,1/5,4/5)|C|=200, iW(0_2,1/2_2)|C|=480, iW(0_2,1/2_2)|C|=480 + 8 reflections ; product-one count 12098764800000000
+   form II  N' = 11: W(0_2,2/5,3/5)|C|=200, iW(0_2,1/2_2)|C|=480, iW(0_2,1/2_2)|C|=480 + 8 reflections ; product-one count 12098764800000000
+   form III N' = 11: iW(0,1/4,1/2,3/4)|C|=16, iW(0_2,1/2_2)|C|=480 + 9 reflections ; product-one count 151211906983526400
+Matches rStation 115 Table 1 (b) (by spectra): I = 2 x [(0_2,1/2_2)] + 10 refl; II = the same pair + one of (0_2,1/2_2),
+(0_2,1/5,4/5), (0_2,2/5,3/5), (0_2,1/3,2/3) in W + 8 refl; III = [(0_2,1/2_2)] + [(0,1/4,1/2,3/4)] + 9 refl: 6 multisets: True
+Hodge numbers (h^{1,0}, h^{0,1}) of H^1_par(U^t) for the 4 embeddings of F (i -> +-i, sqrt5 -> +-sqrt5), each realised by
+4 of the 16 units t mod 60: (3,3) for every embedding and every one of the 6 data (Chevalley-Weil, exact);
+dim H^1_par(P^1, U) = sum rank - 2 dim U = 14 - 8 = 6 for each datum.
+
+Product-one generating witnesses (seeded search in Python; product, classes and generation <G''> = 28800 checked)
+and parabolic cohomology of U (Fox calculus; cup product as in AK-2):
+ witness for (b)(I) iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480 + 10 refl: generating, product one: True
+ witness for (b)(II) W(0_2,1/2_2)|C|=64+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480 + 8 refl: generating, product one: True
+ witness for (b)(II) W(0_2,1/3,2/3)|C|=72+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480 + 8 refl: generating, product one: True
+ witness for (b)(II) W(0_2,1/5,4/5)|C|=200+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480 + 8 refl: generating, product one: True
+ witness for (b)(II) W(0_2,2/5,3/5)|C|=200+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480 + 8 refl: generating, product one: True
+ witness for (b)(III) iW(0,1/4,1/2,3/4)|C|=16+iW(0_2,1/2_2)|C|=480 + 9 refl: generating, product one: True
+
+Cohomology and monodromy certificates (sigma' = the automorphism of F with sqrt5 -> -sqrt5, i -> -i; it fixes K):
+   (b)(I) iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -5 - s
+   (b)(I) iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -3/2 + 3/2*s (elliptic) and sigma'(tau) = -3/2 - 3/2*s (hyperbolic).
+   (b)(II) W(0_2,1/2_2)|C|=64+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -35/2 - 15/2*s
+   (b)(II) W(0_2,1/2_2)|C|=64+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -3/2 - 3/2*s (hyperbolic) and sigma'(tau) = -3/2 + 3/2*s (elliptic).
+   (b)(II) W(0_2,1/3,2/3)|C|=72+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -18/5 + 8/5*s
+   (b)(II) W(0_2,1/3,2/3)|C|=72+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -3 - 2*s (hyperbolic) and sigma'(tau) = -3 + 2*s (elliptic).
+   (b)(II) W(0_2,1/5,4/5)|C|=200+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -3/8 - 1/8*s
+   (b)(II) W(0_2,1/5,4/5)|C|=200+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -7 + 4*s (elliptic) and sigma'(tau) = -7 - 4*s (hyperbolic).
+   (b)(II) W(0_2,2/5,3/5)|C|=200+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -9 + 4*s
+   (b)(II) W(0_2,2/5,3/5)|C|=200+iW(0_2,1/2_2)|C|=480+iW(0_2,1/2_2)|C|=480: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -1 - s (hyperbolic) and sigma'(tau) = -1 + s (elliptic).
+   (b)(III) iW(0,1/4,1/2,3/4)|C|=16+iW(0_2,1/2_2)|C|=480: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -7/10 - 3/10*s
+   (b)(III) iW(0,1/4,1/2,3/4)|C|=16+iW(0_2,1/2_2)|C|=480: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -5 - 3*s (hyperbolic) and sigma'(tau) = -5 + 3*s (elliptic).
+   (b)(I) doubled tuple (s1,s1,s2,s2,s3,s3,s4,s4,s5,s5,L,L): dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -130 - 58*s
+   (b)(I) doubled tuple (s1,s1,s2,s2,s3,s3,s4,s4,s5,s5,L,L): CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -11/2 - 5/2*s (hyperbolic) and sigma'(tau) = -11/2 + 5/2*s (elliptic).
+   (b)(I) random tuple seed 2001: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -14 + 6*s
+   (b)(I) random tuple seed 2001: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -15/2 - 7/2*s (hyperbolic) and sigma'(tau) = -15/2 + 7/2*s (elliptic).
+   (b)(I) random tuple seed 2002: dim H^1_par(U) = 6; cup product S skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -7/2 + 3/2*s
+   (b)(I) random tuple seed 2002: CERTIFICATE on this Hurwitz component: gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1) with tau = -3/2 + 3/2*s (elliptic) and sigma'(tau) = -3/2 - 3/2*s (hyperbolic).
+Certificates: 4 of 4 form-(I) witness tuples, 5 of 5 form-(II)/(III) witness tuples.
+Meaning (argument in the note): for gamma as printed, charpoly(gamma^k) = (x-1)^4 (x^2 - P_k(tau) x + 1),
+P_k(tau) = lambda^k + lambda^-k; |P_k(tau)| > 2 >= |P_k(sigma'(tau))| for every k >= 1 (or vice versa), so no power of gamma
+has rho_U(gamma^k) conjugate to sigma'(rho_U(gamma^k)): rho_U and its sigma'-conjugate are non-isomorphic on every
+finite-index subgroup of the stabiliser of the tuple, i.e. of pi_1 of that Hurwitz component.
+
+== Part 2: character screen for faithful chi with Q(chi) = Q(sqrt-5) ==
+For every root of unity of order o <= 240: its orbit under Gal(Q(zeta)/K) is the full Galois orbit when 20 does not
+divide o, and has size phi(o)/2 >= 4 when 20 | o; orbit size 1 only for o in {1,2}, size 2 only for o in {3,4,6}: True.
+Consequences (PROVED): (i) a K-valued chi takes an irrational value only at g with an eigenvalue of order divisible by 20,
+whose whole orbit (>= 4 eigenvalues) occurs: d >= 4 and c(g) >= 4 there; (ii) every pseudo-reflection (c = 1) of a
+representation with Q(chi) = K has eigenvalue -1; (iii) every class with c = 2 has a spectrum closed under inversion,
+age = 1 = c/2.  With no pseudo-reflections, Sigma c = 2d + 6 forces r <= d + 3 (sixfold needs d >= 9) and
+Sigma c = 2d + 8 forces r <= d + 4 (eightfold r >= 18 needs d >= 14).
+Search space: (A) SmallGroups of orders 20, 40, ..., 500: 4233 groups; 1427 pass 20 | exp(G), Z(G) cyclic and have an element of order divisible by 20 (character tables computed); (B) CTblLib: 2392 non-duplicate tables, 928 with an element order divisible by 20; (C) G(20,p,2) (p | 20), G(20,1,3), W(H4).mu4, (W(H4).mu4):<alpha>.
+W(H4).mu4: order 28800, 68 classes; character fields with multiplicities: Rationals=20;GaussianRationals=12;NF(5,[ 1, 4 ])=20;NF(20,[ 1, 9 ])=16 (no field equal to K: the Galois-twisted extension is needed).
+Faithful K-characters found (one per conjugate pair chi, chi-bar): 146  [SG 22, NAMED 4, CTblLib 120]
+Columns: source | group | |G| | d | Schur index over K: "1" = certified (the gcd over all g of the multiplicities of the
+eigenvalues +1, -1 of rho(g) is 1; the index divides each), else "undecided (gcd)" | #classes c=1 | #classes c=2 | min c over
+nontrivial classes with c <= 2d+8 | max r, sixfold budget (sum c = 2d+6, sum age = d+3) | max r, eightfold budget (2d+8, d+4).
+"r=N": exact maximum (age-constrained DP); "r<=N": bound from sum c = T alone (the age DP is only run when this bound reaches
+the threshold or the DP is small); "-": no multiset meets the budget.
+  SG      | SmallGroup(80,29)                | 80             |    4 | undecided (2)   | 0 | 1 | 2 | r=7 | r=8
+  SG      | SmallGroup(80,31)                | 80             |    4 | 1               | 0 | 2 | 2 | r=7 | r=8
+  SG      | SmallGroup(480,947)              | 480            |    4 | undecided (2)   | 0 | 1 | 2 | r=7 | r=8
+  SG      | SmallGroup(480,948)              | 480            |    4 | undecided (2)   | 0 | 3 | 2 | r=7 | r=8
+  SG      | SmallGroup(480,944)              | 480            |    6 | 1               | 0 | 1 | 2 | r=9 | r=10
+  SG      | SmallGroup(480,945)              | 480            |    6 | undecided (2)   | 0 | 1 | 2 | r=9 | r=10
+  SG      | SmallGroup(320,1065)             | 320            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(320,1067)             | 320            |    8 | undecided (4)   | 0 | 0 | 4 | - | r=6
+  SG      | SmallGroup(320,1131)             | 320            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(320,1133)             | 320            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(320,1602)             | 320            |    8 | undecided (4)   | 0 | 0 | 4 | - | r=6
+  SG      | SmallGroup(320,1604)             | 320            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(320,237)              | 320            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(320,240)              | 320            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(480,235)              | 480            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(480,236)              | 480            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(480,237)              | 480            |    8 | undecided (4)   | 0 | 0 | 4 | - | r=6
+  SG      | SmallGroup(480,238)              | 480            |    8 | undecided (4)   | 0 | 0 | 4 | - | r=6
+  SG      | SmallGroup(480,983)              | 480            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  SG      | SmallGroup(480,988)              | 480            |    8 | undecided (4)   | 0 | 0 | 4 | - | r=6
+  SG      | SmallGroup(480,991)              | 480            |    8 | undecided (4)   | 0 | 0 | 4 | - | r=6
+  SG      | SmallGroup(480,996)              | 480            |    8 | undecided (2)   | 0 | 0 | 4 | r=5 | r=6
+  NAMED   | (W(H4).mu4):<alpha>              | 57600          |    8 | undecided (2)   | 0 | 1 | 2 | r=11 | r=12
+  NAMED   | (W(H4).mu4):<alpha>              | 57600          |    8 | undecided (2)   | 0 | 1 | 2 | r=11 | r=12
+  NAMED   | (W(H4).mu4):<alpha>              | 57600          |   32 | undecided (4)   | 0 | 0 | 16 | - | r=4
+  NAMED   | (W(H4).mu4):<alpha>              | 57600          |   48 | undecided (4)   | 0 | 0 | 24 | - | r=4
+  CTblLib | 2.M12N5                          | 80             |    4 | 1               | 0 | 2 | 2 | r=7 | r=8
+  CTblLib | 2S5.2                            | 480            |    4 | undecided (2)   | 0 | 3 | 2 | r=7 | r=8
+  CTblLib | 2.M12M8                          | 480            |    6 | undecided (2)   | 0 | 1 | 2 | r=9 | r=10
+  CTblLib | 2.L2(25).2_2                     | 31200          |   12 | undecided (2)   | 0 | 0 | 6 | r=5 | r=5
+  CTblLib | (4xA6):2                         | 2880           |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | 2.(S6x2)                         | 2880           |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | 4.A6.2_3                         | 2880           |   16 | undecided (4)   | 0 | 0 | 8 | - | r=5
+  CTblLib | A6.D8                            | 2880           |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | 4_1.L3(4).2_1                    | 161280         |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | 4_1.L3(4).2_2                    | 161280         |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | Isoclinic(4_1.L3(4).2_1)         | 161280         |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | Isoclinic(4_1.L3(4).2_2)         | 161280         |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | 4_1.L3(4).(2^2)_{1*2*3}          | 322560         |   16 | undecided (2)   | 0 | 0 | 6 | r=6 | r=6
+  CTblLib | 4_1.L3(4).(2^2)_{1*2*3}          | 322560         |   16 | undecided (2)   | 0 | 0 | 6 | r=6 | r=6
+  CTblLib | 4_1.L3(4).(2^2)_{123}            | 322560         |   16 | undecided (2)   | 0 | 0 | 6 | r=6 | r=6
+  CTblLib | 4_1.L3(4).(2^2)_{123}            | 322560         |   16 | undecided (2)   | 0 | 0 | 6 | r=6 | r=6
+  CTblLib | 2.Sym(10)                        | 7257600        |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | Isoclinic(2.A10.2)               | 7257600        |   16 | undecided (2)   | 0 | 0 | 8 | r=4 | r=5
+  CTblLib | 5^(1+2):(8.2)                    | 2000           |   20 | undecided (2)   | 0 | 0 | 10 | r=4 | r=4
+  CTblLib | 5^(1+2):(24:2)                   | 6000           |   20 | undecided (2)   | 0 | 0 | 10 | r=4 | r=4
+  CTblLib | 5^(1+2):(4x4):4                  | 8000           |   20 | 1               | 0 | 0 | 8 | r=5 | r=6
+  CTblLib | U3(5).2                          | 252000         |   20 | undecided (2)   | 0 | 0 | 10 | r=4 | r=4
+  CTblLib | 2xU3(5).2                        | 504000         |   20 | undecided (2)   | 0 | 0 | 8 | r=5 | r=6
+  CTblLib | U3(5).3.2                        | 756000         |   20 | undecided (2)   | 0 | 0 | 10 | r=4 | r=4
+  CTblLib | 4.2^4.S5                         | 7680           |   24 | undecided (2)   | 0 | 0 | 12 | r=4 | r=4
+  CTblLib | 2.Sym(7)                         | 10080          |   36 | undecided (2)   | 0 | 0 | 18 | r=4 | r=3
+  CTblLib | Isoclinic(2.A7.2)                | 10080          |   36 | undecided (2)   | 0 | 0 | 18 | r=4 | r=3
+  CTblLib | 2.M12                            | 190080         |   44 | undecided (2)   | 0 | 0 | 20 | r=4 | r=4
+  CTblLib | 2.L3(4).(2^2)_{1*2*3*}           | 161280         |   56 | undecided (2)   | 0 | 0 | 24 | r=3 | r=5
+  CTblLib | 2.L3(4).(2^2)_{123*}             | 161280         |   56 | undecided (2)   | 0 | 0 | 24 | r=4 | r=5
+  CTblLib | 4_2.L3(4).2_1                    | 161280         |   56 | undecided (2)   | 0 | 0 | 28 | r=3 | r=4
+  CTblLib | Isoclinic(4_2.L3(4).2_1)         | 161280         |   56 | undecided (2)   | 0 | 0 | 28 | r=3 | r=4
+  CTblLib | Isoclinic(2.M22.2)               | 1774080        |   56 | undecided (2)   | 0 | 0 | 24 | r=3 | r=5
+  CTblLib | Isoclinic(2.HS.2)                | 177408000      |   56 | undecided (2)   | 0 | 0 | 24 | r=3 | r=5
+  CTblLib | 2.(2^5:S6)                       | 46080          |   64 | undecided (2)   | 0 | 0 | 32 | r=3 | r=4
+  CTblLib | 2.2^5.S6                         | 46080          |   64 | undecided (4)   | 0 | 0 | 32 | - | r=4
+  CTblLib | 2.Sym(8)                         | 80640          |   64 | undecided (2)   | 0 | 0 | 32 | r=3 | r=4
+  CTblLib | Isoclinic(2.A8.2)                | 80640          |   64 | undecided (2)   | 0 | 0 | 32 | r=3 | r=4
+  CTblLib | 2.U4(2).2                        | 103680         |   64 | undecided (2)   | 0 | 0 | 32 | r=3 | r=4
+  CTblLib | 2.S6(2)                          | 2903040        |   64 | undecided (2)   | 0 | 0 | 32 | r=3 | r=4
+  CTblLib | 5:4xU3(5):2                      | 5040000        |   80 | undecided (2)   | 0 | 0 | 40 | r=3 | r=4
+  CTblLib | (3^(1+2):8xA6).2                 | 155520         |   96 | undecided (4)   | 0 | 0 | 32 | - | r=5
+  CTblLib | (3^(1+2):8x2.A6).2               | 311040         |   96 | undecided (2)   | 0 | 0 | 32 | r=3 | r=5
+  CTblLib | NDG(2.Co1,3^3)                   | 311040         |   96 | undecided (2)   | 0 | 0 | 32 | r=3 | r=5
+  CTblLib | 4.L2(49).2_3                     | 470400         |   96 | undecided (4)   | 0 | 0 | 48 | - | r=3
+  CTblLib | (5^2:4S4x2.A5):2                 | 576000         |   96 | undecided (4)   | 0 | 0 | 40 | - | r=5
+  CTblLib | 5^(1+4):4.3^2:D8                 | 900000         |  100 | 1               | 0 | 0 | 48 | r=3 | r=4
+  CTblLib | (A6xU3(3)):2                     | 4354560        |  112 | undecided (2)   | 0 | 0 | 32 | r<=5 | r<=6
+  CTblLib | (2.A6xU3(3)).2                   | 8709120        |  112 | undecided (2)   | 0 | 0 | 32 | r<=5 | r<=6
+  CTblLib | P27/G1/L1/V1/ext4                | 10321920       |  126 | undecided (2)   | 0 | 0 | 36 | r<=5 | r<=6
+  CTblLib | 2.(A6xA6).2^2                    | 1036800        |  128 | undecided (2)   | 0 | 0 | 64 | - | r=3
+  CTblLib | 2.(A6xA6).2^2                    | 1036800        |  128 | undecided (2)   | 0 | 0 | 64 | - | r=3
+  CTblLib | 2.Sym(11)                        | 79833600       |  144 | undecided (2)   | 0 | 0 | 72 | r=3 | r=3
+  CTblLib | Isoclinic(2.A11.2)               | 79833600       |  144 | undecided (2)   | 0 | 0 | 72 | r=3 | r=3
+  CTblLib | 2.(D10xJ2).2                     | 24192000       |  200 | undecided (2)   | 0 | 0 | 80 | r=3 | r=4
+  CTblLib | 2.(A5xJ2).2                      | 145152000      |  200 | undecided (2)   | 0 | 0 | 80 | r=3 | r=4
+  CTblLib | (2.A7xL2(7)).2                   | 1693440        |  252 | undecided (2)   | 0 | 0 | 108 | r=4 | r=3
+  CTblLib | (2.A7xL2(7)).2                   | 1693440        |  288 | undecided (2)   | 0 | 0 | 144 | r=3 | r=3
+  CTblLib | (A6xU3(3)):2                     | 4354560        |  336 | undecided (2)   | 0 | 0 | 160 | r=3 | r=4
+  CTblLib | (2.A6xU3(3)).2                   | 8709120        |  336 | undecided (2)   | 0 | 0 | 160 | r=3 | r=4
+  CTblLib | L4(3)                            | 6065280        |  416 | undecided (2)   | 0 | 0 | 208 | r=3 | r=4
+  CTblLib | L4(3).2_1                        | 12130560       |  416 | undecided (2)   | 0 | 0 | 200 | - | r=3
+  CTblLib | L4(3)x2                          | 12130560       |  416 | undecided (2)   | 0 | 0 | 200 | r=3 | r=4
+  CTblLib | (A6xU3(3)):2                     | 4354560        |  448 | undecided (2)   | 0 | 0 | 224 | - | r=3
+  CTblLib | (2.A6xU3(3)).2                   | 8709120        |  448 | undecided (2)   | 0 | 0 | 192 | r=3 | r=3
+  CTblLib | (5^2:[2^4]xU3(5)).S3             | 302400000      |  480 | undecided (4)   | 0 | 0 | 200 | - | r=4
+  CTblLib | P50/G1/L1/V1/ext4                | 106168320      |  576 | undecided (2)   | 0 | 0 | 256 | r=3 | r=4
+  CTblLib | 2.A12                            | 479001600      |  704 | undecided (2)   | 0 | 0 | 352 | - | -
+  CTblLib | 2.Alt(12)                        | 479001600      |  704 | undecided (2)   | 0 | 0 | 352 | - | -
+  CTblLib | HS                               | 44352000       |  770 | undecided (2)   | 0 | 0 | 380 | - | r=3
+  CTblLib | Isoclinic(2.U4(3).2_3)           | 13063680       |  896 | undecided (2)   | 0 | 0 | 448 | - | r=3
+  CTblLib | 2.U4(3).(2^2)_{1*3*3*}           | 26127360       |  896 | undecided (2)   | 0 | 0 | 440 | r=3 | r=4
+  CTblLib | 2.U4(3).(2^2)_{1*3*3*}           | 26127360       |  896 | undecided (2)   | 0 | 0 | 440 | r=3 | r=4
+  CTblLib | L3(9).2_2                        | 84913920       | 1456 | undecided (2)   | 0 | 0 | 720 | - | -
+  CTblLib | (3^2x2).U4(3).D8                 | 470292480      | 2016 | undecided (2)   | 0 | 0 | 992 | r=3 | r=3
+  CTblLib | (A6xA6xA6).(2xS4)                | 2239488000     | 2400 | undecided (2)   | 0 | 0 | 1040 | r<=3 | r<=3
+  CTblLib | 2.A13                            | 6227020800     | 2496 | undecided (2)   | 0 | 0 | 1248 | - | -
+  CTblLib | 2.Alt(13)                        | 6227020800     | 2496 | undecided (2)   | 0 | 0 | 1248 | - | -
+  CTblLib | McL.2                            | 1796256000     | 3520 | undecided (2)   | 0 | 0 | 1760 | r<=4 | r<=4
+  CTblLib | Co3                              | 495766656000   | 3520 | undecided (2)   | 0 | 0 | 1760 | r<=4 | r<=4
+  CTblLib | 2xCo3                            | 991533312000   | 3520 | undecided (2)   | 0 | 0 | 1728 | r<=4 | r<=4
+  CTblLib | (A6xA6xA6).(2xS4)                | 2239488000     | 4800 | undecided (4)   | 0 | 0 | 2368 | r<=4 | r<=4
+  CTblLib | (A6xA6xA6).(2xS4)                | 2239488000     | 4800 | undecided (4)   | 0 | 0 | 2320 | r<=4 | r<=4
+  CTblLib | 2.Suz.2                          | 1793381990400  | 4928 | undecided (2)   | 0 | 0 | 2432 | r<=4 | r<=4
+  CTblLib | S4(9).2_3                        | 3443212800     | 5248 | undecided (2)   | 0 | 0 | 2624 | r<=4 | r<=4
+  CTblLib | 2.S6(3).2                        | 18341406720    | 5824 | undecided (2)   | 0 | 0 | 2880 | r<=4 | r<=4
+  CTblLib | 2.Ru                             | 291852288000   | 7280 | undecided (2)   | 0 | 0 | 3632 | r<=4 | r<=4
+  CTblLib | 2.A13.2                          | 12454041600    | 9504 | undecided (4)   | 0 | 0 | 4752 | r<=4 | r<=4
+  CTblLib | 2.2^(2+12):(A8xS3)               | 3963617280     | 10752 | undecided (4)   | 0 | 0 | 3584 | r<=6 | r<=6
+  CTblLib | 2.S6(3).2                        | 18341406720    | 17472 | undecided (2)   | 0 | 0 | 8640 | r<=4 | r<=4
+  CTblLib | Isoclinic(2.O7(3).2)             | 18341406720    | 23296 | undecided (2)   | 0 | 0 | 11648 | r<=4 | r<=4
+  CTblLib | 5^(1+6):2.J2.4                   | 378000000000   | 25000 | undecided (2)   | 0 | 0 | 12400 | r<=4 | r<=4
+  CTblLib | ON                               | 460815505920   | 25916 | undecided (2)   | 0 | 0 | 12976 | r<=3 | r<=3
+  CTblLib | 2.A14.2                          | 174356582400   | 40768 | undecided (2)   | 0 | 0 | 20384 | r<=4 | r<=4
+  CTblLib | L5(3)                            | 237783237120   | 50336 | undecided (2)   | 0 | 0 | 24960 | r<=4 | r<=4
+  CTblLib | O8-(3).2_3                       | 20303937239040 | 59696 | undecided (2)   | 0 | 0 | 29640 | r<=4 | r<=4
+  CTblLib | 2.A14.2                          | 174356582400   | 68992 | undecided (2)   | 0 | 0 | 34496 | r<=4 | r<=4
+  CTblLib | 2.Suz.2                          | 1793381990400  | 128128 | undecided (2)   | 0 | 0 | 63744 | r<=4 | r<=4
+  CTblLib | 2.A15.2                          | 2615348736000  | 145600 | undecided (2)   | 0 | 0 | 72800 | r<=4 | r<=4
+  CTblLib | 2.Suz.2                          | 1793381990400  | 192192 | undecided (2)   | 0 | 0 | 95808 | r<=4 | r<=4
+  CTblLib | 2.Suz.2                          | 1793381990400  | 315392 | undecided (2)   | 0 | 0 | 157696 | r<=4 | r<=4
+  CTblLib | L4(9)                            | 50759843097600 | 477568 | undecided (2)   | 0 | 0 | 238720 | r<=4 | r<=4
+  CTblLib | O8-(3).2_3                       | 20303937239040 | 537264 | undecided (2)   | 0 | 0 | 268424 | r<=4 | r<=4
+  CTblLib | 3^8.O8-(3).2_3                   | 133214132225341440 | 1074528 | undecided (2)   | 0 | 0 | 536224 | r<=4 | r<=4
+  CTblLib | 2.Sym(16)                        | 41845579776000 | 1198080 | undecided (2)   | 0 | 0 | 599040 | r<=4 | r<=4
+  CTblLib | 2.Sym(19)                        | 243290200817664000 | 1244672 | undecided (2)   | 0 | 0 | 622336 | r<=4 | r<=4
+  CTblLib | (2xO8+(3)).S4                    | 237704631091200 | 2795520 | undecided (2)   | 0 | 0 | 1395968 | r<=4 | r<=4
+  CTblLib | 2.Sym(17)                        | 711374856192000 | 3620864 | undecided (2)   | 0 | 0 | 1810432 | r<=4 | r<=4
+  CTblLib | 2.Co1                            | 8315553613086720000 | 9152000 | undecided (2)   | 0 | 0 | 4572160 | r<=4 | r<=4
+  CTblLib | O10+(3)                          | 1289512799941305139200 | 82551040 | undecided (2)   | 0 | 0 | 41274688 | r<=4 | r<=4
+  CTblLib | O10+(3)                          | 1289512799941305139200 | 495306240 | undecided (2)   | 0 | 0 | 247414336 | r<=4 | r<=4
+  CTblLib | O10+(3)                          | 1289512799941305139200 | 866785920 | undecided (2)   | 0 | 0 | 433160000 | r<=4 | r<=4
+  CTblLib | O10+(3)                          | 1289512799941305139200 | 866785920 | undecided (2)   | 0 | 0 | 433390160 | r<=4 | r<=4
+  CTblLib | 2^(10+16).O10+(2)                | 1577011055923770163200 | 1036124160 | undecided (2)   | 0 | 0 | 503316480 | r<=4 | r<=4
+  CTblLib | O10+(3)                          | 1289512799941305139200 | 2228878080 | undecided (2)   | 0 | 0 | 1114436544 | r<=4 | r<=4
+  CTblLib | O10+(3)                          | 1289512799941305139200 | 2311429120 | undecided (2)   | 0 | 0 | 1155710080 | r<=4 | r<=4
+  CTblLib | 2^24.Co1                         | 69755919563168164085760000 | 29520691200 | undecided (2)   | 0 | 0 | 14756741120 | r<=4 | r<=4
+  CTblLib | 2^1+24.Co1                       | 139511839126336328171520000 | 37486592000 | undecided (2)   | 0 | 0 | 18742312960 | r<=4 | r<=4
+  CTblLib | 2.B                              | 8309562962452852382355161088000000 | 23459577856000 | undecided (2)   | 0 | 0 | 11729785323520 | r<=4 | r<=4
+  CTblLib | M                                | 808017424794512875886459904961710757005754368000000000 | 4567199176912486400000 | undecided (2)   | 0 | 0 | 2283599588460226150400 | r<=3 | r<=3
+Classes with c = 1 (pseudo-reflections): 0 for every chi found.
+Maximum over all chi of the (exact or upper-bound) r: sixfold budget 11 (need >= 12), eightfold budget 12 (need >= 18).
+Largest values (eightfold, sixfold): (W(H4).mu4):<alpha> d=8: r=12, r=11; (W(H4).mu4):<alpha> d=8: r=12, r=11; 2.M12M8 d=6: r=10, r=9; SmallGroup(480,944) d=6: r=10, r=9; SmallGroup(480,945) d=6: r=10, r=9; 2.M12N5 d=4: r=8, r=7
+Hence no (G, chi) in the search space carries a K-Weil sixfold family with r_eff >= 12 or a K-Weil eightfold family
+with r_eff >= 18; no product-one count needs to be evaluated (the budget already fails).
+
+== Part 4: survivors ==
+None.  Part 1: no cyclic cover (any degree) has a K-Weil sixfold piece; eightfold-sized pieces carry Q(zeta_d) and have
+period image dimension <= 1.  Part 2: every faithful K-character in the search space misses the budget (max r above).
+Part 3: (b)(I) is the only full-domain-dimensional configuration (N' = 12); on the Hurwitz component of every
+tested tuple the exact monodromy certificate rules out the flat isomorphism that a descended K-Weil source requires.
+No Hermitian form on a K-Weil piece was computed: there is no candidate to compute it on.
+ALL ASSERTIONS PASSED

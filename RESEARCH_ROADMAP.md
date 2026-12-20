@@ -1,5 +1,13 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 312 (Phase AL).** Complete; AM not started. Decision matrix in [312](research/checkpoints/312-phase-al.md):
+- NO-GO: period-map rank and supplier identity over Q(√−5)/Q(√−15) (no candidate survives);
+- GO (recommended), AM-b: close the N′ = 12 descent components, with a blind review of the certificate. If a component escapes, the candidate is Q(√−15) G₂₇ R¹² (class R);
+- optional, AM-c: extend the reflection-free screen;
+- NO-GO, AM-d: other two-ramified-prime fields;
+- AM-e: the Q(i) [−7] transfer route from 311, if re-prioritized.
+Awaiting the user.
+
 **HEURISTIC — 311 (Phase AK).** Complete; AL not started. Decision in [311](research/checkpoints/311-phase-ak.md):
 - NO-GO: a new direct Q(i) [−7]/[−21]/[−11] source inside W(E₈)·μ₄;
 - gated GO, staying on Q(i): AL-1 blind review of rStation 66 Thm B at M = 2 (decisive gate); AL-2 blind review of rStation 67 Thm B; AL-3 blind review of the AK-2 rank-15 argument;

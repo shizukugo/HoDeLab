@@ -1,5 +1,15 @@
 # Result register · not a certificate of the conjecture
 
+**COMPUTED / HEURISTIC — 312 (Phase AL); nothing newly "verified".**
+- (COMPUTED / PROVED) Over Q(√−5) and Q(√−15), cyclic covers never give a Weil sixfold (8 | φ(d)). Eightfold-sized pieces carry Q(ζ_d) and have period dimension ≤ 4.
+- (COMPUTED / PROVED) Characters with Q(χ) = K:
+  - pseudo-reflections can only have eigenvalue −1, and none occur in the searched spaces (SmallGroups ≤ 500 with 20 | n, resp. ≤ 1000 with 15 | n; all of CTblLib; named groups);
+  - max r = 11 / 12 (Q(√−5)) and 9 / 10 (Q(√−15)), against 12 / 18 needed.
+
+  Scripts `al2-qsqrt5-scout.py`, `al3-qsqrt15-scout.py`; notes [AL-2](research/notes/al2-qsqrt5-scout.md), [AL-3](research/notes/al3-qsqrt15-scout.md).
+- (COMPUTED / PROVED, unreviewed) rStation 115 descent tables reproduced. On the Hurwitz components of all 16 sampled N′ = 12 tuples, an exact braid-monodromy certificate excludes the flat isomorphism a descended source needs. Other components are undecided.
+- (CITED / HEURISTIC) Clearance: no refereed or full-domain claim for Q(√−5)/Q(√−15) Weil sixfolds (nonsplit) or split eightfolds within the stated coverage ([AL-1](research/notes/al1-q5-q15-clearance.md)).
+
 **COMPUTED / HEURISTIC — 311 (Phase AK); nothing newly "verified".**
 - (COMPUTED) W(E₈)·μ₄ = ⟨W(E₈), iI⟩ has exactly 257 class data for Q(i) Weil sixfolds (m = 6, (3,3), r ≥ 12). On 1610 generating tuples plus 257 braid images, only the split class and [−3] occur; [−3] occurs on two data. No [−7], [−21] or [−11]. H¹(⟨g⟩, Z[i]⁸) has no 7-torsion for any g. This replaces AJ-3's F3–F5 (`ak1-qi-we8-survey.py`; [note](research/notes/ak1-qi-we8-survey.md)). Extension to all components is CONDITIONAL on Severn's unproved local formula.
 - (COMPUTED / PROVED, unreviewed) The 18-point datum (𝓑, 𝓑, R¹⁶): 𝓑 is unique; m = 8, (4,4); split; not dominant (15 < 16). The period-map rank is 15 on the component of the explicit tuple T5 (degeneration certificate plus Schmid (4.12)) and ≥ 14 on the T0 component (`ak2-qi-18pt-eightfold.py`; [note](research/notes/ak2-qi-18pt-eightfold.md)).

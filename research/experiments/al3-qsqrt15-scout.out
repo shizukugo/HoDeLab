@@ -1,0 +1,741 @@
+AL3: K = Q(sqrt-15) cover scout.  All statements below are exact (COMPUTED) unless labelled otherwise.
+
+====================================================================================================
+PART 1. Cyclic covers y^m = prod_k (x - t_k)^{a_k}, 15 | m
+====================================================================================================
+Conventions (PROVED, standard Chevalley-Weil for cyclic covers of P^1): sum_k a_k = 0 mod m (no branching at oo).
+  Eigenspace V_j (j in Z/m, j != 0; zeta_m^j-eigenspace of the deck generator on H^1(C,C)):
+    dim V_j = #{k : m does not divide j a_k} - 2   (0 if that count is 0),
+    h^{1,0}_j = -1 + sum_k <-j a_k/m>,  h^{0,1}_j = -1 + sum_k <j a_k/m>   (<x> = fractional part; the
+    other orientation swaps j and -j, which changes nothing below).
+  For j of order d (j = (m/d) j', j' prime to d) these depend only on a_k mod d; the j of order d form the
+  primitive Q(zeta_d)-piece P_d, of Q-dimension phi(d) * n_d with n_d = #{k : d does not divide a_k} - 2, and P_d
+  depends only on the N_d = n_d + 2 points with d not dividing a_k, so its moduli are <= N_d - 3 = n_d - 1.
+  K = Q(sqrt-15) embeds in Q(zeta_d) iff 15 | d; sqrt-15 acts on V_j by chiK(j) sqrt-15, chiK(a) = (a/3)(a/5).
+LEMMA C1 (PROVED; asserted for all d = 15e <= 6000): 15 | d  =>  8 | phi(d).  Hence every K-stable sum of
+  pieces P_d (15 | d) has Q-dimension = 0 mod 8, never 12: no K-Weil SIXFOLD is a sum of cyclic isotypic pieces.
+  Moreover End^0(P_d) contains Q(zeta_d), of degree phi(d) >= 8 > 2, so the generic endomorphism field of any
+  K-piece coming from the mu_m-action is never exactly K.
+  m = 15: divisors d with 15 | d and K-dimension per unit of n_d (= phi(d)/2): d=15:phi=8,Kdim/n=4
+  m = 30: divisors d with 15 | d and K-dimension per unit of n_d (= phi(d)/2): d=15:phi=8,Kdim/n=4, d=30:phi=8,Kdim/n=4
+  m = 45: divisors d with 15 | d and K-dimension per unit of n_d (= phi(d)/2): d=15:phi=8,Kdim/n=4, d=45:phi=24,Kdim/n=12
+  m = 60: divisors d with 15 | d and K-dimension per unit of n_d (= phi(d)/2): d=15:phi=8,Kdim/n=4, d=30:phi=8,Kdim/n=4, d=60:phi=16,Kdim/n=8
+LEMMA C2 (PROVED; enumerated for 15 | d <= 600): a single piece of K-dimension 8 has (d, n_d) in [(15, 2), (30, 2), (60, 1)] ;
+  a sum of two pieces of K-dimension 4 each is (15, 1) + (30, 1).  All these have N_d <= 4 visible points.
+Exhaustive enumeration of K-dimension-8 cyclic pieces (all residue multisets; COMPUTED):
+  d = 15, n_d = 2, N_d = 4 visible points:   158 residue multisets; K-signatures [((0, 8), 1), ((1, 7), 12), ((2, 6), 18), ((3, 5), 24), ((4, 4), 48), ((5, 3), 24), ((6, 2), 18), ((7, 1), 12), ((8, 0), 1)];
+          with (4,4): 48; max period dimension sum h10_j h01_j among them = 4; moduli <= N_d - 3 = 1
+  d = 30, n_d = 2, N_d = 4 visible points:  1202 residue multisets; K-signatures [((0, 8), 1), ((1, 7), 12), ((2, 6), 98), ((3, 5), 216), ((4, 4), 548), ((5, 3), 216), ((6, 2), 98), ((7, 1), 12), ((8, 0), 1)];
+          with (4,4): 548; max period dimension sum h10_j h01_j among them = 4; moduli <= N_d - 3 = 1
+  d = 60, n_d = 1, N_d = 3 visible points:   600 residue multisets; K-signatures [((0, 8), 6), ((2, 6), 100), ((4, 4), 388), ((6, 2), 100), ((8, 0), 6)];
+          with (4,4): 388; max period dimension sum h10_j h01_j among them = 0; moduli <= N_d - 3 = 0
+  sum P_15 (n=1) + P_30 (n=1): 38 x 150 pairs, 1292 with K-signature (4,4); each piece rigid (N_d = 3): period dimension 0
+VERDICT PART 1 (COMPUTED/PROVED): sixfolds impossible (Q-dim 12 is not = 0 mod 8); eightfolds: every K-dim-8
+  cyclic piece or sum of pieces has period dimension <= 4 < 15 <= 16 and moduli <= 1, and generic End containing
+  Q(zeta_d) (degree >= 8).  No cyclic cover with 15 | m (any m, any r, any exponents) gives a dominant or
+  hypersurface family of K-Weil sixfolds or eightfolds with generic endomorphism field K.
+
+====================================================================================================
+PART 2. Character screen: irreducible chi with Q(chi) = K = Q(sqrt-15) exactly
+====================================================================================================
+LEMMA P (PROVED): if chi is K-valued and g acts as a pseudo-reflection (c(g) = 1) with eigenvalue lambda != 1,
+  then chi(g) = d - 1 + lambda lies in K, so lambda is a root of unity in K, lambda = -1: every pseudo-reflection
+  is a reflection of order 2 with age 1/2.  If c_min >= 2 then r <= sum c / 2 = d + 3 (sixfold), d + 4 (eightfold).
+Budgets (Severn, Cor. "Budget", as quoted in the AK/AJ notes; PROVED from CW): sixfold sum c = 2d + 6,
+  sum age_chi = d + 3, r >= 12; eightfold sum c = 2d + 8, sum age = d + 4, r >= 19 (dominant) or r = 18
+  (hypersurface).  r_bound = floor(sum c / c_min); r_dp = exact class-level maximum of r over multisets of
+  nontrivially acting classes with the required sum c and sum age (no product-one condition; an upper bound
+  for the achievable r).
+
+(i) SmallGroups: all groups of order n <= 1000 with 15 | n (every n = 15, 30, ..., 990, including n = 960):
+    15292 groups; 3790 pass the exact necessary filter (nonabelian, cyclic centre, a non-real class of element
+    order divisible by 15 -- necessary: chi(g) in K \ Q forces K in Q(zeta_ord(g)), so 15 | ord(g), and
+    g not conjugate to g^-1); for those, every faithful irreducible chi of degree > 1 with Q(chi) = K:
+    94 characters on 41 groups.
+    n   id   chi  d  structure                         Schur certificate          refl cmin r6bd r6dp r8bd r8dp
+    60     7   8  4  C15 : C4                          cyc+1(o=4)                   0   2    7    7    8    8
+    60     7   9  4  C15 : C4                          cyc+1(o=4)                   0   2    7    7    8    8
+   120     7  15  4  C3 : (C5 : C8)                    UNDECIDED                    0   4    3    0    4    4
+   120     7  16  4  C3 : (C5 : C8)                    UNDECIDED                    0   4    3    0    4    4
+   120    41  15  4  C2 x (C15 : C4)                   cyc+1(o=4)                   0   2    7    7    8    8
+   120    41  16  4  C2 x (C15 : C4)                   cyc+1(o=4)                   0   2    7    7    8    8
+   360   120   9  6  A5 : S3                           cyc+1(o=2)                   0   3    6    6    6    6
+   360   120  10  6  A5 : S3                           cyc+1(o=2)                   0   3    6    6    6    6
+   360   128  26  8  S3 x (C15 : C4)                   UNDECIDED                    0   4    5    5    6    6
+   360   128  27  8  S3 x (C15 : C4)                   UNDECIDED                    0   4    5    5    6    6
+   480   312  38  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    5    6    6
+   480   312  39  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    5    6    6
+   480   313  38  8  C3 : (C5 : ((C4 x C4) : C2))      UNDECIDED                    0   4    5    5    6    6
+   480   313  39  8  C3 : (C5 : ((C4 x C4) : C2))      UNDECIDED                    0   4    5    5    6    6
+   480   314  38  8  C3 : (C5 : (Q8 : C4))             UNDECIDED                    0   4    5    5    6    6
+   480   314  39  8  C3 : (C5 : (Q8 : C4))             UNDECIDED                    0   4    5    5    6    6
+   480   315  38  8  C3 : (C5 : ((C4 x C4) : C2))      UNDECIDED                    0   4    5    5    6    6
+   480   315  39  8  C3 : (C5 : ((C4 x C4) : C2))      UNDECIDED                    0   4    5    5    6    6
+   480   961  21  8  C5 : (SL(2,3) : C4)               UNDECIDED                    0   4    5    5    6    6
+   480   961  22  8  C5 : (SL(2,3) : C4)               UNDECIDED                    0   4    5    5    6    6
+   480   962  21  8  C5 : (SL(2,3) : C4)               sub(level 2, |S|=24)         0   4    5    5    6    6
+   480   962  22  8  C5 : (SL(2,3) : C4)               sub(level 2, |S|=24)         0   4    5    5    6    6
+   480  1005  38  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    0    6    6
+   480  1005  39  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    0    6    6
+   480  1012  38  8  C3 : (D8 x (C5 : C4))             UNDECIDED                    0   4    5    5    6    6
+   480  1012  39  8  C3 : (D8 x (C5 : C4))             UNDECIDED                    0   4    5    5    6    6
+   480  1066  44  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    0    6    6
+   480  1066  45  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    0    6    6
+   480  1067  44  8  D8 x (C15 : C4)                   UNDECIDED                    0   4    5    5    6    6
+   480  1067  45  8  D8 x (C15 : C4)                   UNDECIDED                    0   4    5    5    6    6
+   480  1068  44  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    0    6    6
+   480  1068  45  8  C3 : (C5 : ((C8 x C2) : C2))      UNDECIDED                    0   4    5    0    6    6
+   480  1069  44  8  Q8 x (C15 : C4)                   UNDECIDED                    0   4    5    5    6    6
+   480  1069  45  8  Q8 x (C15 : C4)                   UNDECIDED                    0   4    5    5    6    6
+   540    37  30 12  ((C3 x C3) : C3) : (C5 : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   540    37  31 12  ((C3 x C3) : C3) : (C5 : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   540    38  30 12  (C9 : C3) : (C5 : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   540    38  31 12  (C9 : C3) : (C5 : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   600   162  27  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   162  28  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   162  29  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   162  30  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   164  21  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   164  22  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   164  23  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   164  24  8  C3 : ((C5 x C5) : (C4 x C2))      UNDECIDED                    0   4    5    5    6    6
+   600   171  29  8  C3 : ((C5 x C5) : D8)             sub(level 2, |S|=8)          0   4    5    5    6    6
+   600   171  30  8  C3 : ((C5 x C5) : D8)             sub(level 2, |S|=8)          0   4    5    5    6    6
+   600   173  15  8  C3 : ((C5 x C5) : Q8)             sub(level 2, |S|=8)          0   4    5    5    6    6
+   600   173  16  8  C3 : ((C5 x C5) : Q8)             sub(level 2, |S|=8)          0   4    5    5    6    6
+   600   173  17  8  C3 : ((C5 x C5) : Q8)             sub(level 2, |S|=8)          0   4    5    5    6    6
+   600   173  18  8  C3 : ((C5 x C5) : Q8)             sub(level 2, |S|=8)          0   4    5    5    6    6
+   720   392  29 12  C5 : (((C2 x C2) : C9) : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   720   392  30 12  C5 : (((C2 x C2) : C9) : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   720   413  17  6  A5 : (C3 : C4)                    sub(level 2, |S|=40)         0   2    9    9   10   10
+   720   413  18  6  A5 : (C3 : C4)                    sub(level 2, |S|=40)         0   2    9    9   10   10
+   720   414   7  4  C3 : (C2 . S5 = SL(2,5) . C2)     UNDECIDED                    0   2    7    7    8    8
+   720   414   8  4  C3 : (C2 . S5 = SL(2,5) . C2)     UNDECIDED                    0   2    7    7    8    8
+   720   415   7  4  C3 : (SL(2,5) : C2)               UNDECIDED                    0   2    7    7    8    8
+   720   415   8  4  C3 : (SL(2,5) : C2)               UNDECIDED                    0   2    7    7    8    8
+   720   439  51  8  (C3 : C4) x (C15 : C4)            UNDECIDED                    0   4    5    5    6    6
+   720   439  52  8  (C3 : C4) x (C15 : C4)            UNDECIDED                    0   4    5    5    6    6
+   720   440  45  8  (C3 x C3) : ((C10 x C2) : C4)     UNDECIDED                    0   4    5    5    6    6
+   720   440  46  8  (C3 x C3) : ((C10 x C2) : C4)     UNDECIDED                    0   4    5    5    6    6
+   720   441  45  8  (C3 x C3) : (C20 : C4)            UNDECIDED                    0   4    5    5    6    6
+   720   441  46  8  (C3 x C3) : (C20 : C4)            UNDECIDED                    0   4    5    5    6    6
+   720   442  51  8  S3 x (C3 : (C5 : C8))             UNDECIDED                    0   4    5    0    6    6
+   720   442  52  8  S3 x (C3 : (C5 : C8))             UNDECIDED                    0   4    5    0    6    6
+   720   443  51  8  (C3 x C3) : (C5 : (C8 x C2))      UNDECIDED                    0   4    5    0    6    6
+   720   443  52  8  (C3 x C3) : (C5 : (C8 x C2))      UNDECIDED                    0   4    5    0    6    6
+   720   444  45  8  (C3 x C3) : ((C5 : C8) : C2)      UNDECIDED                    0   4    5    0    6    6
+   720   444  46  8  (C3 x C3) : ((C5 : C8) : C2)      UNDECIDED                    0   4    5    0    6    6
+   720   445  45  8  (C3 x C3) : ((C5 : C8) : C2)      UNDECIDED                    0   4    5    0    6    6
+   720   445  46  8  (C3 x C3) : ((C5 : C8) : C2)      UNDECIDED                    0   4    5    0    6    6
+   720   770  17  6  C2 x (A5 : S3)                    cyc+1(o=2)                   0   2    9    9   10   10
+   720   770  18  6  C2 x (A5 : S3)                    cyc+1(o=2)                   0   2    9    9   10   10
+   720   788  29 12  C5 : ((C3 x A4) : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   720   788  30 12  C5 : ((C3 x A4) : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   720   790  35 12  A4 x (C15 : C4)                   cyc+1(o=4)                   0   6    5    5    5    5
+   720   790  36 12  A4 x (C15 : C4)                   cyc+1(o=4)                   0   6    5    5    5    5
+   720   804  53  8  C2 x (S3 x (C15 : C4))            UNDECIDED                    0   4    5    5    6    6
+   720   804  54  8  C2 x (S3 x (C15 : C4))            UNDECIDED                    0   4    5    5    6    6
+   900    46  15 12  (C5 x C5) : (C9 : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   900    46  16 12  (C5 x C5) : (C9 : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   900    46  17 12  (C5 x C5) : (C9 : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   900    46  18 12  (C5 x C5) : (C9 : C4)             cyc+1(o=4)                   0   6    5    5    5    5
+   900    90  15 12  (C5 x C5) : ((C3 x C3) : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   900    90  16 12  (C5 x C5) : ((C3 x C3) : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   900    90  17 12  (C5 x C5) : ((C3 x C3) : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   900    90  18 12  (C5 x C5) : ((C3 x C3) : C4)      cyc+1(o=4)                   0   6    5    5    5    5
+   900    92  21 12  (C5 x C5) : (C3 x (C3 : C4))      cyc+1(o=4)                   0   6    5    5    5    5
+   900    92  22 12  (C5 x C5) : (C3 x (C3 : C4))      cyc+1(o=4)                   0   6    5    5    5    5
+   900    92  23 12  (C5 x C5) : (C3 x (C3 : C4))      cyc+1(o=4)                   0   6    5    5    5    5
+   900    92  24 12  (C5 x C5) : (C3 x (C3 : C4))      cyc+1(o=4)                   0   6    5    5    5    5
+  => max r (sixfold budget) = 9 < 12; max r (eightfold budget) = 10 < 18.  COMPUTED.
+
+(ii) CTblLib (GAP character table library, all 2392 tables up to duplicates; 1533 of them have 15 | order):
+    every irreducible character (faithful or not) with Q(chi) = K: 1020 characters on 189 tables.
+    pseudo-reflection classes (c = 1) over all 1020 characters: 0
+    largest r_bound: sixfold 9 (< 12), eightfold 10 (< 18)
+    characters of degree <= 64 (all rows; r_dp exact), and the rows with r6bd >= 7 of larger degree:
+    order        table                     chi   d  faithful refl cmin r6bd r6dp r8bd r8dp Schur certificate
+    60           (3xD10).2                    8    4 True       0    2    7    7    8    8 cyc+1(o=4)
+    60           (3xD10).2                    9    4 True       0    2    7    7    8    8 cyc+1(o=4)
+    120          (3x2.D10).2                 15    4 True       0    4    3    0    4    4 UNDECIDED
+    120          (3x2.D10).2                 16    4 False      0    2    7    7    8    8 cyc+1(o=8)
+    120          (3x2.D10).2                 17    4 False      0    2    7    7    8    8 cyc+1(o=8)
+    120          (3x2.D10).2                 18    4 True       0    4    3    0    4    4 UNDECIDED
+    240          (A4xD10).2                  12    4 False      0    2    7    7    8    8 cyc+1(o=4)
+    240          (A4xD10).2                  13    4 False      0    2    7    7    8    8 cyc+1(o=4)
+    360          (A5x3):2                     9    6 True       0    3    6    6    6    6 cyc+1(o=2)
+    360          (A5x3):2                    10    6 True       0    3    6    6    6    6 cyc+1(o=2)
+    720          (2.A5x3).2                  14    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    720          (2.A5x3).2                  15    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    720          (2.A5x3).2                  18    4 True       0    2    7    7    8    8 UNDECIDED
+    720          (2.A5x3).2                  19    4 True       0    2    7    7    8    8 UNDECIDED
+    1440         (A4xA5):2                   11    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    1440         (A4xA5):2                   12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    2160         (3xA6).2_1                  15   16 True       0    8    4    4    5    5 UNDECIDED
+    2160         (3xA6).2_1                  16   16 True       0    8    4    4    5    5 UNDECIDED
+    2160         3.A6.2_1                    12    6 True       0    3    6    6    6    6 cyc+1(o=2)
+    2160         3.A6.2_1                    13    6 True       0    3    6    6    6    6 cyc+1(o=2)
+    2880         2.(A5xA4).2                  9    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    2880         2.(A5xA4).2                 10    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    2880         2.(A5xA4).2                 23    8 True       0    4    5    5    6    6 UNDECIDED
+    2880         2.(A5xA4).2                 24    8 True       0    4    5    5    6    6 UNDECIDED
+    3000         5^(1+2):3:8                 13   20 True       0    8    5    5    6    6 cyc+1(o=8)
+    3000         5^(1+2):3:8                 14   20 True       0    8    5    5    6    6 cyc+1(o=8)
+    3000         5^(1+2):3:8                 16   20 True       0   12    3    3    4    4 UNDECIDED
+    3000         5^(1+2):3:8                 17   20 True       0   12    3    3    4    4 UNDECIDED
+    4320         (2.A6x3).2_1                21   16 False      0    8    4    4    5    5 UNDECIDED
+    4320         (2.A6x3).2_1                22   16 False      0    8    4    4    5    5 UNDECIDED
+    4320         (2.A6x3).2_1                27   16 True       0    8    4    4    5    5 UNDECIDED
+    4320         (2.A6x3).2_1                28   16 True       0    8    4    4    5    5 UNDECIDED
+    4320         2x3.S6                      23    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    4320         2x3.S6                      24    6 True       0    2    9    9   10   10 cyc+1(o=2)
+    4320         2x3.S6                      25    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    4320         2x3.S6                      26    6 True       0    2    9    9   10   10 cyc+1(o=2)
+    4320         6.A6.2_1                    18    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    4320         6.A6.2_1                    19    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    4320         6.A6.2_1                    25   24 True       0   12    4    0    4    4 UNDECIDED
+    4320         6.A6.2_1                    26   24 True       0   12    4    0    4    4 UNDECIDED
+    5760         2^4:(3xA5).2                 9    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    5760         2^4:(3xA5).2                10    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    8640         (A6xA4).2                   15   16 False      0    8    4    4    5    5 UNDECIDED
+    8640         (A6xA4).2                   16   16 False      0    8    4    4    5    5 UNDECIDED
+    9000         3x5^(1+2):3:8               37   20 False      0    8    5    5    6    6 cyc+1(o=8)
+    9000         3x5^(1+2):3:8               40   20 False      0    8    5    5    6    6 cyc+1(o=8)
+    9000         3x5^(1+2):3:8               46   20 False      0   12    3    3    4    4 UNDECIDED
+    9000         3x5^(1+2):3:8               49   20 False      0   12    3    3    4    4 UNDECIDED
+    12000        5^(1+2):4S4                 17   20 True       0    8    5    5    6    6 cyc+1(o=4)
+    12000        5^(1+2):4S4                 18   20 True       0    8    5    5    6    6 cyc+1(o=4)
+    12000        5^(1+2):4S4                 24   40 True       0   20    4    3    4    4 UNDECIDED
+    12000        5^(1+2):4S4                 25   40 True       0   20    4    3    4    4 UNDECIDED
+    12960        3.(3xM10):2                 25   16 False      0    6    6    6    6    6 UNDECIDED
+    12960        3.(3xM10):2                 26   16 False      0    6    6    6    6    6 UNDECIDED
+    12960        3.(3xM10):2                 27   16 False      0    8    4    4    5    5 UNDECIDED
+    12960        3.(3xM10):2                 28   16 False      0    8    4    4    5    5 UNDECIDED
+    12960        3.(3xM10):2                 36   32 True       0   16    4    4    4    4 UNDECIDED
+    12960        3.(3xM10):2                 37   32 True       0   16    4    4    4    4 UNDECIDED
+    12960        S3x3.S6                     34    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    12960        S3x3.S6                     35    6 False      0    2    9    9   10   10 cyc+1(o=2)
+    12960        S3x3.S6                     36   12 True       0    6    5    5    5    5 UNDECIDED
+    12960        S3x3.S6                     37    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    12960        S3x3.S6                     38    6 False      0    2    9    9   10   10 cyc+1(o=2)
+    12960        S3x3.S6                     39   12 True       0    6    5    5    5    5 UNDECIDED
+    17280        2.(A6xA4).2                 15   16 False      0    8    4    4    5    5 UNDECIDED
+    17280        2.(A6xA4).2                 16   16 False      0    8    4    4    5    5 UNDECIDED
+    17280        2.(A6xA4).2                 37   32 True       0   16    4    4    4    4 UNDECIDED
+    17280        2.(A6xA4).2                 38   32 True       0   16    4    4    4    4 UNDECIDED
+    20160        A8                           6   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    20160        A8                           7   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    20160        Alt(8)                      10   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    20160        Alt(8)                      11   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    23040        2^6:(3xA5):2                 9    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    23040        2^6:(3xA5):2                10    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    34560        2^4:3.S6                    12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    34560        2^4:3.S6                    13    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    40320        2.A8                         6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    40320        2.A8                         7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    40320        2.A8                        21   56 True       0   28    4    3    4    4 UNDECIDED
+    40320        2.A8                        22   56 True       0   28    4    3    4    4 UNDECIDED
+    40320        2.Alt(8)                    10   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    40320        2.Alt(8)                    11   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    40320        2.Alt(8)                    17   56 True       0   28    4    3    4    4 UNDECIDED
+    40320        2.Alt(8)                    18   56 True       0   28    4    3    4    4 UNDECIDED
+    40320        2xA8                        11   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    40320        2xA8                        12   21 True       0    9    5    5    5    5 cyc-1(o=2)
+    40320        2xA8                        13   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    40320        2xA8                        14   21 True       0    9    5    5    5    5 cyc-1(o=2)
+    48960        (3xL2(16):2).2              28   34 True       0   14    5    5    5    5 UNDECIDED
+    48960        (3xL2(16):2).2              29   34 True       0   16    4    3    4    4 cyc+1(o=4)
+    48960        (3xL2(16):2).2              30   34 True       0   14    5    5    5    5 UNDECIDED
+    48960        (3xL2(16):2).2              31   34 True       0   16    4    3    4    4 cyc+1(o=4)
+    58320        3^(1+4):2S5                 17   36 True       0   20    3    3    4    4 UNDECIDED
+    58320        3^(1+4):2S5                 18   36 True       0   20    3    3    4    4 UNDECIDED
+    58320        3^(1+4):2S5                 19   54 True       0   24    4    3    4    4 cyc+1(o=4)
+    58320        3^(1+4):2S5                 20   54 True       0   24    4    3    4    4 cyc+1(o=4)
+    60480        A8x3                        16   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    60480        A8x3                        19   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    120960       3x2.A8                      16   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    120960       3x2.A8                      19   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    120960       3x2.A8                      61   56 False      0   28    4    3    4    4 UNDECIDED
+    120960       3x2.A8                      64   56 False      0   28    4    3    4    4 UNDECIDED
+    120960       A8xS3                       16   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    120960       A8xS3                       17   21 False      0    9    5    5    5    5 cyc+1(o=3)
+    120960       A8xS3                       18   42 True       0   20    4    4    4    4 cyc+1(o=2)
+    120960       A8xS3                       19   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    120960       A8xS3                       20   21 False      0    9    5    5    5    5 cyc+1(o=3)
+    120960       A8xS3                       21   42 True       0   20    4    4    4    4 cyc+1(o=2)
+    138240       2^6:3.s6                    12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    138240       2^6:3.s6                    13    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    155520       3.ON.2N3                    27   36 True       0   16    4    4    5    5 cyc+1(o=8)
+    155520       3.ON.2N3                    28   36 True       0   16    4    4    5    5 cyc+1(o=8)
+    174960       3.3^(1+4):2S5               17   36 False      0   20    3    3    4    4 UNDECIDED
+    174960       3.3^(1+4):2S5               18   36 False      0   20    3    3    4    4 UNDECIDED
+    174960       3.3^(1+4):2S5               19   54 False      0   24    4    3    4    4 cyc+1(o=4)
+    174960       3.3^(1+4):2S5               20   54 False      0   24    4    3    4    4 cyc+1(o=4)
+    181440       A9                           3   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    181440       A9                           4   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    181440       Alt(9)                      12   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    181440       Alt(9)                      13   21 True       0   10    4    4    5    5 cyc+1(o=2)
+    322560       2^4.a8                       6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    322560       2^4.a8                       7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    322560       2^4:a8                       6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    322560       2^4:a8                       7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    349920       3^5:2S6                     32   16 False      0    8    4    4    5    5 UNDECIDED
+    349920       3^5:2S6                     33   16 False      0    8    4    4    5    5 UNDECIDED
+    349920       3^5:2S6                     34   16 False      0    8    4    4    5    5 UNDECIDED
+    349920       3^5:2S6                     35   16 False      0    8    4    4    5    5 UNDECIDED
+    362880       2.A9                         3   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    362880       2.A9                         4   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    362880       2.Alt(9)                    12   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    362880       2.Alt(9)                    13   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    362880       2xA9                         3   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    362880       2xA9                         4   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    362880       2xA9                        21   21 True       0    9    5    5    5    5 cyc+1(o=2)
+    362880       2xA9                        22   21 True       0    9    5    5    5    5 cyc+1(o=2)
+    368640       2^(2+8):(3xA5):2             9    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    368640       2^(2+8):(3xA5):2            10    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    368640       2^(4+6):(A5x3):2             9    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    368640       2^(4+6):(A5x3):2            10    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    544320       A9x3                         7   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    544320       A9x3                        10   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    725760       2x2.A9                       3   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    725760       2x2.A9                       4   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    725760       2x2.A9                      33   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    725760       2x2.A9                      34   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    737280       2^(1+8).2^2.(3xA5).2         9    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    737280       2^(1+8).2^2.(3xA5).2        10    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    933120       3^1+4:2^1+4.s5              35   54 True       0   24    4    4    4    4 cyc+1(o=4)
+    933120       3^1+4:2^1+4.s5              36   54 True       0   24    4    4    4    4 cyc+1(o=4)
+    1088640      2.A9x3                       7   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    1088640      2.A9x3                      10   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    1088640      A9xS3                        7   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    1088640      A9xS3                        8   21 False      0    9    5    5    5    5 cyc+1(o=3)
+    1088640      A9xS3                        9   42 True       0   20    4    4    4    4 cyc+1(o=2)
+    1088640      A9xS3                       10   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    1088640      A9xS3                       11   21 False      0    9    5    5    5    5 cyc+1(o=3)
+    1088640      A9xS3                       12   42 True       0   20    4    4    4    4 cyc+1(o=2)
+    1290240      2^6:A8                       6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1290240      2^6:A8                       7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1837080      P27/G1/L1/V1/ext3           57  126 True       0   36    7    -    7    - UNDECIDED
+    1837080      P27/G1/L1/V1/ext3           58  126 True       0   36    7    -    7    - UNDECIDED
+    2177280      2.A9xS3                      7   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    2177280      2.A9xS3                      8   21 False      0    9    5    5    5    5 cyc+1(o=3)
+    2177280      2.A9xS3                      9   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    2177280      2.A9xS3                     10   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    2177280      2.A9xS3                     11   21 False      0    9    5    5    5    5 cyc+1(o=3)
+    2177280      2.A9xS3                     12   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    2211840      (3x2^(2+8):(A5xS3)).2       76    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    2211840      (3x2^(2+8):(A5xS3)).2       77    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    2211840      (3x2^(2+8):(A5xS3)).2       81    6 False      0    2    9    9   10   10 cyc+1(o=2)
+    2211840      (3x2^(2+8):(A5xS3)).2       82    6 False      0    2    9    9   10   10 cyc+1(o=2)
+    2211840      (3x2^(2+8):(A5xS3)).2       86   12 False      0    6    5    5    5    5 UNDECIDED
+    2211840      (3x2^(2+8):(A5xS3)).2       87   12 False      0    6    5    5    5    5 UNDECIDED
+    2211840      2^(4+6):3S6                 12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    2211840      2^(4+6):3S6                 13    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    2580480      2^(1+6)_+.A8                 6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    2580480      2^(1+6)_+.A8                 7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    2580480      P31/G1/L1/V1/ext2            6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    2580480      P31/G1/L1/V1/ext2            7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    3110400      (A5xU4(2)):2                27   30 True       0   12    5    5    5    5 cyc+1(o=2)
+    3110400      (A5xU4(2)):2                28   30 True       0   12    5    5    5    5 cyc+1(o=2)
+    3110400      (A5xU4(2)):2                30   60 True       0   24    5    5    5    5 UNDECIDED
+    3110400      (A5xU4(2)):2                31   60 True       0   24    5    5    5    5 UNDECIDED
+    5160960      (2x2^(1+6)_+).A8             6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    5160960      (2x2^(1+6)_+).A8             7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    6635520      (3x2^(4+6):3A6).2           12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    6635520      (3x2^(4+6):3A6).2           13    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    6635520      (3x2^(4+6):3A6).2           62   16 False      0    8    4    4    5    5 UNDECIDED
+    6635520      (3x2^(4+6):3A6).2           63   16 False      0    8    4    4    5    5 UNDECIDED
+    6635520      (3x2^(4+6):3A6).2           66    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    6635520      (3x2^(4+6):3A6).2           67    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    6635520      (3x2^(4+6):3A6).2           71    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    6635520      (3x2^(4+6):3A6).2           72    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    10321920     2^5.2^4.L4(2)                6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    10321920     2^5.2^4.L4(2)                7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    10321920     2^5.2^4.L4(2)               32   56 False      0   28    4    3    4    4 UNDECIDED
+    10321920     2^5.2^4.L4(2)               33   56 False      0   28    4    3    4    4 UNDECIDED
+    20643840     2^10.A8                      6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    20643840     2^10.A8                      7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    30965760     P2L62                       12   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    30965760     P2L62                       13   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    30965760     P2L62                       15   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    30965760     P2L62                       16   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    30965760     P2L62                       24   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    30965760     P2L62                       25   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    41287680     2^1+4+6.a8                 108   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    41287680     2^1+4+6.a8                 109   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    44089920     P31/G1/L1/V1/ext3            6   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    44089920     P31/G1/L1/V1/ext3            7   21 False      0   10    4    4    5    5 cyc+1(o=3)
+    44089920     P31/G1/L1/V1/ext3           82  448 True       0  112    8    -    8    - UNDECIDED
+    44089920     P31/G1/L1/V1/ext3           83  448 True       0  112    8    -    8    - UNDECIDED
+    46448640     2^8.A9                       3   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    46448640     2^8.A9                       4   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    46448640     2^8.A9                      31  189 True       0   42    9    -    9    - cyc+1(o=2)
+    46448640     2^8.A9                      32  189 True       0   42    9    -    9    - cyc+1(o=2)
+    53084160     2^12.(S3x3S6)               12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    53084160     2^12.(S3x3S6)               13    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    53084160     2^12.(S3x3S6)               25    6 False      0    2    9    9   10   10 cyc+1(o=2)
+    53084160     2^12.(S3x3S6)               26    6 False      0    2    9    9   10   10 cyc+1(o=2)
+    53084160     2^12.(S3x3S6)               36   12 False      0    6    5    5    5    5 UNDECIDED
+    53084160     2^12.(S3x3S6)               37   12 False      0    6    5    5    5    5 UNDECIDED
+    53084160     2^12.(S3x3S6)               81  216 True       0   48    9    -    9    - UNDECIDED
+    53084160     2^12.(S3x3S6)               82  216 True       0   48    9    -    9    - UNDECIDED
+    92897280     2^1+8.a9                     3   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    92897280     2^1+8.a9                     4   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    185794560    2^1+8.2.A9                   3   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    185794560    2^1+8.2.A9                   4   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    301397760    3.J3.2                      31   36 True       0   16    4    4    5    5 UNDECIDED
+    301397760    3.J3.2                      32   36 True       0   16    4    4    5    5 UNDECIDED
+    849346560    2^(4+12).(S3x3S6)           12    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    849346560    2^(4+12).(S3x3S6)           13    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    849346560    2^(4+12).(S3x3S6)           25    6 False      0    2    9    9   10   10 cyc+1(o=4)
+    849346560    2^(4+12).(S3x3S6)           26    6 False      0    2    9    9   10   10 cyc+1(o=4)
+    849346560    2^(4+12).(S3x3S6)           36   12 False      0    6    5    5    5    5 UNDECIDED
+    849346560    2^(4+12).(S3x3S6)           37   12 False      0    6    5    5    5    5 UNDECIDED
+    849346560    2^(4+12).(S3x3S6)           81  216 False      0   48    9    -    9    - UNDECIDED
+    849346560    2^(4+12).(S3x3S6)           82  216 False      0   48    9    -    9    - UNDECIDED
+    1698693120   2.2^(4+12).(S3x3S6)         12    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    1698693120   2.2^(4+12).(S3x3S6)         13    6 False      0    3    6    6    6    6 cyc+1(o=4)
+    1698693120   2.2^(4+12).(S3x3S6)         25    6 False      0    2    9    9   10   10 cyc+1(o=4)
+    1698693120   2.2^(4+12).(S3x3S6)         26    6 False      0    2    9    9   10   10 cyc+1(o=4)
+    1698693120   2.2^(4+12).(S3x3S6)         36   12 False      0    6    5    5    5    5 UNDECIDED
+    1698693120   2.2^(4+12).(S3x3S6)         37   12 False      0    6    5    5    5    5 UNDECIDED
+    1698693120   2.2^(4+12).(S3x3S6)         81  216 False      0   48    9    -    9    - UNDECIDED
+    1698693120   2.2^(4+12).(S3x3S6)         82  216 False      0   48    9    -    9    - UNDECIDED
+    1981808640   2^(2+12):(A8xS3)            16   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1981808640   2^(2+12):(A8xS3)            17   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    1981808640   2^(2+12):(A8xS3)            18   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    1981808640   2^(2+12):(A8xS3)            19   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1981808640   2^(2+12):(A8xS3)            20   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    1981808640   2^(2+12):(A8xS3)            21   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    1981808640   2^(6+8).(S3xA8)              6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1981808640   2^(6+8).(S3xA8)              7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1981808640   2^(6+8).(S3xA8)             20   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    1981808640   2^(6+8).(S3xA8)             21   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    1981808640   2^(6+8).(S3xA8)             34   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    1981808640   2^(6+8).(S3xA8)             35   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    3963617280   2.2^(2+12):(A8xS3)          16   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    3963617280   2.2^(2+12):(A8xS3)          17   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2.2^(2+12):(A8xS3)          18   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    3963617280   2.2^(2+12):(A8xS3)          19   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    3963617280   2.2^(2+12):(A8xS3)          20   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2.2^(2+12):(A8xS3)          21   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)              6   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)              7   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             20   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             21   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             34   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             35   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             93   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             94   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             95   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)             96   21 False      0    9    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)            104   42 False      0   18    5    5    5    5 cyc+1(o=2)
+    3963617280   2^(7+8).(S3xA8)            105   42 False      0   18    5    5    5    5 cyc+1(o=2)
+    13774950720  3^2.3^4.3^8.(A5x2A4).2      14    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    13774950720  3^2.3^4.3^8.(A5x2A4).2      15    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    13774950720  3^2.3^4.3^8.(A5x2A4).2      25   12 False      0    4    7    7    8    8 UNDECIDED
+    13774950720  3^2.3^4.3^8.(A5x2A4).2      26   12 False      0    4    7    7    8    8 UNDECIDED
+    13872660480  2^12:(L4(2)xL3(2))          11   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    13872660480  2^12:(L4(2)xL3(2))          12   21 False      0   10    4    4    5    5 cyc+1(o=2)
+    1307674368000 2.Alt(15)                  134   64 True       0   32    4    3    4    4 UNDECIDED
+    1307674368000 2.Alt(15)                  135   64 True       0   32    4    3    4    4 UNDECIDED
+    10736731045232640 [2^30].L5(2)               416 5208 False      0 1344    7    -    7    - UNDECIDED
+    10736731045232640 [2^30].L5(2)               417 5208 False      0 1344    7    -    7    - UNDECIDED
+    199495389743677440 2^[39].(L3(2)x3.S6)         12    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    199495389743677440 2^[39].(L3(2)x3.S6)         13    6 False      0    3    6    6    6    6 cyc+1(o=2)
+    199495389743677440 2^[39].(L3(2)x3.S6)         60   36 False      0   12    6    6    6    6 UNDECIDED
+    199495389743677440 2^[39].(L3(2)x3.S6)         61   36 False      0   12    6    6    6    6 UNDECIDED
+    199495389743677440 2^[39].(L3(2)x3.S6)         76   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    199495389743677440 2^[39].(L3(2)x3.S6)         77   42 False      0   20    4    4    4    4 cyc+1(o=2)
+    199495389743677440 2^[39].(L3(2)x3.S6)         92   48 False      0   24    4    4    4    4 UNDECIDED
+    199495389743677440 2^[39].(L3(2)x3.S6)         93   48 False      0   24    4    4    4    4 UNDECIDED
+    histogram of r6bd over all 1020 characters: [(3, 56), (4, 784), (5, 62), (6, 82), (7, 14), (8, 2), (9, 20)]
+
+(iii) imprimitive reflection groups G(m,p,n) (as permutation groups C_m wr S_n):
+    G(30,1,2)    |G| = 1800    classes 495   characters with Q(chi) = K: 0
+    G(15,15,3)   |G| = 1350    classes 64    characters with Q(chi) = K: 0
+    G(15,5,3)    |G| = 4050    classes 184   characters with Q(chi) = K: 0
+    G(15,3,3)    |G| = 6750    classes 320   characters with Q(chi) = K: 0
+    G(15,1,3)    |G| = 20250   classes 920   characters with Q(chi) = K: 0
+    G(30,30,3)   |G| = 5400    classes 199   characters with Q(chi) = K: 0
+    G(30,15,3)   |G| = 10800   classes 398   characters with Q(chi) = K: 0
+    G(30,10,3)   |G| = 16200   classes 589   characters with Q(chi) = K: 0
+VERDICT PART 2 (COMPUTED on the stated search space): no (G, chi) with Q(chi) = K reaches r >= 12 in the sixfold
+  budget or r >= 18 in the eightfold budget; no K-valued character in the space has a pseudo-reflection.
+  Maximal achievable family dimension r - 3 <= 6 (sixfold budget), <= 7 (eightfold budget).
+
+====================================================================================================
+PART 3. rStation 115 descent groups over K: G27 and W(H4) x mu3 (F = Q(sqrt-3, sqrt5))
+====================================================================================================
+Setting (CITED, rStation 115 Sections 2.1-2.4, Thm 3): V = Ind_H^G U on B = P^1, B' = C/H of genus 0, U-local
+  system on B' with N' points, sum_i r_i = 6 + 2u', budget sum (r_i - 1) <= 2u' - 5; the period map of the
+  K-Weil part H^1(B, V) = H^1_par(B', U) factors through the Hurwitz space of (B', U), of dimension N' - 3.
+Conventions here: U^a = Galois conjugate by zeta_15 -> zeta_15^a (a = 2 restricts to the generator sigma of
+  Gal(F/K); a = 4 is trivial on F); h10(U^a) = -u' + sum of ages (CW, rStation 115 (CW)).
+  G27 order 2160 ; reflection representation over Q(zeta15); entries in F: true
+  CASE a:G27 |G''| = 2160 u' = 3 classes 34 exponent 60 budget sum(r_i - 1) <= 1
+  KCHARS a:G27 irreducibles with field exactly K: 0
+  CL a:G27 L1 ord 1 rank 0 size 1 inR true spec (0,0,0) minage/maxage over Galois 0/0
+  CL a:G27 L2 ord 2 rank 1 size 45 inR true spec (0,0,1/2) minage/maxage over Galois 1/2/1/2
+  CL a:G27 L3 ord 2 rank 2 size 45 inR true spec (0,1/2,1/2) minage/maxage over Galois 1/1
+  CL a:G27 L4 ord 3 rank 2 size 120 inR true spec (0,1/3,2/3) minage/maxage over Galois 1/1
+  CL a:G27 L5 ord 3 rank 2 size 120 inR true spec (0,1/3,2/3) minage/maxage over Galois 1/1
+  CL a:G27 L6 ord 4 rank 2 size 90 inR true spec (0,1/4,3/4) minage/maxage over Galois 1/1
+  CL a:G27 L7 ord 5 rank 2 size 72 inR true spec (0,1/5,4/5) minage/maxage over Galois 1/1
+  CL a:G27 L8 ord 5 rank 2 size 72 inR true spec (0,2/5,3/5) minage/maxage over Galois 1/1
+  REFL a:G27 classes [ 2 ] total reflections 45 orders [ 2 ]
+  MSETS a:G27 7
+  MSET a:G27 nonrefl [  ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 12 ; Hurwitz dim N'-3 = 9 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 63857943132795945
+  WIT a:G27 [  ] sample 1 tries 24 product=1 true generates true positions [ 2, 2, 22, 34, 8, 39, 2, 11, 7, 36, 19, 3 ]
+  H1PAR a:G27 sample 1 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MON a:G27 sample 1 braid-move 0 twists [ [ 1, 2 ], [ 2, 5 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-6*E(5)-10*E(5)^2-10*E(5)^3-6*E(5)^4)*x_1+1
+  MON a:G27 sample 1 braid-move 0 twists [ [ 1, 3 ], [ 2, 5 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-6*E(5)-10*E(5)^2-10*E(5)^3-6*E(5)^4)*x_1+1
+  MONSUM a:G27 sample 1 braid-move 0 candidate intervals 20 overlapping pairs 42 tried 3 ; total with P0 not in K[x]: 2
+  WIT a:G27 [  ] sample 2 tries 20 product=1 true generates true positions [ 18, 41, 44, 26, 19, 14, 37, 13, 6, 25, 11, 18 ]
+  H1PAR a:G27 sample 2 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MONSUM a:G27 sample 2 braid-move 0 candidate intervals 16 overlapping pairs 24 tried 24 ; total with P0 not in K[x]: 0
+  H1PAR a:G27 sample 2 braid-move 1 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MON a:G27 sample 2 braid-move 1 twists [ [ 1, 6 ], [ 4, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-4*E(5)-2*E(5)^2-2*E(5)^3-4*E(5)^4)*x_1+1
+  MON a:G27 sample 2 braid-move 1 twists [ [ 1, 6 ], [ 6, 11 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-6*E(5)^2-6*E(5)^3-10*E(5)^4)*x_1+1
+  MONSUM a:G27 sample 2 braid-move 1 candidate intervals 29 overlapping pairs 113 tried 13 ; total with P0 not in K[x]: 2
+  WIT a:G27 [  ] sample 3 tries 12 product=1 true generates true positions [ 26, 31, 15, 17, 38, 42, 11, 24, 16, 11, 45, 7 ]
+  H1PAR a:G27 sample 3 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MON a:G27 sample 3 braid-move 0 twists [ [ 1, 4 ], [ 4, 11 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-2*E(5)-4*E(5)^2-4*E(5)^3-2*E(5)^4)*x_1+1
+  MON a:G27 sample 3 braid-move 0 twists [ [ 1, 6 ], [ 3, 8 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-6*E(5)-2*E(5)^2-2*E(5)^3-6*E(5)^4)*x_1+1
+  MONSUM a:G27 sample 3 braid-move 0 candidate intervals 22 overlapping pairs 64 tried 12 ; total with P0 not in K[x]: 2
+  WIT a:G27 [  ] sample 4 tries 15 product=1 true generates true positions [ 8, 16, 8, 28, 45, 3, 33, 7, 34, 44, 22, 36 ]
+  H1PAR a:G27 sample 4 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MON a:G27 sample 4 braid-move 0 twists [ [ 1, 6 ], [ 5, 10 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-16*E(5)^2-16*E(5)^3-10*E(5)^4)*x_1+1
+  MON a:G27 sample 4 braid-move 0 twists [ [ 5, 10 ], [ 7, 12 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-16*E(5)^2-16*E(5)^3-10*E(5)^4)*x_1+1
+  MONSUM a:G27 sample 4 braid-move 0 candidate intervals 20 overlapping pairs 36 tried 27 ; total with P0 not in K[x]: 2
+  WIT a:G27 [  ] sample 5 tries 4 product=1 true generates true positions [ 35, 8, 20, 43, 30, 3, 45, 2, 16, 26, 5, 32 ]
+  H1PAR a:G27 sample 5 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MON a:G27 sample 5 braid-move 0 twists [ [ 1, 6 ], [ 2, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-2*E(5)-2*E(5)^4)*x_1+1
+  MON a:G27 sample 5 braid-move 0 twists [ [ 1, 6 ], [ 2, 9 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-6*E(5)-10*E(5)^2-10*E(5)^3-6*E(5)^4)*x_1+1
+  MONSUM a:G27 sample 5 braid-move 0 candidate intervals 24 overlapping pairs 66 tried 5 ; total with P0 not in K[x]: 2
+  WIT a:G27 [  ] sample 6 tries 1 product=1 true generates true positions [ 10, 3, 26, 40, 25, 12, 10, 20, 2, 32, 6, 12 ]
+  H1PAR a:G27 sample 6 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6
+  MON a:G27 sample 6 braid-move 0 twists [ [ 1, 4 ], [ 2, 5 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-4*E(5)-2*E(5)^2-2*E(5)^3-4*E(5)^4)*x_1+1
+  MON a:G27 sample 6 braid-move 0 twists [ [ 1, 4 ], [ 3, 6 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-18*E(5)-8*E(5)^2-8*E(5)^3-18*E(5)^4)*x_1+1
+  MONSUM a:G27 sample 6 braid-move 0 candidate intervals 29 overlapping pairs 112 tried 8 ; total with P0 not in K[x]: 2
+  MSET a:G27 nonrefl [ 3 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 1419063088114980
+  WIT a:G27 [ 3 ] sample 1 tries 11 product=1 true generates true positions [ 27, 41, 7, 11, 8, 23, 3, 13, 10, 9, 42 ]
+  MSET a:G27 nonrefl [ 4 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 3783409024197960
+  WIT a:G27 [ 4 ] sample 1 tries 39 product=1 true generates true positions [ 110, 43, 2, 16, 12, 34, 22, 16, 39, 19, 42 ]
+  MSET a:G27 nonrefl [ 5 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 3783409024197960
+  WIT a:G27 [ 5 ] sample 1 tries 33 product=1 true generates true positions [ 76, 25, 43, 9, 23, 36, 25, 28, 7, 23, 25 ]
+  MSET a:G27 nonrefl [ 6 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 2838126176229960
+  WIT a:G27 [ 6 ] sample 1 tries 1 product=1 true generates true positions [ 43, 45, 5, 37, 31, 39, 38, 5, 12, 35, 9 ]
+  MSET a:G27 nonrefl [ 7 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 2270733890625000
+  WIT a:G27 [ 7 ] sample 1 tries 10 product=1 true generates true positions [ 2, 18, 35, 38, 26, 2, 43, 4, 11, 35, 35 ]
+  MSET a:G27 nonrefl [ 8 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 0 ; h10(U^a) over all a = [ 3 ] ; product-one count = 2270733890625000
+  WIT a:G27 [ 8 ] sample 1 tries 8 product=1 true generates true positions [ 6, 37, 26, 23, 30, 4, 1, 1, 45, 31, 20 ]
+  W(H4) order 14400 ; W(H4) x mu3 order 43200 ; -1 in W(H4): true
+  CASE c:W(H4)xmu3 |G''| = 43200 u' = 4 classes 102 exponent 60 budget sum(r_i - 1) <= 3
+  KCHARS c:W(H4)xmu3 irreducibles with field exactly K: 0
+  CL c:W(H4)xmu3 L1 ord 1 rank 0 size 1 inR true spec (0,0,0,0) minage/maxage over Galois 0/0
+  CL c:W(H4)xmu3 L2 ord 2 rank 1 size 60 inR true spec (0,0,0,1/2) minage/maxage over Galois 1/2/1/2
+  CL c:W(H4)xmu3 L3 ord 2 rank 2 size 450 inR true spec (0,0,1/2,1/2) minage/maxage over Galois 1/1
+  CL c:W(H4)xmu3 L4 ord 3 rank 2 size 40 inR false spec (0,0,1/3,1/3) minage/maxage over Galois 2/3/4/3
+  CL c:W(H4)xmu3 L5 ord 3 rank 2 size 40 inR false spec (0,0,2/3,2/3) minage/maxage over Galois 2/3/4/3
+  CL c:W(H4)xmu3 L6 ord 3 rank 2 size 400 inR true spec (0,0,1/3,2/3) minage/maxage over Galois 1/1
+  CL c:W(H4)xmu3 L7 ord 5 rank 2 size 144 inR true spec (0,0,1/5,4/5) minage/maxage over Galois 1/1
+  CL c:W(H4)xmu3 L8 ord 5 rank 2 size 144 inR true spec (0,0,2/5,3/5) minage/maxage over Galois 1/1
+  CL c:W(H4)xmu3 L9 ord 2 rank 3 size 60 inR true spec (0,1/2,1/2,1/2) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L10 ord 3 rank 3 size 400 inR false spec (0,1/3,1/3,2/3) minage/maxage over Galois 4/3/5/3
+  CL c:W(H4)xmu3 L11 ord 3 rank 3 size 400 inR false spec (0,1/3,2/3,2/3) minage/maxage over Galois 4/3/5/3
+  CL c:W(H4)xmu3 L12 ord 4 rank 3 size 1800 inR true spec (0,1/4,1/2,3/4) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L13 ord 6 rank 3 size 1200 inR true spec (0,1/3,1/2,2/3) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L14 ord 6 rank 3 size 1200 inR false spec (0,1/3,2/3,5/6) minage/maxage over Galois 7/6/11/6
+  CL c:W(H4)xmu3 L15 ord 6 rank 3 size 1200 inR true spec (0,1/6,1/2,5/6) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L16 ord 6 rank 3 size 1200 inR false spec (0,1/6,1/3,2/3) minage/maxage over Galois 7/6/11/6
+  CL c:W(H4)xmu3 L17 ord 10 rank 3 size 720 inR true spec (0,1/10,1/2,9/10) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L18 ord 10 rank 3 size 720 inR true spec (0,1/5,1/2,4/5) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L19 ord 10 rank 3 size 720 inR true spec (0,2/5,1/2,3/5) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L20 ord 10 rank 3 size 720 inR true spec (0,3/10,1/2,7/10) minage/maxage over Galois 3/2/3/2
+  CL c:W(H4)xmu3 L21 ord 2 rank 4 size 1 inR true spec (1/2,1/2,1/2,1/2) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L22 ord 3 rank 4 size 1 inR false spec (1/3,1/3,1/3,1/3) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L23 ord 3 rank 4 size 1 inR false spec (2/3,2/3,2/3,2/3) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L24 ord 3 rank 4 size 40 inR true spec (1/3,1/3,2/3,2/3) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L25 ord 4 rank 4 size 60 inR true spec (1/4,1/4,3/4,3/4) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L26 ord 5 rank 4 size 24 inR true spec (1/5,1/5,4/5,4/5) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L27 ord 5 rank 4 size 24 inR true spec (2/5,2/5,3/5,3/5) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L28 ord 5 rank 4 size 288 inR true spec (1/5,2/5,3/5,4/5) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L29 ord 6 rank 4 size 1 inR false spec (1/6,1/6,1/6,1/6) minage/maxage over Galois 2/3/10/3
+  CL c:W(H4)xmu3 L30 ord 6 rank 4 size 1 inR false spec (5/6,5/6,5/6,5/6) minage/maxage over Galois 2/3/10/3
+  CL c:W(H4)xmu3 L31 ord 6 rank 4 size 40 inR false spec (1/2,1/2,5/6,5/6) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L32 ord 6 rank 4 size 40 inR false spec (1/6,1/6,1/2,1/2) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L33 ord 6 rank 4 size 40 inR true spec (1/6,1/6,5/6,5/6) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L34 ord 6 rank 4 size 60 inR false spec (1/3,1/3,1/3,5/6) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L35 ord 6 rank 4 size 60 inR false spec (1/3,5/6,5/6,5/6) minage/maxage over Galois 7/6/17/6
+  CL c:W(H4)xmu3 L36 ord 6 rank 4 size 60 inR false spec (1/6,1/6,1/6,2/3) minage/maxage over Galois 7/6/17/6
+  CL c:W(H4)xmu3 L37 ord 6 rank 4 size 60 inR false spec (1/6,2/3,2/3,2/3) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L38 ord 6 rank 4 size 400 inR true spec (1/6,1/2,1/2,5/6) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L39 ord 6 rank 4 size 400 inR false spec (1/6,1/2,5/6,5/6) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L40 ord 6 rank 4 size 400 inR false spec (1/6,1/6,1/2,5/6) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L41 ord 6 rank 4 size 450 inR false spec (1/3,1/3,5/6,5/6) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L42 ord 6 rank 4 size 450 inR false spec (1/6,1/6,2/3,2/3) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L43 ord 6 rank 4 size 1200 inR false spec (1/6,1/2,2/3,5/6) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L44 ord 6 rank 4 size 1200 inR false spec (1/6,1/3,1/2,5/6) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L45 ord 10 rank 4 size 24 inR true spec (1/10,1/10,9/10,9/10) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L46 ord 10 rank 4 size 24 inR true spec (3/10,3/10,7/10,7/10) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L47 ord 10 rank 4 size 144 inR true spec (1/10,1/2,1/2,9/10) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L48 ord 10 rank 4 size 144 inR true spec (3/10,1/2,1/2,7/10) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L49 ord 10 rank 4 size 288 inR true spec (1/10,3/10,7/10,9/10) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L50 ord 12 rank 4 size 60 inR false spec (1/12,1/12,7/12,7/12) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L51 ord 12 rank 4 size 60 inR false spec (5/12,5/12,11/12,11/12) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L52 ord 12 rank 4 size 1200 inR false spec (1/12,1/4,7/12,3/4) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L53 ord 12 rank 4 size 1200 inR true spec (1/12,5/12,7/12,11/12) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L54 ord 12 rank 4 size 1200 inR false spec (1/4,5/12,3/4,11/12) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L55 ord 12 rank 4 size 1800 inR false spec (1/12,1/3,7/12,5/6) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L56 ord 12 rank 4 size 1800 inR false spec (1/6,5/12,2/3,11/12) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L57 ord 15 rank 4 size 24 inR false spec (1/15,1/15,4/15,4/15) minage/maxage over Galois 2/3/10/3
+  CL c:W(H4)xmu3 L58 ord 15 rank 4 size 24 inR false spec (11/15,11/15,14/15,14/15) minage/maxage over Galois 2/3/10/3
+  CL c:W(H4)xmu3 L59 ord 15 rank 4 size 24 inR false spec (2/15,2/15,8/15,8/15) minage/maxage over Galois 2/3/10/3
+  CL c:W(H4)xmu3 L60 ord 15 rank 4 size 24 inR false spec (7/15,7/15,13/15,13/15) minage/maxage over Galois 2/3/10/3
+  CL c:W(H4)xmu3 L61 ord 15 rank 4 size 144 inR false spec (1/15,4/15,2/3,2/3) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L62 ord 15 rank 4 size 144 inR false spec (1/3,1/3,11/15,14/15) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L63 ord 15 rank 4 size 144 inR false spec (2/15,1/3,1/3,8/15) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L64 ord 15 rank 4 size 144 inR false spec (7/15,2/3,2/3,13/15) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L65 ord 15 rank 4 size 288 inR false spec (1/15,4/15,7/15,13/15) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L66 ord 15 rank 4 size 288 inR false spec (2/15,8/15,11/15,14/15) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L67 ord 15 rank 4 size 480 inR true spec (1/15,4/15,11/15,14/15) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L68 ord 15 rank 4 size 480 inR false spec (1/15,4/15,2/5,3/5) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L69 ord 15 rank 4 size 480 inR false spec (1/5,7/15,4/5,13/15) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L70 ord 15 rank 4 size 480 inR false spec (2/15,1/5,8/15,4/5) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L71 ord 15 rank 4 size 480 inR true spec (2/15,7/15,8/15,13/15) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L72 ord 15 rank 4 size 480 inR false spec (2/5,3/5,11/15,14/15) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L73 ord 20 rank 4 size 720 inR true spec (1/20,9/20,11/20,19/20) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L74 ord 20 rank 4 size 720 inR true spec (3/20,7/20,13/20,17/20) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L75 ord 30 rank 4 size 24 inR false spec (1/30,1/30,19/30,19/30) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L76 ord 30 rank 4 size 24 inR false spec (11/30,11/30,29/30,29/30) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L77 ord 30 rank 4 size 24 inR false spec (17/30,17/30,23/30,23/30) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L78 ord 30 rank 4 size 24 inR false spec (7/30,7/30,13/30,13/30) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L79 ord 30 rank 4 size 144 inR false spec (1/30,19/30,5/6,5/6) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L80 ord 30 rank 4 size 144 inR false spec (1/6,1/6,11/30,29/30) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L81 ord 30 rank 4 size 144 inR false spec (1/6,1/6,17/30,23/30) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L82 ord 30 rank 4 size 144 inR false spec (7/30,13/30,5/6,5/6) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L83 ord 30 rank 4 size 288 inR false spec (1/30,7/30,13/30,19/30) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L84 ord 30 rank 4 size 288 inR false spec (11/30,17/30,23/30,29/30) minage/maxage over Galois 4/3/8/3
+  CL c:W(H4)xmu3 L85 ord 30 rank 4 size 480 inR false spec (1/10,17/30,23/30,9/10) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L86 ord 30 rank 4 size 480 inR false spec (1/10,7/30,13/30,9/10) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L87 ord 30 rank 4 size 480 inR true spec (1/30,11/30,19/30,29/30) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L88 ord 30 rank 4 size 480 inR false spec (1/30,3/10,19/30,7/10) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L89 ord 30 rank 4 size 480 inR false spec (3/10,11/30,7/10,29/30) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L90 ord 30 rank 4 size 480 inR true spec (7/30,13/30,17/30,23/30) minage/maxage over Galois 2/2
+  CL c:W(H4)xmu3 L91 ord 30 rank 4 size 720 inR false spec (1/15,1/6,4/15,2/3) minage/maxage over Galois 7/6/17/6
+  CL c:W(H4)xmu3 L92 ord 30 rank 4 size 720 inR false spec (1/3,11/15,5/6,14/15) minage/maxage over Galois 7/6/17/6
+  CL c:W(H4)xmu3 L93 ord 30 rank 4 size 720 inR false spec (1/30,1/3,19/30,5/6) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L94 ord 30 rank 4 size 720 inR false spec (1/6,11/30,2/3,29/30) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L95 ord 30 rank 4 size 720 inR false spec (1/6,17/30,2/3,23/30) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L96 ord 30 rank 4 size 720 inR false spec (1/6,7/15,2/3,13/15) minage/maxage over Galois 7/6/17/6
+  CL c:W(H4)xmu3 L97 ord 30 rank 4 size 720 inR false spec (2/15,1/3,8/15,5/6) minage/maxage over Galois 7/6/17/6
+  CL c:W(H4)xmu3 L98 ord 30 rank 4 size 720 inR false spec (7/30,1/3,13/30,5/6) minage/maxage over Galois 11/6/13/6
+  CL c:W(H4)xmu3 L99 ord 60 rank 4 size 720 inR false spec (1/60,19/60,31/60,49/60) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L100 ord 60 rank 4 size 720 inR false spec (11/60,29/60,41/60,59/60) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L101 ord 60 rank 4 size 720 inR false spec (17/60,23/60,47/60,53/60) minage/maxage over Galois 5/3/7/3
+  CL c:W(H4)xmu3 L102 ord 60 rank 4 size 720 inR false spec (7/60,13/60,37/60,43/60) minage/maxage over Galois 5/3/7/3
+  REFL c:W(H4)xmu3 classes [ 2 ] total reflections 60 orders [ 2 ]
+  MSETS c:W(H4)xmu3 7
+  MSET c:W(H4)xmu3 nonrefl [ 3, 5, 4 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 16796202998169600
+  WIT c:W(H4)xmu3 [ 3, 5, 4 ] sample 1 tries 367 product=1 true generates true positions [ 406, 22, 3, 15, 8, 43, 49, 5, 18, 55, 6 ]
+  MSET c:W(H4)xmu3 nonrefl [ 4, 14 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 67711742305178400
+  WIT c:W(H4)xmu3 [ 4, 14 ] sample 1 tries 57 product=1 true generates true positions [ 6, 533, 8, 55, 37, 32, 21, 25, 32, 12, 1 ]
+  MSET c:W(H4)xmu3 nonrefl [ 5, 4 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 12 ; Hurwitz dim N'-3 = 9 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 135423484610356800
+  WIT c:W(H4)xmu3 [ 5, 4 ] sample 1 tries 56 product=1 true generates true positions [ 25, 25, 27, 57, 5, 53, 39, 37, 30, 31, 14, 50 ]
+  H1PAR c:W(H4)xmu3 sample 1 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6
+  MON c:W(H4)xmu3 sample 1 braid-move 0 twists [ [ 1, 3 ], [ 2, 5 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-16*E(5)-34*E(5)^2-34*E(5)^3-16*E(5)^4)*x_1+1
+  MON c:W(H4)xmu3 sample 1 braid-move 0 twists [ [ 1, 3 ], [ 3, 5 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-16*E(5)-25*E(5)^2-25*E(5)^3-16*E(5)^4)*x_1+1
+  MONSUM c:W(H4)xmu3 sample 1 braid-move 0 candidate intervals 34 overlapping pairs 174 tried 3 ; total with P0 not in K[x]: 2
+  WIT c:W(H4)xmu3 [ 5, 4 ] sample 2 tries 99 product=1 true generates true positions [ 11, 11, 34, 1, 17, 4, 37, 55, 56, 38, 52, 4 ]
+  H1PAR c:W(H4)xmu3 sample 2 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6
+  MON c:W(H4)xmu3 sample 2 braid-move 0 twists [ [ 1, 3 ], [ 3, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-43*E(5)-88*E(5)^2-88*E(5)^3-43*E(5)^4)*x_1+1
+  MON c:W(H4)xmu3 sample 2 braid-move 0 twists [ [ 1, 3 ], [ 3, 9 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-7*E(5)-16*E(5)^2-16*E(5)^3-7*E(5)^4)*x_1+1
+  MONSUM c:W(H4)xmu3 sample 2 braid-move 0 candidate intervals 36 overlapping pairs 187 tried 6 ; total with P0 not in K[x]: 2
+  WIT c:W(H4)xmu3 [ 5, 4 ] sample 3 tries 34 product=1 true generates true positions [ 16, 33, 41, 60, 44, 59, 26, 44, 50, 22, 27, 39 ]
+  H1PAR c:W(H4)xmu3 sample 3 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6
+  MON c:W(H4)xmu3 sample 3 braid-move 0 twists [ [ 1, 3 ], [ 2, 5 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-2*E(5)-6*E(5)^2-6*E(5)^3-2*E(5)^4)*x_1+1
+  MON c:W(H4)xmu3 sample 3 braid-move 0 twists [ [ 1, 3 ], [ 3, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-18*E(5)-6*E(5)^2-6*E(5)^3-18*E(5)^4)*x_1+1
+  MONSUM c:W(H4)xmu3 sample 3 braid-move 0 candidate intervals 35 overlapping pairs 189 tried 4 ; total with P0 not in K[x]: 2
+  WIT c:W(H4)xmu3 [ 5, 4 ] sample 4 tries 672 product=1 true generates true positions [ 28, 37, 40, 53, 43, 14, 26, 30, 5, 39, 43, 22 ]
+  H1PAR c:W(H4)xmu3 sample 4 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6
+  MON c:W(H4)xmu3 sample 4 braid-move 0 twists [ [ 1, 5 ], [ 3, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-3*E(5)-8*E(5)^2-8*E(5)^3-3*E(5)^4)*x_1+1
+  MON c:W(H4)xmu3 sample 4 braid-move 0 twists [ [ 1, 5 ], [ 4, 8 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-25*E(5)-16*E(5)^2-16*E(5)^3-25*E(5)^4)*x_1+1
+  MONSUM c:W(H4)xmu3 sample 4 braid-move 0 candidate intervals 36 overlapping pairs 190 tried 11 ; total with P0 not in K[x]: 2
+  WIT c:W(H4)xmu3 [ 5, 4 ] sample 5 tries 65 product=1 true generates true positions [ 39, 5, 54, 17, 20, 53, 46, 13, 53, 13, 44, 2 ]
+  H1PAR c:W(H4)xmu3 sample 5 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6
+  MON c:W(H4)xmu3 sample 5 braid-move 0 twists [ [ 1, 5 ], [ 2, 9 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-4*E(5)^2-4*E(5)^3-10*E(5)^4)*x_1+1
+  MON c:W(H4)xmu3 sample 5 braid-move 0 twists [ [ 1, 5 ], [ 3, 10 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-16*E(5)^2-16*E(5)^3-10*E(5)^4)*x_1+1
+  MONSUM c:W(H4)xmu3 sample 5 braid-move 0 candidate intervals 38 overlapping pairs 216 tried 12 ; total with P0 not in K[x]: 2
+  WIT c:W(H4)xmu3 [ 5, 4 ] sample 6 tries 102 product=1 true generates true positions [ 33, 16, 36, 38, 18, 10, 55, 24, 29, 14, 4, 4 ]
+  H1PAR c:W(H4)xmu3 sample 6 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6
+  MON c:W(H4)xmu3 sample 6 braid-move 0 twists [ [ 1, 3 ], [ 3, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-22*E(5)^2-22*E(5)^3-10*E(5)^4)*x_1+1
+  MON c:W(H4)xmu3 sample 6 braid-move 0 twists [ [ 1, 4 ], [ 3, 7 ] ] charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 in K[x]: false ; P0 = x_1^2+(-10*E(5)-22*E(5)^2-22*E(5)^3-10*E(5)^4)*x_1+1
+  MONSUM c:W(H4)xmu3 sample 6 braid-move 0 candidate intervals 41 overlapping pairs 272 tried 12 ; total with P0 not in K[x]: 2
+  MSET c:W(H4)xmu3 nonrefl [ 5, 16 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 67711742305178400
+  WIT c:W(H4)xmu3 [ 5, 16 ] sample 1 tries 67 product=1 true generates true positions [ 35, 924, 27, 18, 15, 21, 17, 24, 32, 28, 22 ]
+  MSET c:W(H4)xmu3 nonrefl [ 6, 5, 4 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 15047053845595200
+  WIT c:W(H4)xmu3 [ 6, 5, 4 ] sample 1 tries 38 product=1 true generates true positions [ 40, 31, 32, 40, 56, 21, 6, 36, 19, 29, 54 ]
+  MSET c:W(H4)xmu3 nonrefl [ 7, 5, 4 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 5437920825000000
+  WIT c:W(H4)xmu3 [ 7, 5, 4 ] sample 1 tries 42 product=1 true generates true positions [ 92, 15, 30, 43, 19, 18, 52, 2, 52, 20, 41 ]
+  MSET c:W(H4)xmu3 nonrefl [ 8, 5, 4 ] + reflections [ 2, 2, 2, 2, 2, 2, 2, 2 ] ; N' = 11 ; Hurwitz dim N'-3 = 8 ; outside R: 2 ; h10(U^a) over all a = [ 3 ] ; product-one count = 5437920825000000
+  WIT c:W(H4)xmu3 [ 8, 5, 4 ] sample 1 tries 97 product=1 true generates true positions [ 116, 18, 11, 41, 27, 33, 59, 38, 16, 2, 17 ]
+
+Root-of-unity test of the normed resultant N(x) = Norm_{Q(zeta15)/Q} charpoly(C(sigma P0) (x) C(P0)^-1),
+  whose roots are the ratios mu/lambda (lambda root of P0, mu root of sigma P0) and their conjugates:
+    a:G27 1 0 [ [ 1, 2 ], [ 2, 5 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 1 0 [ [ 1, 3 ], [ 2, 5 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 2 1 [ [ 1, 6 ], [ 4, 7 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 2 1 [ [ 1, 6 ], [ 6, 11 ] ]        deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 3 0 [ [ 1, 4 ], [ 4, 11 ] ]        deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 3 0 [ [ 1, 6 ], [ 3, 8 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 4 0 [ [ 1, 6 ], [ 5, 10 ] ]        deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 4 0 [ [ 5, 10 ], [ 7, 12 ] ]       deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 5 0 [ [ 1, 6 ], [ 2, 7 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 5 0 [ [ 1, 6 ], [ 2, 9 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 6 0 [ [ 1, 4 ], [ 2, 5 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    a:G27 6 0 [ [ 1, 4 ], [ 3, 6 ] ]         deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 1 0 [ [ 1, 3 ], [ 2, 5 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 1 0 [ [ 1, 3 ], [ 3, 5 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 2 0 [ [ 1, 3 ], [ 3, 7 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 2 0 [ [ 1, 3 ], [ 3, 9 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 3 0 [ [ 1, 3 ], [ 2, 5 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 3 0 [ [ 1, 3 ], [ 3, 7 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 4 0 [ [ 1, 5 ], [ 3, 7 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 4 0 [ [ 1, 5 ], [ 4, 8 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 5 0 [ [ 1, 5 ], [ 2, 9 ] ]   deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 5 0 [ [ 1, 5 ], [ 3, 10 ] ]  deg N =  32, irreducible factors  1, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 6 0 [ [ 1, 3 ], [ 3, 7 ] ]   deg N =  32, irreducible factors  2, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+    c:W(H4)xmu3 6 0 [ [ 1, 4 ], [ 3, 7 ] ]   deg N =  32, irreducible factors  2, cyclotomic factors 0 -> NO root-of-unity ratio (obstruction holds)
+
+Dimension counts (PROVED from the CITED setting; asserted):
+  G27          u' = 3: sixfold N' <= sum r_i = 12, so period dimension <= N' - 3 <= 9; N' = 11 data give <= 8 < 9;
+               eightfold (m = 4) needs sum r_i = 8 + 2u' = 14 >= N' >= 18: impossible.
+  W(H4) x mu3  u' = 4: sixfold N' <= sum r_i = 14, so period dimension <= N' - 3 <= 11; N' = 11 data give <= 8 < 9;
+               eightfold (m = 4) needs sum r_i = 8 + 2u' = 16 >= N' >= 18: impossible.
+  Hence only the N' = 12 data (a) R^12 and (c)(I) [L4, L5, R^10] can carry a 9-dimensional period image, and
+  only if the source family dominates a 9-dimensional Hurwitz component of (P^1, 12 points, G'').
+Monodromy obstruction (PROVED, exact input): over such a family the flat isomorphism H^1(B,V) = H^1(B,V^sigma)
+  (V^sigma = V since sigma fixes K = Q(chi_V)) is, by Shapiro, a flat isomorphism H^1_par(U) = H^1_par(U^sigma) of
+  local systems over a family whose pi_1 has finite-index image in the Hurwitz group; so for every stabilizer
+  braid gamma some power gamma^N satisfies charpoly(rho(gamma)^N) = sigma(charpoly(rho(gamma)^N)), which forces
+  a root-of-unity ratio mu/lambda between a non-root-of-unity eigenvalue lambda of rho(gamma) and one of
+  sigma rho(gamma).  The test below excludes this, component by component.
+  Hurwitz component of sample a:G27 1: obstruction PROVED (exact)
+  Hurwitz component of sample a:G27 2: obstruction PROVED (exact)
+  Hurwitz component of sample a:G27 3: obstruction PROVED (exact)
+  Hurwitz component of sample a:G27 4: obstruction PROVED (exact)
+  Hurwitz component of sample a:G27 5: obstruction PROVED (exact)
+  Hurwitz component of sample a:G27 6: obstruction PROVED (exact)
+  Hurwitz component of sample c:W(H4)xmu3 1: obstruction PROVED (exact)
+  Hurwitz component of sample c:W(H4)xmu3 2: obstruction PROVED (exact)
+  Hurwitz component of sample c:W(H4)xmu3 3: obstruction PROVED (exact)
+  Hurwitz component of sample c:W(H4)xmu3 4: obstruction PROVED (exact)
+  Hurwitz component of sample c:W(H4)xmu3 5: obstruction PROVED (exact)
+  Hurwitz component of sample c:W(H4)xmu3 6: obstruction PROVED (exact)
+
+====================================================================================================
+PART 4. Verdict
+====================================================================================================
+No surviving candidate: no Hermitian form / discriminant to compute (see the note for the obstruction verdict).
+ALL ASSERTIONS PASSED

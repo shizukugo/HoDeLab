@@ -1,5 +1,11 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 312 (Phase AL).**
+1. Cyclic covers over Q(√−5) or Q(√−15) cannot give Weil sixfolds: the K-carrying pieces have Q-dimension divisible by 8 (PROVED). Their eightfold-sized pieces carry Q(ζ_d) and have period dimension ≤ 4.
+2. Direct G-covers with Q(χ) = Q(√−5) or Q(√−15) fail the sixfold and eightfold budgets on the searched spaces: no pseudo-reflections; max r = 11 (resp. 9) < 12 (COMPUTED).
+3. rStation 115's non-Galois descent for these fields: the N′ = 11 data reach dimension ≤ 8 and eightfolds are impossible (PROVED). The N′ = 12 data are excluded on every sampled Hurwitz component by a monodromy certificate (COMPUTED + PROVED, unreviewed); other components are undecided.
+4. Correction to the AL task brief: δ = 5 is split over Q(√−5) (5 = N(√−5)). The ramified-only nonsplit class there is [2] = [3] = [7].
+
 **HEURISTIC — 311 (Phase AK).**
 1. Direct W(E₈)·μ₄ sources for nonsplit Q(i) classes involving 7 or 11 fail. All 257 data were sampled (1610 tuples) and only split and [−3] occur. No element of the group has 7-torsion in its local H¹ on the self-dual lattice Z[i]⁸, and 11 ∤ |G|. COMPUTED on samples; CONDITIONAL on Severn's local formula for all components.
 2. The 18-point eightfold source is split, so it reaches nonsplit sixfold classes only through the Weil-surface completion of rStation 67 Thm B, never directly.
