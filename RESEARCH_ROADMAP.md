@@ -1,5 +1,11 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 308 (Phase AH).** Complete; AI not started. Decision in [308](research/checkpoints/308-phase-ah.md): CONDITIONAL GO, gated on O1.
+- AI-0: find a tuple-stabilizing braid whose monodromy moves I (Schreier generators; exact code exists). If none exists: NO-GO, and G34 dominance is refuted.
+- AI-1 (after AI-0): blind review of G34 §§4–5 and §10, and recomputation of the 84-supplier identity.
+- AI-2 (optional): G32 residual presentation repairs; commit the §6 Gram-matrix check.
+Awaiting the user.
+
 **HEURISTIC — 307 (Phase AG).** Complete; AH not started. Decision in [307](research/checkpoints/307-phase-ag.md):
 - AH-0: close Severn G32 (second review of Lemma 4.3 and Prop. 4.6; review §6; reviewed repairs of Lemmas 4.2 and 5.1; Schoen composite-m question) — do first or alongside;
 - AH-1: audit Severn G₃₄ (2610.00387) — GO, conditional on AH-0;

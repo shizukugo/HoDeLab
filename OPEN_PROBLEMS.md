@@ -1,5 +1,11 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 308 (Phase AH).** See [308](research/checkpoints/308-phase-ah.md).
+1. **O1 (decisive):** a braid stabilizing the doubled G34 tuple whose monodromy on V_par moves the Lagrangian I (required by dominance). About 450 sampled stabilizer elements all preserve I.
+2. Severn G34 §§4–5 (condition (L), Brauer induction, 84-supplier identity) and §10 (product argument ⇒ all Q(√−3) sixfolds): unaudited.
+3. G32 residuals: Milne Lemma 3.1 over C (Remark 1.6); Lemma 6.2 conjugation typo; commit the §6 Gram-matrix recomputation.
+4. Is the composite-m gap in Schoen 1988 Lemma 2.8 known or repaired in the literature?
+
 **UNVERIFIED-OPEN — 307 (Phase AG).** See [307](research/checkpoints/307-phase-ag.md).
 1. Severn G32: reviewed repairs of Lemma 4.2 (apply Lemma 4.3 to all 45 ramified suppliers) and Lemma 5.1 (codifferential citation; Zariski-open clause); second blind review of Lemma 4.3 and Prop. 4.6; blind review of §6 (Lemma 6.2, Prop. 6.3).
 2. Schoen 1988 Sublemma 2.9: as printed it excludes only characters of order p; does Schoen handle composite m elsewhere? (HEURISTIC observation, one reviewer + visual check.)

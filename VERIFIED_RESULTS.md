@@ -1,5 +1,10 @@
 # Result register · not a certificate of the conjecture
 
+**VERIFIED (working level) / COMPUTED / HEURISTIC — 308 (Phase AH).**
+- (VERIFIED at working level; unrefereed, not established) Severn G32 Theorem A: every step positively blind-reviewed (Lemma 4.3 and Prop. 4.6 twice), repairs R-4.2 and R-5.1 blind-reviewed VALID, all finite inputs exact in committed scripts ([synthesis](research/notes/ah-g32-close-g34-triage.md), [repairs](research/notes/ah0-g32-repairs.md), [second review](research/reviews/ah0-g32-second-blind.md), [repairs review](research/reviews/ah0-g32-repairs-schoen-blind.md)). It is Severn's theorem; two trivial presentation repairs are outstanding.
+- (COMPUTED) Severn G34 finite data: group order, 17 ≥ 16, (4,4), split Gram matrix, 17 N_j = printed X_j, (H1)–(H4) with Q-span 16 (`ah1-g34-check.py`; [note](research/notes/ah1-g34-comp.md)).
+- (HEURISTIC) G34 degeneration step VALID in one blind review, conditional on open item O1 ([review](research/reviews/ah1-g34-degen-blind.md)).
+
 **COMPUTED / HEURISTIC — 307 (Phase AG); nothing "verified".**
 - (COMPUTED) Severn's 51-supplier character identity (Prop. 4.5) recomputed row by row from G32; X*(T) = Z^44 ⊕ (Z/2)^4 ([note](research/notes/ag-comp-checks.md); `ag2-severn-{chars,rows,table,match}`).
 - (HEURISTIC) Blind reviews of Severn §§2–4, 7 and §5 (Lemmas 5.1–5.3): no FALSE step; Lemma 4.2 and Lemma 5.1 repairable gaps ([S4S7](research/reviews/ag1-severn-s4-s7-blind.md), [S5](research/reviews/ag1-severn-s5-blind.md)).

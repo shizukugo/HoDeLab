@@ -1,5 +1,11 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 308 (Phase AH).**
+1. Refereed literature, proof-only gap: Schoen 1988's printed proof of Lemma 2.8 (Sublemma 2.9, pp. 18–19) covers only prime m. Composite m is in scope (p. 5) but not treated. Schoen's own Theorem 3.2 and the Addendum (m = 3, étale) are unaffected. Repaired by the Lemma 4.3 argument (blind, confidence 0.95).
+2. Orchestrator error (AH): the repairs packet was built with an empty repairs section (a sed range on a one-line comment). The reviewer detected it; the text was delivered as a hashed erratum before its verdicts. Lesson: grep each packet for its required sections before spawning.
+3. Extraction hazard: the PDFKit text of G34 pp. 28–29 garbles several X_j and the basis table. Printed matrices must be read from page renders.
+4. AG side finding superseded: "Schoen Sublemma 2.9 scope (HEURISTIC, open)" is now settled as item 1.
+
 **HEURISTIC — 307 (Phase AG).**
 1. Description invalidated (not the result): Severn's text before Lemma 4.3 says Schoen's Sublemma 2.9 fails only when every exponent is m/2 and 4|m. Blind review: FALSE as a description of Schoen (it covers only order-p characters). Repair: Lemma 4.3 for every ramified supplier. Location: hexagon:2610.00246v3 p. 10.
 2. Silaev Cor. 5.2 as printed (addition map s : C^r → J(C)) and Prop. 6.1 "by Q-simplicity": invalid as written; repaired by R1–R3 (second blind review). Silaev's text, not our records, is affected.
