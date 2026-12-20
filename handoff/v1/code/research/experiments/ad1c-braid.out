@@ -1,0 +1,96 @@
+DATUM id=[21, 1] chi=4 classes=[2, 2, 2, 2, 2, 2] generating=16800 nielsen_mod_inn=800 orbits=1 sizes=[800] random_tries=0
+DATUM id=[21, 1] chi=4 classes=[2, 2, 2, 3, 5] generating=441 nielsen_mod_inn=420 orbits=1 sizes=[420] random_tries=0
+DATUM id=[21, 1] chi=4 classes=[2, 2, 2, 4, 4, 4] generating=16800 nielsen_mod_inn=16000 orbits=1 sizes=[16000] random_tries=0
+DATUM id=[21, 1] chi=4 classes=[3, 4, 4, 4, 5] generating=441 nielsen_mod_inn=420 orbits=1 sizes=[420] random_tries=0
+DATUM id=[21, 1] chi=4 classes=[4, 4, 4, 4, 4, 4] generating=16800 nielsen_mod_inn=800 orbits=1 sizes=[800] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 2, 3, 3, 3] generating=42 nielsen_mod_inn=20 orbits=1 sizes=[20] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 2, 7, 7, 7] generating=42 nielsen_mod_inn=20 orbits=1 sizes=[20] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 3, 3, 3, 6] generating=147 nielsen_mod_inn=140 orbits=1 sizes=[140] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 3, 3, 3, 10] generating=147 nielsen_mod_inn=140 orbits=1 sizes=[140] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 3, 3, 7, 8] generating=336 nielsen_mod_inn=960 orbits=1 sizes=[960] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 3, 5, 7, 7] generating=336 nielsen_mod_inn=960 orbits=1 sizes=[960] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 5, 5, 5] generating=42 nielsen_mod_inn=8 orbits=1 sizes=[8] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 5, 6, 8] generating=21 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 5, 8, 10] generating=21 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 6, 7, 7, 7] generating=147 nielsen_mod_inn=140 orbits=1 sizes=[140] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 7, 7, 7, 10] generating=147 nielsen_mod_inn=140 orbits=1 sizes=[140] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[2, 8, 8, 8] generating=42 nielsen_mod_inn=8 orbits=1 sizes=[8] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 3, 5, 8] generating=2394 nielsen_mod_inn=2280 orbits=1 sizes=[2280] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 3, 6, 6] generating=441 nielsen_mod_inn=210 orbits=1 sizes=[210] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 3, 6, 10] generating=441 nielsen_mod_inn=420 orbits=1 sizes=[420] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 3, 10, 10] generating=441 nielsen_mod_inn=210 orbits=1 sizes=[210] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 5, 5, 7] generating=2394 nielsen_mod_inn=3420 orbits=1 sizes=[3420] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 6, 7, 8] generating=1029 nielsen_mod_inn=2940 orbits=1 sizes=[2940] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 3, 7, 8, 10] generating=1029 nielsen_mod_inn=2940 orbits=1 sizes=[2940] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 5, 6, 7, 7] generating=1029 nielsen_mod_inn=2940 orbits=1 sizes=[2940] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 5, 7, 7, 10] generating=1029 nielsen_mod_inn=2940 orbits=1 sizes=[2940] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[3, 7, 7, 8, 8] generating=2394 nielsen_mod_inn=3420 orbits=1 sizes=[3420] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[4, 5, 8, 9] generating=63 nielsen_mod_inn=72 orbits=1 sizes=[72] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 5, 5, 6] generating=147 nielsen_mod_inn=28 orbits=1 sizes=[28] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 5, 5, 10] generating=147 nielsen_mod_inn=28 orbits=1 sizes=[28] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 5, 8, 8] generating=336 nielsen_mod_inn=96 orbits=1 sizes=[96] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 6, 6, 8] generating=63 nielsen_mod_inn=36 orbits=1 sizes=[36] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 6, 8, 10] generating=63 nielsen_mod_inn=72 orbits=1 sizes=[72] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 7, 7, 7, 8] generating=2394 nielsen_mod_inn=2280 orbits=1 sizes=[2280] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[5, 8, 10, 10] generating=63 nielsen_mod_inn=36 orbits=1 sizes=[36] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[6, 6, 7, 7, 7] generating=441 nielsen_mod_inn=210 orbits=1 sizes=[210] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[6, 7, 7, 7, 10] generating=441 nielsen_mod_inn=420 orbits=1 sizes=[420] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[6, 8, 8, 8] generating=147 nielsen_mod_inn=28 orbits=1 sizes=[28] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[7, 7, 7, 10, 10] generating=441 nielsen_mod_inn=210 orbits=1 sizes=[210] random_tries=0
+DATUM id=[42, 2] chi=7 classes=[8, 8, 8, 10] generating=147 nielsen_mod_inn=28 orbits=1 sizes=[28] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 2, 3, 3, 9] generating=252 nielsen_mod_inn=60 orbits=1 sizes=[60] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 2, 3, 9, 9] generating=504 nielsen_mod_inn=120 orbits=1 sizes=[120] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 2, 8, 8, 12] generating=252 nielsen_mod_inn=60 orbits=1 sizes=[60] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 2, 8, 12, 12] generating=504 nielsen_mod_inn=120 orbits=1 sizes=[120] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 2, 9, 9, 9] generating=1008 nielsen_mod_inn=80 orbits=1 sizes=[80] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 2, 12, 12, 12] generating=1008 nielsen_mod_inn=80 orbits=1 sizes=[80] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 6, 6, 6] generating=1008 nielsen_mod_inn=32 orbits=1 sizes=[32] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[2, 11, 11, 11] generating=1008 nielsen_mod_inn=32 orbits=1 sizes=[32] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[3, 6, 11, 12] generating=2016 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[3, 9, 11, 11] generating=2016 nielsen_mod_inn=192 orbits=1 sizes=[192] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[6, 6, 8, 12] generating=2016 nielsen_mod_inn=192 orbits=1 sizes=[192] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[6, 6, 12, 12] generating=4032 nielsen_mod_inn=192 orbits=1 sizes=[192] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[6, 8, 9, 11] generating=2016 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[6, 9, 11, 12] generating=4032 nielsen_mod_inn=768 orbits=1 sizes=[768] random_tries=0
+DATUM id=[126, 8] chi=14 classes=[9, 9, 11, 11] generating=4032 nielsen_mod_inn=192 orbits=1 sizes=[192] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 2, 3, 4, 16] generating=2688 nielsen_mod_inn=1920 orbits=1 sizes=[1920] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 2, 3, 9, 11] generating=2688 nielsen_mod_inn=1920 orbits=1 sizes=[1920] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 2, 14, 19] generating=2688 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 3, 3, 4, 15] generating=336 nielsen_mod_inn=240 orbits=1 sizes=[240] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 3, 3, 8, 11] generating=336 nielsen_mod_inn=240 orbits=1 sizes=[240] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 3, 12, 19] generating=168 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 3, 14, 18] generating=168 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 4, 7, 16] generating=1344 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 4, 9, 14] generating=1344 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 7, 9, 11] generating=1344 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 8, 9, 9] generating=2688 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 11, 16, 19] generating=1344 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[2, 15, 16, 16] generating=2688 nielsen_mod_inn=384 orbits=1 sizes=[384] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[3, 4, 7, 15] generating=168 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[3, 4, 8, 14] generating=168 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[3, 7, 8, 11] generating=168 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[3, 8, 8, 9] generating=336 nielsen_mod_inn=48 orbits=2 sizes=[24, 24] random_tries=5
+DATUM id=[168, 11] chi=18 classes=[3, 11, 15, 19] generating=168 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 11] chi=18 classes=[3, 15, 15, 16] generating=336 nielsen_mod_inn=48 orbits=2 sizes=[24, 24] random_tries=1
+DATUM id=[168, 20] chi=24 classes=[2, 4, 10, 15] generating=168 nielsen_mod_inn=48 orbits=2 sizes=[24, 24] random_tries=11
+DATUM id=[168, 20] chi=24 classes=[2, 4, 16, 18] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[2, 4, 18, 25] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[2, 8, 10, 10] generating=336 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[2, 10, 12, 16] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[2, 10, 12, 25] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[2, 12, 18, 21] generating=168 nielsen_mod_inn=48 orbits=2 sizes=[24, 24] random_tries=2
+DATUM id=[168, 20] chi=24 classes=[2, 17, 18, 18] generating=336 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[3, 4, 8, 15] generating=168 nielsen_mod_inn=48 orbits=2 sizes=[24, 24] random_tries=2
+DATUM id=[168, 20] chi=24 classes=[3, 4, 16, 17] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[3, 4, 17, 25] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[3, 8, 8, 10] generating=336 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[3, 8, 12, 16] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[3, 8, 12, 25] generating=84 nielsen_mod_inn=24 orbits=1 sizes=[24] random_tries=0
+DATUM id=[168, 20] chi=24 classes=[3, 12, 17, 21] generating=168 nielsen_mod_inn=48 orbits=2 sizes=[24, 24] random_tries=5
+DATUM id=[168, 20] chi=24 classes=[3, 17, 17, 18] generating=336 nielsen_mod_inn=48 orbits=1 sizes=[48] random_tries=0
+GROUP id=[21, 1] components=5
+GROUP id=[42, 2] components=35
+GROUP id=[126, 8] components=15
+GROUP id=[168, 11] components=21
+GROUP id=[168, 20] components=20
+SUMMARY engine=python data=90 components=96

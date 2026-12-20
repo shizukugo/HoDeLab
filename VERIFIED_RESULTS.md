@@ -1,5 +1,9 @@
 # Result register · not a certificate of the conjecture
 
+**VERIFIED (working level) / HEURISTIC — 310 (Phase AJ).**
+- (VERIFIED at working level; unrefereed, not established) Severn G34 Theorems A and B (every split Q(√−3) Weil eightfold; every Q(√−3) Weil sixfold). Every audited step has a positive blind review, §8 twice; repairs R-G34-4.3 and R-G34-10 were blind-reviewed VALID; all finite inputs are exact. These are Severn's claims ([310](research/checkpoints/310-phase-aj.md); [repairs](research/notes/aj1-g34-repairs.md); reviews [repairs](research/reviews/aj1-g34-repairs-blind.md), [§§2–3](research/reviews/aj1-g34-s2-s3-blind.md), [§8](research/reviews/aj1-g34-s8-second-blind.md)).
+- (Packaging) Handoff package `handoff/v1/`. Quick verification 12/12 PASS; the full mode has not been run end to end.
+
 **COMPUTED / HEURISTIC — 309 (Phase AI); nothing newly "verified".**
 - (COMPUTED) O1 resolved: the braid [10,−9,8,−7,−6,−5,4,5,6,7,−8,9,−10] fixes Severn's G34 tuple and moves I; 8 stabilizer transvections act absolutely irreducibly on V_par (`ai0-g34-o1.py`; [note](research/notes/ai0-o1-result.md)).
 - (COMPUTED) All 84 rows of Severn's G34 supplier identity recomputed from the group; X*(T) = Z^60; e_σ = Σ n_i a(χ_i) (`ai1-g34-84suppliers.py`; [note](research/notes/ai1-g34-84suppliers.md)).

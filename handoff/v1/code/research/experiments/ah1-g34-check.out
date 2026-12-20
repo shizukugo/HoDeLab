@@ -1,0 +1,75 @@
+== (a) the tuple ==
+s1..s10: s^2 = 1, s != 1, rank(s-1) = 1, s v = -v, unitary, det -1: True
+<v_i,v_i> = ['6', '2', '2', '6', '6', '6', '2', '6', '2', '2']
+product g_1 ... g_20 = 1: True
+K-dimension of the commutant of <s1..s10> in M_6(K): 1 (so sigma is absolutely irreducible)
+GAP Size 39191040
+GAP Centre 6
+GAP all s_i conjugate to s_1 true
+GAP class size of s_1 126
+GAP reflections (elements with rank(g-1)=1) in that class all of order 2 true
+family dimension r - 3 = 17 >= n^2 = 16: True
+
+== (b) Prop. 3.1 / Chevalley-Weil ==
+m_sigma = -12 + sum c_sigma(g_j) = 8 ; dim Hom(sigma, H^0(K_C)) = sum age - 6 = 4 ; same for sigma-bar (g_j^{-1} = g_j) -> Hodge numbers (4,4)
+
+== (c) parabolic cohomology and the cup product ==
+dim parabolic cocycles = 14 ; dim coboundaries = 6 ; dim V_par = 8
+Severn basis b1..b8: each satisfies the cocycle relation; b1..b8 + coboundaries span all parabolic cocycles: True
+computed Gram matrix S(b_x, b_y) (Lemma 7.2):
+    0, 0, 0, 0, 3, 0, 0, 0
+    0, 0, 0, 0, 0, 1, 0, 0
+    0, 0, 0, 0, 0, 0, 1, 0
+    0, 0, 0, 0, 0, 0, 0, 3
+    -3, 0, 0, 0, -3-6w, -3-3w, 4+5w, -6-6w
+    0, -1, 0, 0, -3w, -1-2w, 1+4w, -2-4w
+    0, 0, -1, 0, 1+5w, 3+4w, -2-4w, 3+6w
+    0, 0, 0, -3, -6w, -2-4w, 3+6w, -3-6w
+skew-Hermitian: True ; equal to the printed S (p. 28): True
+S unchanged when a_i is shifted by vectors of ker(1 - T_i): True
+S vanishes on coboundaries (both slots): True
+
+for each of the 17 curves [a,b], (sigma_a...sigma_{b-1})^(b-a+1) (Artin convention l_i -> l_i l_{i+1} l_i^-1, l_{i+1} -> l_i) maps l_i -> gamma l_i gamma^-1 (a<=i<=b), gamma = l_a...l_b, fixes the others: True
+for each Artin generator sigma_1..sigma_19: S_{sigma(g)}(u o sigma, u' o sigma) = S_g(u, u') on b1..b8: True
+h = sqrt(-3) S: Hermitian, signature (4, 4, 0) ; det S = 81 ; det h = (sqrt-3)^8 det S = 6561
+det h > 0 and det h = Nm((0-81w)/1): discriminant class = 1 = (-1)^4 (split)
+S(b_x, b_y) = 0 for x, y <= 4: I = K<b1..b4> is a 4-dim totally isotropic K-subspace (a rational Lagrangian)
+
+== (d) twists, logarithms, (H1)-(H4) ==
+k_j, m_j, rk_K N_j, boundary product c = 1 ?
+  j= 1 [ 1, 8]  k=1 m=1 rk=4 c=1:True
+  j= 2 [ 1,18]  k=1 m=1 rk=1 c=1:True
+  j= 3 [ 2, 8]  k=2 m=1 rk=3 c=1:False
+  j= 4 [ 3, 8]  k=1 m=1 rk=3 c=1:True
+  j= 5 [ 4, 8]  k=2 m=1 rk=2 c=1:False
+  j= 6 [ 5, 6]  k=1 m=1 rk=1 c=1:True
+  j= 7 [ 5, 8]  k=1 m=1 rk=2 c=1:True
+  j= 8 [ 7, 8]  k=1 m=1 rk=1 c=1:True
+  j= 9 [ 9,10]  k=1 m=1 rk=1 c=1:True
+  j=10 [ 9,12]  k=1 m=1 rk=2 c=1:True
+  j=11 [ 9,16]  k=1 m=1 rk=4 c=1:True
+  j=12 [ 9,17]  k=2 m=1 rk=4 c=1:False
+  j=13 [ 9,18]  k=1 m=1 rk=4 c=1:True
+  j=14 [11,12]  k=1 m=1 rk=1 c=1:True
+  j=15 [13,14]  k=1 m=1 rk=1 c=1:True
+  j=16 [13,16]  k=1 m=1 rk=2 c=1:True
+  j=17 [15,16]  k=1 m=1 rk=1 c=1:True
+number of curves with trivial boundary product: 14
+Fox-calculus pullback = Severn formula 8.1(ii) iterated k_j times, on b1..b8, all 17 curves: True
+every T_j preserves S: True
+every N_j = [[0, X_j],[0, 0]] in the basis b1..b8: True
+computed X_j equal to the printed X_j (p. 29) for all 17 j, with common sign 1 : True
+(H1) N_i N_j = 0 for all 17 x 17 pairs: True
+(H2) sum_j im N_j = K<b1..b4> = I (K-dim 4), totally isotropic (above), N_j(I) = 0: True
+   D X_1 first row: ['-6', '-1+w', '-1-2w', '3w']
+N_j skew-adjoint for S (N_j in u(h)); beta_j vanishes on I in both slots; beta_j|V/I = D X_j, D = lower-left block of S
+signature (pos, neg, zero) of beta_j on V_par/I: {1: (0, 4, 0), 2: (0, 1, 3), 3: (0, 3, 1), 4: (0, 3, 1), 5: (0, 2, 2), 6: (0, 1, 3), 7: (0, 2, 2), 8: (0, 1, 3), 9: (0, 1, 3), 10: (0, 2, 2), 11: (0, 4, 0), 12: (0, 4, 0), 13: (0, 4, 0), 14: (0, 1, 3), 15: (0, 1, 3), 16: (0, 2, 2), 17: (0, 1, 3)}
+signature of sum_j beta_j: (0, 4, 0)
+(H3) every beta_j negative semidefinite, sum negative definite: True
+table of p. 28 (k_j, m_j, rk N_j, signature of beta_j) reproduced for all 17 rows: True
+(H4) Q-dimension of span{N_1..N_17} = 16
+printed level (S and X_j as printed): D X_j Hermitian with the table signatures, sum (0,4,0), Q-rank 16: True
+
+Remark 8.6: the 17 curves are pairwise nested or disjoint and cut the sphere into 18 pairs of pants; parabolic H^1 of sigma on each pants = 0: True
+
+ALL ASSERTIONS PASSED

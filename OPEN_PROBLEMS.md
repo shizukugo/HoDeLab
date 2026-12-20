@@ -1,5 +1,12 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 310 (Phase AJ).** See [310](research/checkpoints/310-phase-aj.md).
+1. AK candidate: algebraicity of Weil classes on Q(i) Weil sixfolds of discriminant [−7] (then [−21], [−11]). Open in refereed literature; claimed only by an unrefereed AI-platform preprint (rStation 67, Thm B). First test: commit the W(E₈)·μ₄ discriminant survey; compute the 18-point eightfold datum's class and codifferential rank; blind-review Thm B ([scout](research/notes/aj3-next-proving-target.md)).
+2. Alternatives: nonsplit ramified-symbol classes over Q(√−5)/Q(√−15) (then Q(√−2)); split Q(i) eightfolds.
+3. G34 residuals: §§2–3 minor items 1–4; the §8 sign argument; §§11–12 (Theorem C) unaudited.
+4. External: specialist answers to the three questions in `handoff/v1/proof-steps/03-specialist-questions.md`.
+5. Superseded: 309 item 1 (G34 repairs, §§2–3, second §8 review) is done.
+
 **UNVERIFIED-OPEN — 309 (Phase AI).** See [309](research/checkpoints/309-phase-ai.md).
 1. G34: blind review of the two written repairs (Lemma 4.3 scope: apply Lemma 4.4 whenever s > 0; §10 Poincaré-duality line), of G34 §§2–3, and a second review of §8. These would make Theorems A/B VERIFIED at working level.
 2. Severn's later versions (G32 v0.19, Zenodo 24239608; the G34 record) versus the audited ones; a claimed Lean 4 formalization (Zenodo 24241039) is unchecked.

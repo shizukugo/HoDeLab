@@ -1,0 +1,56 @@
+DENOM field=Q(sqrt-7) id=[ 21, 1 ] chi=4 deg=3 denom_e=7 primes_e=
+[ 7 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 3, 21 ] ]
+DENOM field=Q(sqrt-7) id=[ 42, 2 ] chi=7 deg=3 denom_e=14 primes_e=
+[ 2, 7 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 3, 42 ] ]
+DENOM field=Q(sqrt-7) id=[ 126, 8 ] chi=14 deg=6 denom_e=21 primes_e=
+[ 3, 7 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 6, 126 ] ]
+DENOM field=Q(sqrt-7) id=[ 168, 11 ] chi=18 deg=6 denom_e=14 primes_e=
+[ 2, 7 ] conductor_f=2 S_dim1_(order,denom_eaS)=[ [ 6, 84 ] ]
+DENOM field=Q(sqrt-7) id=[ 168, 20 ] chi=24 deg=6 denom_e=14 primes_e=
+[ 2, 7 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 6, 84 ] ]
+DENOM field=Q(sqrt-7) id=[ 168, 42 ] chi=2 deg=3 denom_e=56 primes_e=
+[ 2, 7 ] conductor_f=8 S_dim1_(order,denom_eaS)=
+[ [ 2, 112 ], [ 3, 168 ], [ 4, 112 ] ]
+DENOM field=Q(sqrt-2) id=[ 16, 8 ] chi=6 deg=2 denom_e=2 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 2, 4 ] ]
+DENOM field=Q(sqrt-2) id=[ 48, 29 ] chi=4 deg=2 denom_e=12 primes_e=
+[ 2, 3 ] conductor_f=3 S_dim1_(order,denom_eaS)=[ [ 2, 24 ] ]
+DENOM field=Q(sqrt-2) id=[ 64, 41 ] chi=15 deg=4 denom_e=2 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 8 ] ]
+DENOM field=Q(sqrt-2) id=[ 64, 46 ] chi=15 deg=4 denom_e=2 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 8 ] ]
+DENOM field=Q(sqrt-2) id=[ 64, 152 ] chi=15 deg=4 denom_e=2 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 8 ] ]
+DENOM field=Q(sqrt-2) id=[ 64, 258 ] chi=21 deg=4 denom_e=2 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 8 ] ]
+DENOM field=Q(sqrt-2) id=[ 96, 120 ] chi=20 deg=4 denom_e=6 primes_e=
+[ 2, 3 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 24 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 91 ] chi=20 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 16 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 91 ] chi=21 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 16 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 134 ] chi=16 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=2 S_dim1_(order,denom_eaS)=
+[ [ 4, 16 ], [ 4, 32 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 137 ] chi=16 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=2 S_dim1_(order,denom_eaS)=[ [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 141 ] chi=14 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=2 S_dim1_(order,denom_eaS)=
+[ [ 4, 16 ], [ 4, 32 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 141 ] chi=16 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=2 S_dim1_(order,denom_eaS)=
+[ [ 4, 16 ], [ 4, 32 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 142 ] chi=14 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=2 S_dim1_(order,denom_eaS)=[ [ 4, 16 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 142 ] chi=16 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=2 S_dim1_(order,denom_eaS)=[ [ 4, 16 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 962 ] chi=20 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 16 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 962 ] chi=21 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=[ [ 4, 16 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 2023 ] chi=26 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=
+[ [ 4, 16 ], [ 4, 32 ], [ 8, 16 ] ]
+DENOM field=Q(sqrt-2) id=[ 128, 2023 ] chi=27 deg=4 denom_e=8 primes_e=
+[ 2 ] conductor_f=1 S_dim1_(order,denom_eaS)=
+[ [ 4, 16 ], [ 4, 32 ], [ 8, 16 ] ]

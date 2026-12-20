@@ -1,5 +1,10 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 310 (Phase AJ).**
+1. The scope of the Schoen Lemma 2.8 gap for G34 is wider than recorded in 309: every ramified G34 supplier has even m ≥ 4, so none is covered by Schoen's printed proof, not only those with 4 ∤ m. Repaired by R-G34-4.3, blind-reviewed VALID.
+2. Scout (HEURISTIC; computations uncommitted): G34 cannot carry Severn's G32 non-degenerate mechanism to eightfolds (no non-coalescent point), so nonsplit Q(√−3) eightfolds have no G34 source. Nonsplit Q(√−7) sixfolds via G-covers stay blocked: by our AD bound |G| ≤ 168, and by AI-platform claims for G24.
+3. Process: the AJ repairs packet's page-render hint was off by one (PDF index + 2 = journal page); the reviewer corrected for it.
+
 **HEURISTIC — 309 (Phase AI).**
 1. AH's O1 concern is withdrawn as a potential refutation. Its sample was biased: braids of length ≤ 9 never move I, and length ≤ 60 never moves a 3-dimensional U ⊂ I. Long conjugated twists do. Lesson: stabilizer sampling must include long conjugating braids.
 2. Severn G34 has the same expository defect as G32 Lemma 4.2. The general replacement (G34 Lemma 4.4) is applied only when 4 | m, but admissible ramified m = 6 suppliers exist. Repairable.

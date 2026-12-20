@@ -1,0 +1,72 @@
+|G| = 155520
+number of irreducible characters: 102
+all character values in Q(w): true
+orders of r1, r2, x^2: [ 3, 3, 2 ]; class sizes [ 40, 40, 90 ]
+R1 = R2^{-1} as classes: true
+eigenvalue check: rho(r1) has trace -2*E(3)-3*E(3)^2, rho(r2) trace -3*E(3)-2*E(3)^2, rho(x^2) trace 0
+2g - 2 = 1010880, genus = 505441
+
+ dim  FS  m_tau  h10(tau)  h10(other conv.)  number_of_such_tau   [nontrivial tau, sorted]
+   1   0     10       5         5           2
+   4   0      6       3         3           2
+   4   0     30      15        15           2
+   4   0     42      21        21           2
+   5   0     18       9         9           2
+   5   0     30      15        15           2
+   5   0     54      27        27           2
+   6   0     28      14        14           2
+   6   1     64      32        32           1
+  10   0     32      16        16           2
+  10   0     68      34        34           2
+  10   0     92      46        46           2
+  15   0     82      41        41           2
+  15   0    122      61        61           2
+  15   1     50      25        25           1
+  15   1    118      59        59           1
+  20  -1    186      93        93           1
+  20   0     78      39        39           2
+  20   0    102      51        51           4
+  20   0    114      57        57           2
+  20   0    136      68        68           2
+  20   0    138      69        69           2
+  20   0    174      87        87           4
+  20   1    112      56        56           1
+  24   0    176      88        88           2
+  24   1    104      52        52           1
+  30   0    132      66        66           2
+  30   0    204     102       102           2
+  30   0    212     106       106           2
+  30   0    240     120       120           2
+  30   1    176      88        88           1
+  36   0    162      81        81           2
+  36   0    270     135       135           4
+  40   0    208     104       104           2
+  40   0    280     140       140           2
+  40   0    304     152       152           2
+  45   0    258     129       129           4
+  45   0    366     183       183           2
+  60  -1    414     207       207           1
+  60   0    342     171       171           2
+  60   0    378     189       189           4
+  60   0    416     208       208           2
+  60   0    450     225       225           2
+  60   1    344     172       172           1
+  64  -1    480     240       240           1
+  64   0    384     192       192           4
+  64   1    480     240       240           1
+  80  -1    456     228       228           1
+  80   0    552     276       276           2
+  81   0    522     261       261           2
+  81   1    522     261       261           1
+m_tau < 0 for some tau: false
+trivial character m = -2 (Prop. 3.1 excludes the trivial tau; H^1 of P^1 has no invariants)
+sum_tau dim(tau) m_tau = 1010882 (should be 2g = 1010882)
+h10 + h10(conjugate) = m for all tau with m>0: true
+natural rho: dim 4, FS indicator 0, m_rho = 6, Hodge (h10(rho), h10(rho-bar)) = (3, 3)
+
+pairs {tau, tau-bar} of non-self-dual irreducibles with m_tau > 0: 44
+quaternionic (FS = -1) irreducibles with m_tau > 0: 4 ; their (dim, m): [ [ 20, 186 ], [ 60, 414 ], [ 64, 480 ], [ 80, 456 ] ]
+orthogonal (FS = +1, nontrivial) irreducibles with m_tau > 0: 9
+=> X^*(T) = Z^44 + (Z/2)^4
+rho is non-self-dual with m_rho > 0, so it spans one free coordinate: true
+counts over all irreducibles: total 102, FS indicator counts [+1,0,-1] = [ 10, 88, 4 ]

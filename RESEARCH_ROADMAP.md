@@ -1,5 +1,12 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 310 (Phase AJ).** Complete; AK not started. In [310](research/checkpoints/310-phase-aj.md):
+- handoff/v1 ready; the user decides whether and to whom to send it (no external action taken);
+- AK candidate 1: Q(i) Weil sixfolds of discriminant [−7], via W(E₈)·μ₄ data and the 18-point eightfold datum, plus a blind review of rStation 67 Thm B;
+- candidate 2: ramified-symbol nonsplit classes over Q(√−5)/Q(√−15);
+- candidate 3: split Q(i) eightfolds.
+Awaiting the user.
+
 **HEURISTIC — 309 (Phase AI).** Complete; AJ not started. Recommendation in [309](research/checkpoints/309-phase-ai.md):
 - primary: external specialist handoff (verdict tables 307–309, repairs, Schoen composite-m finding, O1 witness, specialist questions);
 - optional AJ-1: blind-review the two G34 repairs, G34 §§2–3, and a second review of §8;
