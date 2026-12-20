@@ -1,5 +1,13 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 311 (Phase AK).** See [311](research/checkpoints/311-phase-ak.md).
+1. AL-1 (decisive gate): does rStation 66 Thm B at M = 2 hold, i.e. are the Weil spaces algebraic on every smooth member of the q = 0 components of (𝓑, 𝓑, R¹⁶)? Alternative: an independent proof in the Severn §§4–5 supplier framework.
+2. AL-2: blind review of rStation 67 §2 (Theorem B, hypersurface transfer). AL-3: blind review of AK-2's rank-15 argument.
+3. AK-1 residuals: braid orbits not enumerated (the all-components statement is CONDITIONAL on Severn's local formula); identity of our order-12 classes with Severn's.
+4. AK-2 residuals: are T0 and T5 in the same component; the rank on other components; independent Hodge volume (not needed if AL-3 passes).
+5. A direct nonsplit-7 Q(i) source needs a group with an element of odd local 7-length within the budget; none identified (not recommended).
+6. Superseded: 310 item 1's first test (survey, 18-point datum, triage) is done.
+
 **UNVERIFIED-OPEN — 310 (Phase AJ).** See [310](research/checkpoints/310-phase-aj.md).
 1. AK candidate: algebraicity of Weil classes on Q(i) Weil sixfolds of discriminant [−7] (then [−21], [−11]). Open in refereed literature; claimed only by an unrefereed AI-platform preprint (rStation 67, Thm B). First test: commit the W(E₈)·μ₄ discriminant survey; compute the 18-point eightfold datum's class and codifferential rank; blind-review Thm B ([scout](research/notes/aj3-next-proving-target.md)).
 2. Alternatives: nonsplit ramified-symbol classes over Q(√−5)/Q(√−15) (then Q(√−2)); split Q(i) eightfolds.

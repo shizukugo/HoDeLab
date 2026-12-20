@@ -1,0 +1,570 @@
+AK1 survey: Q(i) Weil-sixfold class data in G = <W(E8), iI>  (all values exact)
+====================================================================================================
+|G| = 1393459200 = 2 |W(E8)|; roots 240; permutation degree 480 (vectors v, i v); conjugacy classes 224
+character table: 224 irreducible characters, values in Z[i], exact orthogonality sum_k |C_k| chi(g_k) conj(psi(g_k)) = |G| delta: OK;
+  the natural character tr(g) and its conjugate are rows of the table (V is absolutely irreducible).
+elements with c = 1: exactly one class, of size 120 (the reflections of W(E8)); order 2, age 1/2, real
+classes in W(E8): 112; classes in the coset iW: 112; collisions of (order, spectrum, |C|, cycle types on the 480 and 4320
+  vectors) resolved by the sorted list of invariants of s*g over the 120 reflections s: 6 classes
+
+== 1. Class table (label = coset I/W, order, c, age [, suffix]; spectrum = exponents a with eigenvalue exp(2 pi i a)^mult)
+label | order | coset | c | age | age(g^-1) | |C_G(g)| | real | l_3 | l_7 | spectrum
+W1c0a0 | 1 | W | 0 | 0 | 0 | 1393459200 | yes | 0 | 0 | 0^8
+W2c1a1_2 | 2 | W | 1 | 1/2 | 1/2 | 11612160 | yes | 0 | 0 | 0^7 1/2
+W2c2a1 | 2 | W | 2 | 1 | 1 | 368640 | yes | 0 | 0 | 0^6 1/2^2
+W3c2a1 | 3 | W | 2 | 1 | 1 | 622080 | yes | 0 | 0 | 0^6 1/3 2/3
+W2c3a3_2 | 2 | W | 3 | 3/2 | 3/2 | 36864 | yes | 0 | 0 | 0^5 1/2^3
+W4c3a3_2 | 4 | W | 3 | 3/2 | 3/2 | 30720 | yes | 0 | 0 | 0^5 1/4 1/2 3/4
+W6c3a3_2 | 6 | W | 3 | 3/2 | 3/2 | 17280 | yes | 0 | 0 | 0^5 1/3 1/2 2/3
+W2c4a2 | 2 | W | 4 | 2 | 2 | 12288 | yes | 0 | 0 | 0^4 1/2^4
+W2c4a2b | 2 | W | 4 | 2 | 2 | 442368 | yes | 0 | 0 | 0^4 1/2^4
+W3c4a2 | 3 | W | 4 | 2 | 2 | 5184 | yes | 0 | 0 | 0^4 1/3^2 2/3^2
+W4c4a2 | 4 | W | 4 | 2 | 2 | 1536 | yes | 0 | 0 | 0^4 1/4 1/2^2 3/4
+W4c4a2b | 4 | W | 4 | 2 | 2 | 36864 | yes | 0 | 0 | 0^4 1/4^2 3/4^2
+W5c4a2 | 5 | W | 4 | 2 | 2 | 2400 | yes | 0 | 0 | 0^4 1/5 2/5 3/5 4/5
+W6c4a2 | 6 | W | 4 | 2 | 2 | 13824 | yes | 0 | 0 | 0^4 1/6 1/2^2 5/6
+W6c4a2b | 6 | W | 4 | 2 | 2 | 2304 | yes | 0 | 0 | 0^4 1/3 1/2^2 2/3
+W2c5a5_2 | 2 | W | 5 | 5/2 | 5/2 | 36864 | yes | 0 | 0 | 0^3 1/2^5
+W4c5a5_2 | 4 | W | 5 | 5/2 | 5/2 | 512 | yes | 0 | 0 | 0^3 1/4 1/2^3 3/4
+W4c5a5_2b | 4 | W | 5 | 5/2 | 5/2 | 9216 | yes | 0 | 0 | 0^3 1/4 1/2^3 3/4
+W4c5a5_2c | 4 | W | 5 | 5/2 | 5/2 | 3072 | yes | 0 | 0 | 0^3 1/4^2 1/2 3/4^2
+W6c5a5_2 | 6 | W | 5 | 5/2 | 5/2 | 288 | yes | 0 | 0 | 0^3 1/6 1/3 1/2 2/3 5/6
+W6c5a5_2b | 6 | W | 5 | 5/2 | 5/2 | 1152 | yes | 0 | 0 | 0^3 1/6 1/2^3 5/6
+W6c5a5_2c | 6 | W | 5 | 5/2 | 5/2 | 1152 | yes | 0 | 0 | 0^3 1/3 1/2^3 2/3
+W6c5a5_2d | 6 | W | 5 | 5/2 | 5/2 | 864 | yes | 0 | 0 | 0^3 1/3^2 1/2 2/3^2
+W8c5a5_2 | 8 | W | 5 | 5/2 | 5/2 | 768 | yes | 0 | 0 | 0^3 1/8 3/8 1/2 5/8 7/8
+W10c5a5_2 | 10 | W | 5 | 5/2 | 5/2 | 240 | yes | 0 | 0 | 0^3 1/5 2/5 1/2 3/5 4/5
+W12c5a5_2 | 12 | W | 5 | 5/2 | 5/2 | 1152 | yes | 0 | 0 | 0^3 1/6 1/4 1/2 3/4 5/6
+W12c5a5_2b | 12 | W | 5 | 5/2 | 5/2 | 384 | yes | 0 | 0 | 0^3 1/4 1/3 1/2 2/3 3/4
+W2c6a3 | 2 | W | 6 | 3 | 3 | 368640 | yes | 0 | 0 | 0^2 1/2^6
+W3c6a3 | 3 | W | 6 | 3 | 3 | 15552 | yes | 2 | 0 | 0^2 1/3^3 2/3^3
+W4c6a3 | 4 | W | 6 | 3 | 3 | 1536 | yes | 0 | 0 | 0^2 1/4 1/2^4 3/4
+W4c6a3b | 4 | W | 6 | 3 | 3 | 256 | yes | 0 | 0 | 0^2 1/4^2 1/2^2 3/4^2
+W4c6a3c | 4 | W | 6 | 3 | 3 | 2048 | yes | 0 | 0 | 0^2 1/4^2 1/2^2 3/4^2
+W6c6a3 | 6 | W | 6 | 3 | 3 | 96 | yes | 0 | 0 | 0^2 1/6 1/3 1/2^2 2/3 5/6
+W6c6a3b | 6 | W | 6 | 3 | 3 | 432 | yes | 0 | 0 | 0^2 1/6 1/3 1/2^2 2/3 5/6
+W6c6a3c | 6 | W | 6 | 3 | 3 | 864 | yes | 0 | 0 | 0^2 1/6 1/3 1/2^2 2/3 5/6
+W6c6a3d | 6 | W | 6 | 3 | 3 | 2304 | yes | 0 | 0 | 0^2 1/6 1/2^4 5/6
+W6c6a3e | 6 | W | 6 | 3 | 3 | 1728 | yes | 0 | 0 | 0^2 1/6^2 1/3 2/3 5/6^2
+W6c6a3f | 6 | W | 6 | 3 | 3 | 576 | yes | 0 | 0 | 0^2 1/6^2 1/2^2 5/6^2
+W6c6a3g | 6 | W | 6 | 3 | 3 | 13824 | yes | 0 | 0 | 0^2 1/3 1/2^4 2/3
+W6c6a3h | 6 | W | 6 | 3 | 3 | 576 | yes | 0 | 0 | 0^2 1/3^2 1/2^2 2/3^2
+W7c6a3 | 7 | W | 6 | 3 | 3 | 56 | yes | 0 | 0 | 0^2 1/7 2/7 3/7 4/7 5/7 6/7
+W8c6a3 | 8 | W | 6 | 3 | 3 | 256 | yes | 0 | 0 | 0^2 1/8 1/4 3/8 5/8 3/4 7/8
+W8c6a3b | 8 | W | 6 | 3 | 3 | 128 | yes | 0 | 0 | 0^2 1/8 3/8 1/2^2 5/8 7/8
+W9c6a3 | 9 | W | 6 | 3 | 3 | 216 | yes | 0 | 0 | 0^2 1/9 2/9 4/9 5/9 7/9 8/9
+W10c6a3 | 10 | W | 6 | 3 | 3 | 160 | yes | 0 | 0 | 0^2 1/10 3/10 1/2^2 7/10 9/10
+W10c6a3b | 10 | W | 6 | 3 | 3 | 160 | yes | 0 | 0 | 0^2 1/5 2/5 1/2^2 3/5 4/5
+W12c6a3 | 12 | W | 6 | 3 | 3 | 288 | yes | 0 | 0 | 0^2 1/12 1/3 5/12 7/12 2/3 11/12
+W12c6a3b | 12 | W | 6 | 3 | 3 | 192 | yes | 0 | 0 | 0^2 1/6 1/4 1/2^2 3/4 5/6
+W12c6a3c | 12 | W | 6 | 3 | 3 | 192 | yes | 0 | 0 | 0^2 1/4 1/3 1/2^2 2/3 3/4
+W12c6a3d | 12 | W | 6 | 3 | 3 | 1152 | yes | 0 | 0 | 0^2 1/4^2 1/3 2/3 3/4^2
+W15c6a3 | 15 | W | 6 | 3 | 3 | 120 | yes | 0 | 0 | 0^2 1/5 1/3 2/5 3/5 2/3 4/5
+W2c7a7_2 | 2 | W | 7 | 7/2 | 7/2 | 11612160 | yes | 0 | 0 | 0 1/2^7
+W4c7a7_2 | 4 | W | 7 | 7/2 | 7/2 | 30720 | yes | 0 | 0 | 0 1/4 1/2^5 3/4
+W4c7a7_2b | 4 | W | 7 | 7/2 | 7/2 | 3072 | yes | 0 | 0 | 0 1/4^2 1/2^3 3/4^2
+W4c7a7_2c | 4 | W | 7 | 7/2 | 7/2 | 1536 | yes | 0 | 0 | 0 1/4^3 1/2 3/4^3
+W6c7a7_2 | 6 | W | 7 | 7/2 | 7/2 | 288 | yes | 0 | 0 | 0 1/6 1/3 1/2^3 2/3 5/6
+W6c7a7_2b | 6 | W | 7 | 7/2 | 7/2 | 576 | yes | 2 | 0 | 0 1/6 1/3^2 1/2 2/3^2 5/6
+W6c7a7_2c | 6 | W | 7 | 7/2 | 7/2 | 17280 | yes | 0 | 0 | 0 1/6 1/2^5 5/6
+W6c7a7_2d | 6 | W | 7 | 7/2 | 7/2 | 576 | yes | 0 | 0 | 0 1/6^2 1/3 1/2 2/3 5/6^2
+W6c7a7_2e | 6 | W | 7 | 7/2 | 7/2 | 864 | yes | 0 | 0 | 0 1/6^2 1/2^3 5/6^2
+W6c7a7_2f | 6 | W | 7 | 7/2 | 7/2 | 5184 | yes | 0 | 0 | 0 1/6^3 1/2 5/6^3
+W6c7a7_2g | 6 | W | 7 | 7/2 | 7/2 | 5184 | yes | 2 | 0 | 0 1/3^3 1/2 2/3^3
+W8c7a7_2 | 8 | W | 7 | 7/2 | 7/2 | 32 | yes | 0 | 0 | 0 1/8 1/4 3/8 1/2 5/8 3/4 7/8
+W8c7a7_2b | 8 | W | 7 | 7/2 | 7/2 | 128 | yes | 0 | 0 | 0 1/8 1/4 3/8 1/2 5/8 3/4 7/8
+W8c7a7_2c | 8 | W | 7 | 7/2 | 7/2 | 768 | yes | 0 | 0 | 0 1/8 3/8 1/2^3 5/8 7/8
+W10c7a7_2 | 10 | W | 7 | 7/2 | 7/2 | 240 | yes | 0 | 0 | 0 1/10 3/10 1/2^3 7/10 9/10
+W12c7a7_2 | 12 | W | 7 | 7/2 | 7/2 | 96 | yes | 0 | 0 | 0 1/12 1/6 5/12 1/2 7/12 5/6 11/12
+W12c7a7_2b | 12 | W | 7 | 7/2 | 7/2 | 48 | yes | 0 | 0 | 0 1/12 1/4 5/12 1/2 7/12 3/4 11/12
+W12c7a7_2c | 12 | W | 7 | 7/2 | 7/2 | 96 | yes | 0 | 0 | 0 1/12 1/3 5/12 1/2 7/12 2/3 11/12
+W12c7a7_2d | 12 | W | 7 | 7/2 | 7/2 | 144 | yes | 0 | 0 | 0 1/6 1/4 1/3 1/2 2/3 3/4 5/6
+W12c7a7_2e | 12 | W | 7 | 7/2 | 7/2 | 384 | yes | 0 | 0 | 0 1/6 1/4 1/2^3 3/4 5/6
+W12c7a7_2f | 12 | W | 7 | 7/2 | 7/2 | 1152 | yes | 0 | 0 | 0 1/4 1/3 1/2^3 2/3 3/4
+W14c7a7_2 | 14 | W | 7 | 7/2 | 7/2 | 56 | yes | 0 | 0 | 0 1/14 3/14 5/14 1/2 9/14 11/14 13/14
+W14c7a7_2b | 14 | W | 7 | 7/2 | 7/2 | 56 | yes | 0 | 0 | 0 1/7 2/7 3/7 1/2 4/7 5/7 6/7
+W18c7a7_2 | 18 | W | 7 | 7/2 | 7/2 | 72 | yes | 0 | 0 | 0 1/18 5/18 7/18 1/2 11/18 13/18 17/18
+W18c7a7_2b | 18 | W | 7 | 7/2 | 7/2 | 72 | yes | 0 | 0 | 0 1/9 2/9 4/9 1/2 5/9 7/9 8/9
+W20c7a7_2 | 20 | W | 7 | 7/2 | 7/2 | 80 | yes | 0 | 0 | 0 1/10 1/4 3/10 1/2 7/10 3/4 9/10
+W20c7a7_2b | 20 | W | 7 | 7/2 | 7/2 | 80 | yes | 0 | 0 | 0 1/5 1/4 2/5 1/2 3/5 3/4 4/5
+W24c7a7_2 | 24 | W | 7 | 7/2 | 7/2 | 96 | yes | 0 | 0 | 0 1/8 1/6 3/8 1/2 5/8 5/6 7/8
+W24c7a7_2b | 24 | W | 7 | 7/2 | 7/2 | 96 | yes | 0 | 0 | 0 1/8 1/3 3/8 1/2 5/8 2/3 7/8
+W30c7a7_2 | 30 | W | 7 | 7/2 | 7/2 | 120 | yes | 0 | 0 | 0 1/10 1/6 3/10 1/2 7/10 5/6 9/10
+W30c7a7_2b | 30 | W | 7 | 7/2 | 7/2 | 120 | yes | 0 | 0 | 0 1/5 1/3 2/5 1/2 3/5 2/3 4/5
+W2c8a4 | 2 | W | 8 | 4 | 4 | 1393459200 | yes | 0 | 0 | 1/2^8
+W3c8a4 | 3 | W | 8 | 4 | 4 | 311040 | yes | 4 | 0 | 1/3^4 2/3^4
+W4c8a4 | 4 | W | 8 | 4 | 4 | 36864 | yes | 0 | 0 | 1/4^2 1/2^4 3/4^2
+W4c8a4b | 4 | W | 8 | 4 | 4 | 92160 | yes | 0 | 0 | 1/4^4 3/4^4
+W5c8a4 | 5 | W | 8 | 4 | 4 | 1200 | yes | 0 | 0 | 1/5^2 2/5^2 3/5^2 4/5^2
+W6c8a4 | 6 | W | 8 | 4 | 4 | 1728 | yes | 2 | 0 | 1/6 1/3^2 1/2^2 2/3^2 5/6
+W6c8a4b | 6 | W | 8 | 4 | 4 | 622080 | yes | 0 | 0 | 1/6 1/2^6 5/6
+W6c8a4c | 6 | W | 8 | 4 | 4 | 3456 | yes | 2 | 0 | 1/6^2 1/3^2 2/3^2 5/6^2
+W6c8a4d | 6 | W | 8 | 4 | 4 | 5184 | yes | 0 | 0 | 1/6^2 1/2^4 5/6^2
+W6c8a4e | 6 | W | 8 | 4 | 4 | 15552 | yes | 0 | 0 | 1/6^3 1/2^2 5/6^3
+W6c8a4f | 6 | W | 8 | 4 | 4 | 311040 | yes | 0 | 0 | 1/6^4 5/6^4
+W8c8a4 | 8 | W | 8 | 4 | 4 | 256 | yes | 0 | 0 | 1/8 1/4 3/8 1/2^2 5/8 3/4 7/8
+W8c8a4b | 8 | W | 8 | 4 | 4 | 384 | yes | 0 | 0 | 1/8^2 3/8^2 5/8^2 7/8^2
+W9c8a4 | 9 | W | 8 | 4 | 4 | 108 | yes | 2 | 0 | 1/9 2/9 1/3 4/9 5/9 2/3 7/9 8/9
+W10c8a4 | 10 | W | 8 | 4 | 4 | 2400 | yes | 0 | 0 | 1/10 3/10 1/2^4 7/10 9/10
+W10c8a4b | 10 | W | 8 | 4 | 4 | 1200 | yes | 0 | 0 | 1/10^2 3/10^2 7/10^2 9/10^2
+W12c8a4 | 12 | W | 8 | 4 | 4 | 288 | yes | 0 | 0 | 1/12 1/6 5/12 1/2^2 7/12 5/6 11/12
+W12c8a4b | 12 | W | 8 | 4 | 4 | 576 | yes | 0 | 0 | 1/12 1/6^2 5/12 7/12 5/6^2 11/12
+W12c8a4c | 12 | W | 8 | 4 | 4 | 144 | yes | 0 | 0 | 1/12 1/4^2 5/12 7/12 3/4^2 11/12
+W12c8a4d | 12 | W | 8 | 4 | 4 | 576 | yes | 2 | 0 | 1/12 1/3^2 5/12 7/12 2/3^2 11/12
+W12c8a4e | 12 | W | 8 | 4 | 4 | 576 | yes | 0 | 0 | 1/12^2 5/12^2 7/12^2 11/12^2
+W12c8a4f | 12 | W | 8 | 4 | 4 | 1152 | yes | 0 | 0 | 1/6 1/4^2 1/2^2 3/4^2 5/6
+W14c8a4 | 14 | W | 8 | 4 | 4 | 56 | yes | 0 | 0 | 1/14 3/14 5/14 1/2^2 9/14 11/14 13/14
+W15c8a4 | 15 | W | 8 | 4 | 4 | 60 | yes | 0 | 0 | 1/15 2/15 4/15 7/15 8/15 11/15 13/15 14/15
+W18c8a4 | 18 | W | 8 | 4 | 4 | 108 | yes | 0 | 0 | 1/18 1/6 5/18 7/18 11/18 13/18 5/6 17/18
+W18c8a4b | 18 | W | 8 | 4 | 4 | 216 | yes | 0 | 0 | 1/18 5/18 7/18 1/2^2 11/18 13/18 17/18
+W20c8a4 | 20 | W | 8 | 4 | 4 | 40 | yes | 0 | 0 | 1/20 3/20 7/20 9/20 11/20 13/20 17/20 19/20
+W24c8a4 | 24 | W | 8 | 4 | 4 | 48 | yes | 0 | 0 | 1/24 5/24 7/24 11/24 13/24 17/24 19/24 23/24
+W30c8a4 | 30 | W | 8 | 4 | 4 | 60 | yes | 0 | 0 | 1/30 7/30 11/30 13/30 17/30 19/30 23/30 29/30
+W30c8a4b | 30 | W | 8 | 4 | 4 | 120 | yes | 0 | 0 | 1/10 1/6 3/10 1/2^2 7/10 5/6 9/10
+I2c4a2 | 2 | iW | 4 | 2 | 2 | 92160 | yes | 0 | 0 | 0^4 1/2^4
+I4c5a5_2 | 4 | iW | 5 | 5/2 | 5/2 | 1536 | yes | 0 | 0 | 0^3 1/4 1/2^3 3/4
+I4c6a2 | 4 | iW | 6 | 2 | 4 | 36864 | no | 0 | 0 | 0^2 1/4^4 1/2^2
+I4c6a5_2 | 4 | iW | 6 | 5/2 | 7/2 | 3072 | no | 0 | 0 | 0^2 1/4^3 1/2^2 3/4
+I4c6a3 | 4 | iW | 6 | 3 | 3 | 256 | yes | 0 | 0 | 0^2 1/4^2 1/2^2 3/4^2
+I4c6a3b | 4 | iW | 6 | 3 | 3 | 2048 | yes | 0 | 0 | 0^2 1/4^2 1/2^2 3/4^2
+I6c6a3 | 6 | iW | 6 | 3 | 3 | 144 | yes | 0 | 0 | 0^2 1/6 1/3 1/2^2 2/3 5/6
+I12c6a3 | 12 | iW | 6 | 3 | 3 | 1152 | no | 0 | 0 | 0^2 1/12 5/12 1/2^2 3/4^2
+I12c6a3b | 12 | iW | 6 | 3 | 3 | 1152 | no | 0 | 0 | 0^2 1/4^2 1/2^2 7/12 11/12
+I4c6a7_2 | 4 | iW | 6 | 7/2 | 5/2 | 3072 | no | 0 | 0 | 0^2 1/4 1/2^2 3/4^3
+I4c6a4 | 4 | iW | 6 | 4 | 2 | 36864 | no | 0 | 0 | 0^2 1/2^2 3/4^4
+I4c7a5_2 | 4 | iW | 7 | 5/2 | 9/2 | 30720 | no | 0 | 0 | 0 1/4^5 1/2 3/4
+I12c7a5_2 | 12 | iW | 7 | 5/2 | 9/2 | 1152 | no | 0 | 0 | 0 1/12 1/4^3 5/12 1/2 3/4
+I4c7a3 | 4 | iW | 7 | 3 | 4 | 1536 | no | 0 | 0 | 0 1/4^4 1/2 3/4^2
+I8c7a3 | 8 | iW | 7 | 3 | 4 | 256 | no | 0 | 0 | 0 1/8 1/4^2 3/8 1/2 5/8 7/8
+I12c7a3 | 12 | iW | 7 | 3 | 4 | 192 | no | 0 | 0 | 0 1/12 1/4^2 5/12 1/2 3/4^2
+I4c7a7_2 | 4 | iW | 7 | 7/2 | 7/2 | 512 | yes | 0 | 0 | 0 1/4^3 1/2 3/4^3
+I4c7a7_2b | 4 | iW | 7 | 7/2 | 7/2 | 9216 | yes | 0 | 0 | 0 1/4^3 1/2 3/4^3
+I8c7a7_2 | 8 | iW | 7 | 7/2 | 7/2 | 32 | yes | 0 | 0 | 0 1/8 1/4 3/8 1/2 5/8 3/4 7/8
+I8c7a7_2b | 8 | iW | 7 | 7/2 | 7/2 | 128 | yes | 0 | 0 | 0 1/8 1/4 3/8 1/2 5/8 3/4 7/8
+I12c7a7_2 | 12 | iW | 7 | 7/2 | 7/2 | 144 | yes | 0 | 0 | 0 1/12 1/4 5/12 1/2 7/12 3/4 11/12
+I12c7a7_2b | 12 | iW | 7 | 7/2 | 7/2 | 384 | no | 0 | 0 | 0 1/12 1/4 5/12 1/2 3/4^3
+I12c7a7_2c | 12 | iW | 7 | 7/2 | 7/2 | 48 | yes | 0 | 0 | 0 1/6 1/4 1/3 1/2 2/3 3/4 5/6
+I12c7a7_2d | 12 | iW | 7 | 7/2 | 7/2 | 384 | no | 0 | 0 | 0 1/4^3 1/2 7/12 3/4 11/12
+I20c7a7_2 | 20 | iW | 7 | 7/2 | 7/2 | 80 | no | 0 | 0 | 0 1/20 1/4 9/20 1/2 13/20 3/4 17/20
+I20c7a7_2b | 20 | iW | 7 | 7/2 | 7/2 | 80 | no | 0 | 0 | 0 3/20 1/4 7/20 1/2 11/20 3/4 19/20
+I4c7a4 | 4 | iW | 7 | 4 | 3 | 1536 | no | 0 | 0 | 0 1/4^2 1/2 3/4^4
+I8c7a4 | 8 | iW | 7 | 4 | 3 | 256 | no | 0 | 0 | 0 1/8 3/8 1/2 5/8 3/4^2 7/8
+I12c7a4 | 12 | iW | 7 | 4 | 3 | 192 | no | 0 | 0 | 0 1/4^2 1/2 7/12 3/4^2 11/12
+I4c7a9_2 | 4 | iW | 7 | 9/2 | 5/2 | 30720 | no | 0 | 0 | 0 1/4 1/2 3/4^5
+I12c7a9_2 | 12 | iW | 7 | 9/2 | 5/2 | 1152 | no | 0 | 0 | 0 1/4 1/2 7/12 3/4^3 11/12
+I4c8a2 | 4 | iW | 8 | 2 | 6 | 1393459200 | no | 0 | 0 | 1/4^8
+I12c8a2 | 12 | iW | 8 | 2 | 6 | 311040 | no | 0 | 0 | 1/12^4 5/12^4
+I4c8a5_2 | 4 | iW | 8 | 5/2 | 11/2 | 11612160 | no | 0 | 0 | 1/4^7 3/4
+I12c8a5_2 | 12 | iW | 8 | 5/2 | 11/2 | 5184 | no | 0 | 0 | 1/12^3 1/4 5/12^3 3/4
+I4c8a3 | 4 | iW | 8 | 3 | 5 | 368640 | no | 0 | 0 | 1/4^6 3/4^2
+I12c8a3 | 12 | iW | 8 | 3 | 5 | 13824 | no | 0 | 0 | 1/12 1/4^4 5/12 3/4^2
+I12c8a3b | 12 | iW | 8 | 3 | 5 | 576 | no | 1 | 0 | 1/12^2 1/6 1/3 5/12^2 2/3 5/6
+I12c8a3c | 12 | iW | 8 | 3 | 5 | 1728 | no | 0 | 0 | 1/12^2 1/4^2 5/12^2 7/12 11/12
+I12c8a3d | 12 | iW | 8 | 3 | 5 | 576 | no | 0 | 0 | 1/12^2 1/4^2 5/12^2 3/4^2
+I12c8a3e | 12 | iW | 8 | 3 | 5 | 15552 | no | 0 | 0 | 1/12^3 5/12^3 3/4^2
+I12c8a3f | 12 | iW | 8 | 3 | 5 | 622080 | no | 0 | 0 | 1/4^6 7/12 11/12
+I20c8a3 | 20 | iW | 8 | 3 | 5 | 2400 | no | 0 | 0 | 1/20 1/4^4 9/20 13/20 17/20
+I36c8a3 | 36 | iW | 8 | 3 | 5 | 216 | no | 0 | 0 | 1/36 5/36 1/4^2 13/36 17/36 25/36 29/36
+I4c8a7_2 | 4 | iW | 8 | 7/2 | 9/2 | 36864 | no | 0 | 0 | 1/4^5 3/4^3
+I8c8a7_2 | 8 | iW | 8 | 7/2 | 9/2 | 768 | no | 0 | 0 | 1/8 1/4^3 3/8 5/8 3/4 7/8
+I12c8a7_2 | 12 | iW | 8 | 7/2 | 9/2 | 96 | no | 1 | 0 | 1/12 1/6 1/4 1/3 5/12 2/3 3/4 5/6
+I12c8a7_2b | 12 | iW | 8 | 7/2 | 9/2 | 288 | no | 0 | 0 | 1/12 1/4^3 5/12 7/12 3/4 11/12
+I12c8a7_2c | 12 | iW | 8 | 7/2 | 9/2 | 1152 | no | 0 | 0 | 1/12 1/4^3 5/12 3/4^3
+I12c8a7_2d | 12 | iW | 8 | 7/2 | 9/2 | 576 | no | 0 | 0 | 1/12^2 1/4 5/12^2 7/12 3/4 11/12
+I12c8a7_2e | 12 | iW | 8 | 7/2 | 9/2 | 864 | no | 0 | 0 | 1/12^2 1/4 5/12^2 3/4^3
+I12c8a7_2f | 12 | iW | 8 | 7/2 | 9/2 | 17280 | no | 0 | 0 | 1/4^5 7/12 3/4 11/12
+I20c8a7_2 | 20 | iW | 8 | 7/2 | 9/2 | 240 | no | 0 | 0 | 1/20 1/4^3 9/20 13/20 3/4 17/20
+I24c8a7_2 | 24 | iW | 8 | 7/2 | 9/2 | 96 | no | 0 | 0 | 1/12 1/8 1/4 3/8 5/12 5/8 3/4 7/8
+I28c8a7_2 | 28 | iW | 8 | 7/2 | 9/2 | 56 | no | 0 | 0 | 1/28 5/28 1/4 9/28 13/28 17/28 3/4 25/28
+I36c8a7_2 | 36 | iW | 8 | 7/2 | 9/2 | 72 | no | 0 | 0 | 1/36 5/36 1/4 13/36 17/36 25/36 3/4 29/36
+I60c8a7_2 | 60 | iW | 8 | 7/2 | 9/2 | 120 | no | 0 | 0 | 1/12 3/20 1/4 7/20 5/12 11/20 3/4 19/20
+I4c8a4 | 4 | iW | 8 | 4 | 4 | 12288 | yes | 0 | 0 | 1/4^4 3/4^4
+I4c8a4b | 4 | iW | 8 | 4 | 4 | 442368 | yes | 0 | 0 | 1/4^4 3/4^4
+I6c8a4 | 6 | iW | 8 | 4 | 4 | 576 | yes | 2 | 0 | 1/6^2 1/3^2 2/3^2 5/6^2
+I8c8a4 | 8 | iW | 8 | 4 | 4 | 128 | yes | 0 | 0 | 1/8 1/4^2 3/8 5/8 3/4^2 7/8
+I8c8a4b | 8 | iW | 8 | 4 | 4 | 384 | yes | 0 | 0 | 1/8^2 3/8^2 5/8^2 7/8^2
+I10c8a4 | 10 | iW | 8 | 4 | 4 | 40 | yes | 0 | 0 | 1/10 1/5 3/10 2/5 3/5 7/10 4/5 9/10
+I12c8a4 | 12 | iW | 8 | 4 | 4 | 288 | no | 1 | 0 | 1/12 1/6 1/3 5/12 2/3 3/4^2 5/6
+I12c8a4b | 12 | iW | 8 | 4 | 4 | 96 | yes | 0 | 0 | 1/12 1/4^2 5/12 7/12 3/4^2 11/12
+I12c8a4c | 12 | iW | 8 | 4 | 4 | 432 | yes | 0 | 0 | 1/12 1/4^2 5/12 7/12 3/4^2 11/12
+I12c8a4d | 12 | iW | 8 | 4 | 4 | 864 | yes | 0 | 0 | 1/12 1/4^2 5/12 7/12 3/4^2 11/12
+I12c8a4e | 12 | iW | 8 | 4 | 4 | 2304 | no | 0 | 0 | 1/12 1/4^2 5/12 3/4^4
+I12c8a4f | 12 | iW | 8 | 4 | 4 | 3456 | yes | 0 | 0 | 1/12^2 5/12^2 7/12^2 11/12^2
+I12c8a4g | 12 | iW | 8 | 4 | 4 | 5184 | no | 0 | 0 | 1/12^2 5/12^2 3/4^4
+I12c8a4h | 12 | iW | 8 | 4 | 4 | 288 | no | 1 | 0 | 1/6 1/4^2 1/3 7/12 2/3 5/6 11/12
+I12c8a4i | 12 | iW | 8 | 4 | 4 | 2304 | no | 0 | 0 | 1/4^4 7/12 3/4^2 11/12
+I12c8a4j | 12 | iW | 8 | 4 | 4 | 5184 | no | 0 | 0 | 1/4^4 7/12^2 11/12^2
+I20c8a4 | 20 | iW | 8 | 4 | 4 | 160 | no | 0 | 0 | 1/20 1/4^2 9/20 13/20 3/4^2 17/20
+I20c8a4b | 20 | iW | 8 | 4 | 4 | 1200 | no | 0 | 0 | 1/20^2 9/20^2 13/20^2 17/20^2
+I20c8a4c | 20 | iW | 8 | 4 | 4 | 160 | no | 0 | 0 | 3/20 1/4^2 7/20 11/20 3/4^2 19/20
+I20c8a4d | 20 | iW | 8 | 4 | 4 | 1200 | no | 0 | 0 | 3/20^2 7/20^2 11/20^2 19/20^2
+I24c8a4 | 24 | iW | 8 | 4 | 4 | 48 | yes | 0 | 0 | 1/24 5/24 7/24 11/24 13/24 17/24 19/24 23/24
+I28c8a4 | 28 | iW | 8 | 4 | 4 | 56 | no | 0 | 0 | 1/28 5/28 9/28 13/28 17/28 3/4^2 25/28
+I28c8a4b | 28 | iW | 8 | 4 | 4 | 56 | no | 0 | 0 | 3/28 1/4^2 11/28 15/28 19/28 23/28 27/28
+I36c8a4 | 36 | iW | 8 | 4 | 4 | 108 | no | 0 | 0 | 1/36 5/36 13/36 17/36 7/12 25/36 29/36 11/12
+I36c8a4b | 36 | iW | 8 | 4 | 4 | 108 | no | 0 | 0 | 1/12 7/36 11/36 5/12 19/36 23/36 31/36 35/36
+I60c8a4 | 60 | iW | 8 | 4 | 4 | 60 | no | 0 | 0 | 1/60 13/60 17/60 29/60 37/60 41/60 49/60 53/60
+I60c8a4b | 60 | iW | 8 | 4 | 4 | 120 | no | 0 | 0 | 1/20 1/4^2 9/20 7/12 13/20 17/20 11/12
+I60c8a4c | 60 | iW | 8 | 4 | 4 | 120 | no | 0 | 0 | 1/12 3/20 7/20 5/12 11/20 3/4^2 19/20
+I60c8a4d | 60 | iW | 8 | 4 | 4 | 60 | no | 0 | 0 | 7/60 11/60 19/60 23/60 31/60 43/60 47/60 59/60
+I4c8a9_2 | 4 | iW | 8 | 9/2 | 7/2 | 36864 | no | 0 | 0 | 1/4^3 3/4^5
+I8c8a9_2 | 8 | iW | 8 | 9/2 | 7/2 | 768 | no | 0 | 0 | 1/8 1/4 3/8 5/8 3/4^3 7/8
+I12c8a9_2 | 12 | iW | 8 | 9/2 | 7/2 | 288 | no | 0 | 0 | 1/12 1/4 5/12 7/12 3/4^3 11/12
+I12c8a9_2b | 12 | iW | 8 | 9/2 | 7/2 | 576 | no | 0 | 0 | 1/12 1/4 5/12 7/12^2 3/4 11/12^2
+I12c8a9_2c | 12 | iW | 8 | 9/2 | 7/2 | 17280 | no | 0 | 0 | 1/12 1/4 5/12 3/4^5
+I12c8a9_2d | 12 | iW | 8 | 9/2 | 7/2 | 96 | no | 1 | 0 | 1/6 1/4 1/3 7/12 2/3 3/4 5/6 11/12
+I12c8a9_2e | 12 | iW | 8 | 9/2 | 7/2 | 1152 | no | 0 | 0 | 1/4^3 7/12 3/4^3 11/12
+I12c8a9_2f | 12 | iW | 8 | 9/2 | 7/2 | 864 | no | 0 | 0 | 1/4^3 7/12^2 3/4 11/12^2
+I20c8a9_2 | 20 | iW | 8 | 9/2 | 7/2 | 240 | no | 0 | 0 | 3/20 1/4 7/20 11/20 3/4^3 19/20
+I24c8a9_2 | 24 | iW | 8 | 9/2 | 7/2 | 96 | no | 0 | 0 | 1/8 1/4 3/8 7/12 5/8 3/4 7/8 11/12
+I28c8a9_2 | 28 | iW | 8 | 9/2 | 7/2 | 56 | no | 0 | 0 | 3/28 1/4 11/28 15/28 19/28 3/4 23/28 27/28
+I36c8a9_2 | 36 | iW | 8 | 9/2 | 7/2 | 72 | no | 0 | 0 | 7/36 1/4 11/36 19/36 23/36 3/4 31/36 35/36
+I60c8a9_2 | 60 | iW | 8 | 9/2 | 7/2 | 120 | no | 0 | 0 | 1/20 1/4 9/20 7/12 13/20 3/4 17/20 11/12
+I4c8a5 | 4 | iW | 8 | 5 | 3 | 368640 | no | 0 | 0 | 1/4^2 3/4^6
+I12c8a5 | 12 | iW | 8 | 5 | 3 | 1728 | no | 0 | 0 | 1/12 5/12 7/12^2 3/4^2 11/12^2
+I12c8a5b | 12 | iW | 8 | 5 | 3 | 622080 | no | 0 | 0 | 1/12 5/12 3/4^6
+I12c8a5c | 12 | iW | 8 | 5 | 3 | 576 | no | 1 | 0 | 1/6 1/3 7/12^2 2/3 5/6 11/12^2
+I12c8a5d | 12 | iW | 8 | 5 | 3 | 13824 | no | 0 | 0 | 1/4^2 7/12 3/4^4 11/12
+I12c8a5e | 12 | iW | 8 | 5 | 3 | 576 | no | 0 | 0 | 1/4^2 7/12^2 3/4^2 11/12^2
+I12c8a5f | 12 | iW | 8 | 5 | 3 | 15552 | no | 0 | 0 | 1/4^2 7/12^3 11/12^3
+I20c8a5 | 20 | iW | 8 | 5 | 3 | 2400 | no | 0 | 0 | 3/20 7/20 11/20 3/4^4 19/20
+I36c8a5 | 36 | iW | 8 | 5 | 3 | 216 | no | 0 | 0 | 7/36 11/36 19/36 23/36 3/4^2 31/36 35/36
+I4c8a11_2 | 4 | iW | 8 | 11/2 | 5/2 | 11612160 | no | 0 | 0 | 1/4 3/4^7
+I12c8a11_2 | 12 | iW | 8 | 11/2 | 5/2 | 5184 | no | 0 | 0 | 1/4 7/12^3 3/4 11/12^3
+I4c8a6 | 4 | iW | 8 | 6 | 2 | 1393459200 | no | 0 | 0 | 3/4^8
+I12c8a6 | 12 | iW | 8 | 6 | 2 | 311040 | no | 0 | 0 | 7/12^4 11/12^4
+(l_q = length over O_K (x) Z_q of H^1(<g>, Z[i]^8), q = 3, 7 inert in Q(i); H^1 has no 11-torsion for any class: asserted.)
+l_7 = 0 for all 224 classes, including the 8 classes of order divisible by 7 (W7c6a3, W14c7a7_2, W14c7a7_2b, W14c8a4, I28c8a7_2, I28c8a4, I28c8a4b, I28c8a9_2): Z[i]^8 has no 7-torsion in
+  H^1(<g>, -) for any g in G.
+classes with l_3 odd (6, all of order 12, c = 8, in iW): I12c8a3b, I12c8a7_2, I12c8a4, I12c8a4h, I12c8a9_2d, I12c8a5c
+
+== 2. F3 (excess lemma), exact
+max over w in W(E8) of the multiplicity of the eigenvalue i (= that of -i): 4; hence c(g) >= 8 - 4 = 4 for every g in iW;
+min c over the 112 i-coset classes = 4 (attained by: I2c4a2).
+Eightfolds (n = 4, m = 8): sum c = 16 + 8 = 24 and dominance needs r >= n^2 + 3 = 19, so the excess sum (c_j - 1) = 24 - r <= 5;
+  a Q(i) datum needs >= 2 i-coset points, each with c - 1 >= 3, so excess >= 6 > 5: no dominant W(E8).mu4 family of Q(i)-Weil eightfolds.
+Sixfolds (n = 3, m = 6): sum c = 22, r >= 12 gives excess <= 10; i-coset points contribute >= 3 each, so exactly 2 of them
+  (4 would need excess >= 12), r <= 22 - 6 = 16, and the W-type non-reflection points have total excess <= 4.
+
+== 3. Enumeration of class data
+Conditions: multiset of nontrivial classes, r points; m = sum c - 16 = 6 (sum c = 22); Chevalley-Weil Hodge numbers
+  (sum age(g_j) - 8, sum age(g_j^-1) - 8) = (3,3) (both orientation conventions give the same condition since
+  age(g) + age(g^-1) = c(g)); r >= 12 (the image of the period map has dimension <= r - 3, the Weil-sixfold domain has
+  dimension n^2 = 9; Severn Cor. "Budget"); an even number >= 2 of points in iW (product one forces evenness; >= 2 makes
+  the character field Q(i)).
+number of class data: 257
+by r: r=12: 188, r=13: 51, r=14: 14, r=15: 3, r=16: 1
+by number of W-type non-reflection points: 0: 79, 1: 98, 2: 58, 3: 17, 4: 5
+data of shape (C1, C2, R^10) (two i-coset points, ten reflections, r = 12): 56; of shape (C1, C2, R^p), any p: 79
+data containing a point of order divisible by 7: 2
+    I2c4a2 I28c8a4 R^10
+    I2c4a2 I28c8a4b R^10
+classes of order divisible by 11: none (11 does not divide |G| = 2^15 3^5 5^2 7).
+
+== 4. Class-level product-one counts N = (prod |C_j| / |G|) sum_chi prod chi(C_j) / chi(1)^(r-2) (exact)
+N > 0 for all 257 data (no datum is excluded by the class-level obstruction); N has between 20 and 29 decimal digits.
+
+== 5. Validation of the cup-product normalization on unbalanced data (sum age = 10 or 12; Hodge numbers (2,4)/(4,2))
+  I2c4a2 I4c8a3 R^10 : |<tuple>| = 1393459200 ; (sum age(g)-8, sum age(g^-1)-8) = (2, 4) ; signature of h = iS: (4, 2)
+  I2c4a2 I12c8a3 R^10 : |<tuple>| = 1393459200 ; (sum age(g)-8, sum age(g^-1)-8) = (2, 4) ; signature of h = iS: (4, 2)
+  I2c4a2 I4c8a5 R^10 : |<tuple>| = 1393459200 ; (sum age(g)-8, sum age(g^-1)-8) = (4, 2) ; signature of h = iS: (2, 4)
+  I2c4a2 I12c8a5 R^10 : |<tuple>| = 1393459200 ; (sum age(g)-8, sum age(g^-1)-8) = (4, 2) ; signature of h = iS: (2, 4)
+  => in this normalization h = iS has signature (sum age(g_j^-1) - 8, sum age(g_j) - 8): consistent with the
+     Chevalley-Weil prediction (Severn transfer-theorem eq. after Prop. "defect": dims sum age(g^-1) - d and sum age(g) - d).
+
+== 6. Survey: one line per datum (tuples generate G unless stated)
+Columns: #, datum, r, family dim r-3, N digits, tuples found / GAP attempts, genus of the G-cover (Riemann-Hurwitz),
+  det h of each tuple (in the computed basis), class of each; local-formula prediction; braid check.
+#1 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W2c2a1 W2c2a1 R^6 | r=12 | dim 9 | N 27 digits | 6/6 | genus 2786918401 | det h: -2^2*5, -2^2*5, -2^2, -5^2, -1, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -29, same class
+#2 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W2c2a1 W3c2a1 R^6 | r=12 | dim 9 | N 27 digits | 6/7 | genus 2903040001 | det h: -2^4, -2^2, -2^2, -1, -2^8, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#3 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W3c2a1 W3c2a1 R^6 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3019161601 | det h: -1, -2*5, -2^6, -2^5, -2^5, -2^11 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#4 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W2c3a3_2 R^7 | r=12 | dim 9 | N 27 digits | 6/9 | genus 2786918401 | det h: -2^4, -1, -2^3*5, -2, -2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#5 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W4c3a3_2 R^7 | r=12 | dim 9 | N 27 digits | 6/6 | genus 2961100801 | det h: -2^7*5, -2^2, -2^2*5, -2^6, -2^4, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#6 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W6c3a3_2 R^7 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3019161601 | det h: -3^6, -2^3, -2, -2^4, -1, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#7 | I2c4a2 I2c4a2 W2c2a1 W3c2a1 W3c2a1 W3c2a1 R^6 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3135283201 | det h: -2^4, -2^4, -2^4, -2^2, -2^3*5, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#8 | I2c4a2 I2c4a2 W2c2a1 W3c2a1 W2c3a3_2 R^7 | r=12 | dim 9 | N 26 digits | 6/7 | genus 2903040001 | det h: -2^6*5^2, -2^7, -2^10, -1, -2^6, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -5^2, same class
+#9 | I2c4a2 I2c4a2 W2c2a1 W3c2a1 W4c3a3_2 R^7 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^8, -2, -2^6, -2^2, -2*5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#10 | I2c4a2 I2c4a2 W2c2a1 W3c2a1 W6c3a3_2 R^7 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3135283201 | det h: -5, -2^2, -2^10, -2^2, -2^2, -2^12 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#11 | I2c4a2 I2c4a2 W2c2a1 W2c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/24 | genus 2786918401 | det h: -2^4*5, -2*5, -2*5, -3^8, -1, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -5, same class
+#12 | I2c4a2 I2c4a2 W2c2a1 W2c4a2b R^8 | r=12 | dim 9 | N 24 digits | 6/240 | genus 2786918401 | det h: -2^3, -2^6, -2^5*5, -2^3, -2^3, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#13 | I2c4a2 I2c4a2 W2c2a1 W3c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/8 | genus 2903040001 | det h: -2^6, -2, -1, -1, -5, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -5, same class
+#14 | I2c4a2 I2c4a2 W2c2a1 W4c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 2961100801 | det h: -2^14*5^2, -2^10, -5^2, -2^3, -2^4, -2^5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#15 | I2c4a2 I2c4a2 W2c2a1 W4c4a2b R^8 | r=12 | dim 9 | N 25 digits | 6/12 | genus 2961100801 | det h: -1, -2^4, -2^8, -2^2, -2^9, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#16 | I2c4a2 I2c4a2 W2c2a1 W5c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 2995937281 | det h: -2^2, -2^6, -2^3, -1, -2^2, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#17 | I2c4a2 I2c4a2 W2c2a1 W6c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3019161601 | det h: -2^6*3^2, -1, -1, -2^2, -2^4*3^8, -3^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*5, same class
+#18 | I2c4a2 I2c4a2 W2c2a1 W6c4a2b R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3019161601 | det h: -2^3, -2^2, -2^5*3^2*5, -2, -1, -2^2*13 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5, same class
+#19 | I2c4a2 I2c4a2 W3c2a1 W3c2a1 W3c2a1 W3c2a1 R^6 | r=12 | dim 9 | N 26 digits | 6/8 | genus 3251404801 | det h: -2^2, -1, -2^2, -2^2, -2^14, -2^3*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8*5, same class
+#20 | I2c4a2 I2c4a2 W3c2a1 W3c2a1 W2c3a3_2 R^7 | r=12 | dim 9 | N 26 digits | 6/12 | genus 3019161601 | det h: -2^8, -2^2, -2^5, -2^4, -2^10, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#21 | I2c4a2 I2c4a2 W3c2a1 W3c2a1 W4c3a3_2 R^7 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3193344001 | det h: -2^4, -2^2, -2^5*5, -2^2*3^10, -1, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9, same class
+#22 | I2c4a2 I2c4a2 W3c2a1 W3c2a1 W6c3a3_2 R^7 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2^4, -2^2, -2^10*5^2, -1, -2^3, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#23 | I2c4a2 I2c4a2 W3c2a1 W2c4a2 R^8 | r=12 | dim 9 | N 25 digits | 6/16 | genus 2903040001 | det h: -2^5, -2^2, -5, -2, -2^6, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9, same class
+#24 | I2c4a2 I2c4a2 W3c2a1 W2c4a2b R^8 | r=12 | dim 9 | N 24 digits | 6/225 | genus 2903040001 | det h: -2^8, -2^4, -2^6, -2^6, -2^2*5^2, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#25 | I2c4a2 I2c4a2 W3c2a1 W3c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/9 | genus 3019161601 | det h: -2, -1, -2^2, -3^6, -2^6*3^2, -2^4*5^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*5, same class
+#26 | I2c4a2 I2c4a2 W3c2a1 W4c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2, -2^4, -5^2, -2^7, -2^3*5, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#27 | I2c4a2 I2c4a2 W3c2a1 W4c4a2b R^8 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3077222401 | det h: -2^2, -2^4, -2^2, -2^7, -1, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#28 | I2c4a2 I2c4a2 W3c2a1 W5c4a2 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3112058881 | det h: -1, -2^2, -3^4, -2^3, -2^3, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#29 | I2c4a2 I2c4a2 W3c2a1 W6c4a2 R^8 | r=12 | dim 9 | N 25 digits | 6/9 | genus 3135283201 | det h: -1, -1, -5, -2^6, -1, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^14*5^11, same class
+#30 | I2c4a2 I2c4a2 W3c2a1 W6c4a2b R^8 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3135283201 | det h: -2^6, -2^6*5*17, -5, -2*5, -2^2*5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^11, same class
+#31 | I2c4a2 I2c4a2 W2c3a3_2 W2c3a3_2 R^8 | r=12 | dim 9 | N 26 digits | 6/8 | genus 2786918401 | det h: -2^5, -2^6, -2^6, -2^2*3^4, -2^2, -2^6*3^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#32 | I2c4a2 I2c4a2 W2c3a3_2 W4c3a3_2 R^8 | r=12 | dim 9 | N 26 digits | 6/8 | genus 2961100801 | det h: -2^2, -1, -5, -1, -2^12, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^12, same class
+#33 | I2c4a2 I2c4a2 W2c3a3_2 W6c3a3_2 R^8 | r=12 | dim 9 | N 26 digits | 6/10 | genus 3019161601 | det h: -2^2, -2, -2^4, -1, -2^4, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#34 | I2c4a2 I2c4a2 W4c3a3_2 W4c3a3_2 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3135283201 | det h: -2^2, -1, -2^3, -3^2, -2^2, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#35 | I2c4a2 I2c4a2 W4c3a3_2 W6c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3193344001 | det h: -2^6, -2, -1, -1, -5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^12, same class
+#36 | I2c4a2 I2c4a2 W6c3a3_2 W6c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3251404801 | det h: -2^2, -2^2, -1, -2^6, -3^2, -2^2*3^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#37 | I2c4a2 I2c4a2 W2c5a5_2 R^9 | r=12 | dim 9 | N 24 digits | 6/310 | genus 2786918401 | det h: -2^8*3^2, -2^2, -2^3, -2^4, -2^3, -2^2*5^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^12, same class
+#38 | I2c4a2 I2c4a2 W4c5a5_2 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 2961100801 | det h: -2^6, -2, -2^8, -2^14, -2^7, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8*5, same class
+#39 | I2c4a2 I2c4a2 W4c5a5_2b R^9 | r=12 | dim 9 | N 24 digits | 6/60 | genus 2961100801 | det h: -2^8, -2^4, -2^2, -2^4, -2^4, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#40 | I2c4a2 I2c4a2 W4c5a5_2c R^9 | r=12 | dim 9 | N 25 digits | 6/19 | genus 2961100801 | det h: -2^5, -3^4*5^2, -2^3, -2^4*5, -2^6, -5^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7*5, same class
+#41 | I2c4a2 I2c4a2 W6c5a5_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3019161601 | det h: -17, -2, -2^3, -2^2, -2^3, -2^4*5^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#42 | I2c4a2 I2c4a2 W6c5a5_2b R^9 | r=12 | dim 9 | N 25 digits | 6/18 | genus 3019161601 | det h: -2^4, -2^2*5^2, -1, -2^2, -13, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#43 | I2c4a2 I2c4a2 W6c5a5_2c R^9 | r=12 | dim 9 | N 25 digits | 6/28 | genus 3019161601 | det h: -2^4, -2, -5, -5^2, -2^4, -2^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5, same class
+#44 | I2c4a2 I2c4a2 W6c5a5_2d R^9 | r=12 | dim 9 | N 25 digits | 6/20 | genus 3019161601 | det h: -2^2*5^2, -2^3, -2^6, -5*13, -5^2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5^2, same class
+#45 | I2c4a2 I2c4a2 W8c5a5_2 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3048192001 | det h: -2^9, -2^4, -2, -2*5, -2^8*5, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#46 | I2c4a2 I2c4a2 W10c5a5_2 R^9 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3065610241 | det h: -1, -2^3, -1, -1, -2^8*5^2, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#47 | I2c4a2 I2c4a2 W12c5a5_2 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3077222401 | det h: -2^2*5, -2^10, -1, -5, -2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#48 | I2c4a2 I2c4a2 W12c5a5_2b R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2, -2, -2, -2^8, -2^5, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#49 | I2c4a2 I4c5a5_2 W2c2a1 W2c2a1 W2c2a1 R^7 | r=12 | dim 9 | N 27 digits | 6/6 | genus 2961100801 | det h: -1, -2, -2^2, -2^3*3^6, -2^4, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*5, same class
+#50 | I2c4a2 I4c5a5_2 W2c2a1 W2c2a1 W3c2a1 R^7 | r=12 | dim 9 | N 27 digits | 6/7 | genus 3077222401 | det h: -2^3*5, -2^6, -2^5, -2^13, -2^11, -2^8*3^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#51 | I2c4a2 I4c5a5_2 W2c2a1 W3c2a1 W3c2a1 R^7 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3193344001 | det h: -2^6, -2^3*5, -2^2, -1, -2^2*5, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#52 | I2c4a2 I4c5a5_2 W2c2a1 W2c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/7 | genus 2961100801 | det h: -2^5, -2^2*5, -2^6, -2, -1, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#53 | I2c4a2 I4c5a5_2 W2c2a1 W4c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3135283201 | det h: -5, -1, -2, -2^11, -1, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^11, same class
+#54 | I2c4a2 I4c5a5_2 W2c2a1 W6c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3193344001 | det h: -2^4, -5, -2^2*5, -2, -2^5*5, -2^9*3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#55 | I2c4a2 I4c5a5_2 W3c2a1 W3c2a1 W3c2a1 R^7 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3309465601 | det h: -1, -2^7, -2^3, -2^3, -2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#56 | I2c4a2 I4c5a5_2 W3c2a1 W2c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3077222401 | det h: -1, -2^12, -2^2, -2*5, -1, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#57 | I2c4a2 I4c5a5_2 W3c2a1 W4c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3251404801 | det h: -2^8, -2^2*5, -2^2, -2^8*5, -2^11, -2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#58 | I2c4a2 I4c5a5_2 W3c2a1 W6c3a3_2 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3309465601 | det h: -2^5, -2^2*5, -2^6, -2^10*5, -2^5, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#59 | I2c4a2 I4c5a5_2 W2c4a2 R^9 | r=12 | dim 9 | N 26 digits | 6/12 | genus 2961100801 | det h: -2, -2, -2^9, -2^10, -2^2*5, -2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#60 | I2c4a2 I4c5a5_2 W2c4a2b R^9 | r=12 | dim 9 | N 24 digits | 6/115 | genus 2961100801 | det h: -2^6, -2^4, -2^3, -2^8, -2^2, -2^10*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#61 | I2c4a2 I4c5a5_2 W3c4a2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^3*3^2, -1, -2^6, -2^2, -1, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#62 | I2c4a2 I4c5a5_2 W4c4a2 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3135283201 | det h: -2*3^4*5, -2^3, -2, -2^2*3^2, -2, -2^3*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#63 | I2c4a2 I4c5a5_2 W4c4a2b R^9 | r=12 | dim 9 | N 25 digits | 6/13 | genus 3135283201 | det h: -2, -2, -1, -2^2, -2, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#64 | I2c4a2 I4c5a5_2 W5c4a2 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3170119681 | det h: -2^2, -2^5*5, -3^4, -2, -2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9, same class
+#65 | I2c4a2 I4c5a5_2 W6c4a2 R^9 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3193344001 | det h: -2^4*5, -2*5, -5, -2^3, -2^3*3^4, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5, same class
+#66 | I2c4a2 I4c5a5_2 W6c4a2b R^9 | r=12 | dim 9 | N 27 digits | 6/7 | genus 3193344001 | det h: -2^2, -3^2, -5, -2^6*5, -2^3, -2^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^20, same class
+#67 | I2c4a2 I4c6a3 W2c2a1 W2c2a1 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 2961100801 | det h: -2^8*5, -2, -2, -1, -2*5, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2*3^10, same class
+#68 | I2c4a2 I4c6a3 W2c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^8, -37, -2^4, -2^2, -2^3*3^2, -2^7*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4*3^2, same class
+#69 | I2c4a2 I4c6a3 W3c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3193344001 | det h: -2^5*5, -2^2, -2, -1, -3^2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*5, same class
+#70 | I2c4a2 I4c6a3 W2c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 2961100801 | det h: -2^2, -2^8, -2^2*5^2, -5^2, -2^8, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5, same class
+#71 | I2c4a2 I4c6a3 W4c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3135283201 | det h: -2^2*5, -2^3*5, -2^2, -2^6*3^2, -2^2, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2*5^2, same class
+#72 | I2c4a2 I4c6a3 W6c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3193344001 | det h: -2^8, -2^5, -1, -2^7, -2^7, -2^11 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#73 | I2c4a2 I4c6a3b W2c2a1 W2c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 2961100801 | det h: -2^2, -2^2*5, -2, -2^6, -2^3, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#74 | I2c4a2 I4c6a3b W2c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^7, -2^2*5, -2*5, -2^6, -2^13*13, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#75 | I2c4a2 I4c6a3b W3c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 25 digits | 6/8 | genus 3193344001 | det h: -2^12*5, -2^4, -2^8, -2^3, -2, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9, same class
+#76 | I2c4a2 I4c6a3b W2c3a3_2 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 2961100801 | det h: -2^2, -2^7*13, -2^2*3^2, -2^3*3^2, -2^7, -2*3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#77 | I2c4a2 I4c6a3b W4c3a3_2 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3135283201 | det h: -2^2*5, -2^7*5, -2*5, -2^2*3^4*5, -2*3^2, -2^10 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#78 | I2c4a2 I4c6a3b W6c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3193344001 | det h: -2^4, -2^3*3^2, -2^11, -2^2, -2^9, -2^5*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#79 | I2c4a2 I6c6a3 W2c2a1 W2c2a1 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3019161601 | det h: -2, -2^7*17, -1, -2^2, -2^6*13, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#80 | I2c4a2 I6c6a3 W2c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3135283201 | det h: -2^2, -2, -2^6, -2^3*5, -1, -2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#81 | I2c4a2 I6c6a3 W3c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2^7, -2^7*13, -1, -2^4, -1, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#82 | I2c4a2 I6c6a3 W2c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3019161601 | det h: -2^6, -2^6, -2^6*5, -2^3, -2*5, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -3^10, same class
+#83 | I2c4a2 I6c6a3 W4c3a3_2 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3193344001 | det h: -2^3, -2^2, -2, -2^3*3^4, -1, -2^9*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#84 | I2c4a2 I6c6a3 W6c3a3_2 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3251404801 | det h: -2^9, -1, -2^7, -2, -1, -2^9*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7*3^2, same class
+#85 | I2c4a2 I12c6a3 W2c2a1 W2c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^10, -2^5, -5, -2^2, -2^2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10, same class
+#86 | I2c4a2 I12c6a3 W2c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3193344001 | det h: -5, -2^2, -2, -2^2, -2^5, -2^10 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#87 | I2c4a2 I12c6a3 W3c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3309465601 | det h: -2^3, -2, -2^3, -1, -2^4*5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#88 | I2c4a2 I12c6a3 W2c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^4*5, -5, -2^7, -5, -2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#89 | I2c4a2 I12c6a3 W4c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3251404801 | det h: -1, -2, -5, -2^5*5, -2^2, -2*13 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#90 | I2c4a2 I12c6a3 W6c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3309465601 | det h: -5, -1, -2^2, -2^3, -5, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#91 | I2c4a2 I12c6a3b W2c2a1 W2c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -1, -1, -2^2, -1, -13, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10, same class
+#92 | I2c4a2 I12c6a3b W2c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3193344001 | det h: -2^6*5, -2^4*3^2, -13, -2^3, -2, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#93 | I2c4a2 I12c6a3b W3c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3309465601 | det h: -2^4, -2^2, -2^15, -2^4*3^2, -2^10, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#94 | I2c4a2 I12c6a3b W2c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3077222401 | det h: -2, -2, -2^2*5, -1, -2^3, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5^5, same class
+#95 | I2c4a2 I12c6a3b W4c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -1, -2^9, -2^4, -2^6, -2, -2^12 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#96 | I2c4a2 I12c6a3b W6c3a3_2 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3309465601 | det h: -2^2, -2, -1, -2, -1, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#97 | I2c4a2 I4c7a7_2 W2c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 2961100801 | det h: -2^6, -2^7, -2^3, -2^2, -2^5, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#98 | I2c4a2 I4c7a7_2 W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3077222401 | det h: -2^2, -2^4*5, -2^6, -2^3, -2^2, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#99 | I2c4a2 I4c7a7_2b W2c2a1 R^9 | r=12 | dim 9 | N 24 digits | 6/8 | genus 2961100801 | det h: -2^7, -2^8, -2^6, -2^4, -2^6, -2^12 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#100 | I2c4a2 I4c7a7_2b W3c2a1 R^9 | r=12 | dim 9 | N 23 digits | 6/11 | genus 3077222401 | det h: -2^16, -2^3, -2^2, -2^2, -2^2, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^11, same class
+#101 | I2c4a2 I8c7a7_2 W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3048192001 | det h: -2^7, -2^11, -2^2, -2*3^6*5, -2^3, -2^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#102 | I2c4a2 I8c7a7_2 W3c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3164313601 | det h: -2*5, -2^9, -2^10, -2^7*5, -2^2, -2^5*3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*5, same class
+#103 | I2c4a2 I8c7a7_2b W2c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3048192001 | det h: -2^7*13, -2, -2, -2^4*3^4*5, -2^4*3^6, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9, same class
+#104 | I2c4a2 I8c7a7_2b W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/9 | genus 3164313601 | det h: -2^10, -2^4, -2^9, -2^12*5, -2^5, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#105 | I2c4a2 I12c7a7_2 W2c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3077222401 | det h: -2*3^4, -2, -1, -2^3*3^2, -2^4, -2^11 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#106 | I2c4a2 I12c7a7_2 W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3193344001 | det h: -2^5, -2^5, -1, -2^2, -2^7, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -5^7, same class
+#107 | I2c4a2 I12c7a7_2b W2c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3077222401 | det h: -2^8, -2^4, -2^3, -2^7*3^2, -2^4, -2^11 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^15, same class
+#108 | I2c4a2 I12c7a7_2b W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3193344001 | det h: -2*5, -2*17, -2*5, -2^2, -2, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4*5, same class
+#109 | I2c4a2 I12c7a7_2c W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3077222401 | det h: -2^3*5, -2^7*5, -1, -2^4*5, -2^3*5, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^19*13, same class
+#110 | I2c4a2 I12c7a7_2c W3c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3193344001 | det h: -1, -2^4*17, -2^5*5, -2^4, -5, -2^7*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9*5^7, same class
+#111 | I2c4a2 I12c7a7_2d W2c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3077222401 | det h: -2^3, -2^9, -2*3^2, -2^5*5, -2, -2^2*3^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7*5, same class
+#112 | I2c4a2 I12c7a7_2d W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3193344001 | det h: -2*5, -2^6, -2^4, -2, -2^4, -2^20 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#113 | I2c4a2 I20c7a7_2 W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3100446721 | det h: -2*5, -2^2, -2^2, -2^7, -2^4, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#114 | I2c4a2 I20c7a7_2 W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3216568321 | det h: -2^3, -1, -2^2*13, -5, -2^3, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#115 | I2c4a2 I20c7a7_2b W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3100446721 | det h: -2, -2^2, -2^18*3^2, -2^4, -5, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#116 | I2c4a2 I20c7a7_2b W3c2a1 R^9 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3216568321 | det h: -2^2, -5, -2^3*5, -2^3, -3^2, -2^10 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#117 | I2c4a2 I4c8a4 R^10 | r=12 | dim 9 | N 22 digits | 6/8 | genus 2961100801 | det h: -2^9, -2^5, -2^14, -2^6, -2^4, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^20*3^2, same class
+#118 | I2c4a2 I4c8a4b R^10 | r=12 | dim 9 | N 20 digits | 6/16 | genus 2961100801 | det h: -2^9, -2^4, -2^5, -2^5, -2^5, -2^5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#119 | I2c4a2 I6c8a4 R^10 | r=12 | dim 9 | N 23 digits | 6/6 | genus 3019161601 | det h: -3^2, -2^9*3^2, -3^10, -3^2, -2*3^2, -3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8*3^2, same class
+#120 | I2c4a2 I8c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3048192001 | det h: -2^3, -2^11, -2^3, -2^10, -2^3, -2^15*3^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#121 | I2c4a2 I8c8a4b R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3048192001 | det h: -2^11, -2^5, -2^2, -2^3, -2^8, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#122 | I2c4a2 I10c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3065610241 | det h: -2*5, -5^6, -2*5, -2^6*3^6*5, -2*5, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7*5, same class
+#123 | I2c4a2 I12c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3077222401 | det h: -2^8*3, -2^2*3, -2^2*3, -2^2*3, -2^10*3, -2^5*3*5 | classes: [-3] [-3] [-3] [-3] [-3] [-3] | predicted: [-3] | braid image (48 moves): det -2^2*3, same class
+#124 | I2c4a2 I12c8a4b R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3077222401 | det h: -2^2, -2^13, -2^6, -2^7, -2^5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9, same class
+#125 | I2c4a2 I12c8a4c R^10 | r=12 | dim 9 | N 23 digits | 6/6 | genus 3077222401 | det h: -2^2, -2^2, -2^2, -2^2, -2^5*5, -2^13*3^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10, same class
+#126 | I2c4a2 I12c8a4d R^10 | r=12 | dim 9 | N 23 digits | 6/7 | genus 3077222401 | det h: -2^3, -2^15, -2^3, -2^7, -2^11, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#127 | I2c4a2 I12c8a4e R^10 | r=12 | dim 9 | N 23 digits | 6/9 | genus 3077222401 | det h: -2^3*5, -2^4, -2^8, -2^4, -2^4*3^4, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#128 | I2c4a2 I12c8a4f R^10 | r=12 | dim 9 | N 23 digits | 6/6 | genus 3077222401 | det h: -2^7, -1, -1, -2, -1, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#129 | I2c4a2 I12c8a4g R^10 | r=12 | dim 9 | N 22 digits | 6/8 | genus 3077222401 | det h: -2^3, -2^7, -2^2, -2^7, -2^6, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#130 | I2c4a2 I12c8a4h R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3077222401 | det h: -2*3, -2^7*3*5, -2*3*5^3, -2*3, -2*3, -2^9*3 | classes: [-3] [-3] [-3] [-3] [-3] [-3] | predicted: [-3] | braid image (48 moves): det -2^2*3, same class
+#131 | I2c4a2 I12c8a4i R^10 | r=12 | dim 9 | N 23 digits | 6/8 | genus 3077222401 | det h: -2^3, -2^3, -2^4, -2^4, -2^3, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^15, same class
+#132 | I2c4a2 I12c8a4j R^10 | r=12 | dim 9 | N 22 digits | 6/6 | genus 3077222401 | det h: -2^11, -2^3, -2^3, -2^2, -2^5, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#133 | I2c4a2 I20c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/7 | genus 3100446721 | det h: -2^4, -2^10, -2^12, -2^8, -2^2, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#134 | I2c4a2 I20c8a4b R^10 | r=12 | dim 9 | N 23 digits | 6/6 | genus 3100446721 | det h: -2^8, -1, -1, -1, -2, -2^13 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#135 | I2c4a2 I20c8a4c R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3100446721 | det h: -2^2, -2^9, -2^2, -2^2, -2^4, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#136 | I2c4a2 I20c8a4d R^10 | r=12 | dim 9 | N 23 digits | 6/6 | genus 3100446721 | det h: -2, -2, -2^3, -2^12, -1, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#137 | I2c4a2 I24c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3106252801 | det h: -2^6, -1, -1, -1, -2^3, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#138 | I2c4a2 I28c8a4 R^10 | r=12 | dim 9 | N 24 digits | 40/41 | genus 3110400001 | det h: -2^7, -2^5, -2^11, -2^3, -2^2, -2^2, -2^2*3^6, -2, -2^7, -2^7, -2, -2^7, -2^5, -2, -2^8, -2, -2, -2, -2^9, -2^3, -2*5^3, -2^4, -2, -2^2, -2^2, -2^2, -2, -2, -2^4, -2^2, -2^4, -2^2, -2, -2, -2, -2^2*3^6, -2^10, -2, -2^10, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10, same class
+#139 | I2c4a2 I28c8a4b R^10 | r=12 | dim 9 | N 24 digits | 40/41 | genus 3110400001 | det h: -2^2, -2^2*3^6, -2^14, -2^10, -2, -2, -2, -2^10, -2^9, -2^2, -2^11, -2^20, -2^9, -2^10, -2^8, -2^8, -2^5, -2^8, -2^8, -2^2, -2, -2^6, -2^2, -2, -2*5^3, -2^18, -2, -2, -2^5, -2^11, -2^2*3^8, -2^10, -2, -2^6, -2^9, -2^2, -2*3^6, -2^5, -2^2*3^8, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#140 | I2c4a2 I36c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3115929601 | det h: -2, -2, -2^4, -2^4, -2, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*3^2, same class
+#141 | I2c4a2 I36c8a4b R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3115929601 | det h: -2, -2*5^5, -2, -2, -2^3, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#142 | I2c4a2 I60c8a4 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3123671041 | det h: -2, -1, -2^8, -1, -2^9, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^11*5^9, same class
+#143 | I2c4a2 I60c8a4b R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3123671041 | det h: -2, -2^7, -2^4, -2^4, -2^11*5, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#144 | I2c4a2 I60c8a4c R^10 | r=12 | dim 9 | N 24 digits | 6/7 | genus 3123671041 | det h: -2, -2, -2^15, -2^6, -2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*5^9, same class
+#145 | I2c4a2 I60c8a4d R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3123671041 | det h: -3^6, -1, -1, -1, -2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#146 | I4c5a5_2 I4c5a5_2 W2c2a1 W2c2a1 R^8 | r=12 | dim 9 | N 28 digits | 6/6 | genus 3135283201 | det h: -2^4, -2^7, -2^15, -5, -2^7, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6*3^2*5^3, same class
+#147 | I4c5a5_2 I4c5a5_2 W2c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3251404801 | det h: -2*3^2*13, -2^2*3^10, -2^2, -2^9, -2^4, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#148 | I4c5a5_2 I4c5a5_2 W3c2a1 W3c2a1 R^8 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3367526401 | det h: -1, -1, -2^2, -1, -2, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#149 | I4c5a5_2 I4c5a5_2 W2c3a3_2 R^9 | r=12 | dim 9 | N 27 digits | 6/7 | genus 3135283201 | det h: -2^3*5, -2^14, -5, -2^18*3^2, -2^3*5, -2*3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#150 | I4c5a5_2 I4c5a5_2 W4c3a3_2 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3309465601 | det h: -2^8*5, -2^3, -13, -2^5, -2^3, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^9*5^11, same class
+#151 | I4c5a5_2 I4c5a5_2 W6c3a3_2 R^9 | r=12 | dim 9 | N 28 digits | 6/7 | genus 3367526401 | det h: -2, -5, -2^6, -2^5*5, -2^3*3^2, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -5, same class
+#152 | I4c5a5_2 I4c6a3 W2c2a1 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3135283201 | det h: -2^2, -2^11, -2*3^4, -5, -2^10, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#153 | I4c5a5_2 I4c6a3 W3c2a1 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3251404801 | det h: -2*3^2, -2*5, -2^5, -2*17, -61, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4, same class
+#154 | I4c5a5_2 I4c6a3b W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3135283201 | det h: -2^2, -2^2, -2^2, -2^8, -2^4*5, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#155 | I4c5a5_2 I4c6a3b W3c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2^4, -2^9, -2^4, -2^11, -2^3*5, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#156 | I4c5a5_2 I6c6a3 W2c2a1 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3193344001 | det h: -2^2, -2^2, -5*17, -1, -2^14, -2^14 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#157 | I4c5a5_2 I6c6a3 W3c2a1 R^9 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3309465601 | det h: -2^6, -5^3, -1, -1, -2^8, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^5, same class
+#158 | I4c5a5_2 I12c6a3 W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2, -1, -2^6*3^2, -2*5, -2^7, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^7, same class
+#159 | I4c5a5_2 I12c6a3 W3c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3367526401 | det h: -2^4, -2^3, -2^2, -2^2, -5, -2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#160 | I4c5a5_2 I12c6a3b W2c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/7 | genus 3251404801 | det h: -5, -2, -5, -2^3, -2*3^2, -3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#161 | I4c5a5_2 I12c6a3b W3c2a1 R^9 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3367526401 | det h: -2^15, -2^7, -2*5, -2^12, -2^2, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^12, same class
+#162 | I4c5a5_2 I4c7a7_2 R^10 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3135283201 | det h: -2^4, -2^3, -2^6, -2^5, -2^2, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#163 | I4c5a5_2 I4c7a7_2b R^10 | r=12 | dim 9 | N 24 digits | 6/9 | genus 3135283201 | det h: -2^3, -2^2, -2^3, -2^3, -2^9, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10, same class
+#164 | I4c5a5_2 I8c7a7_2 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3222374401 | det h: -5, -2, -2^5, -2^8*5, -2^4, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#165 | I4c5a5_2 I8c7a7_2b R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3222374401 | det h: -2^2*3^4, -2^3*3^6, -2^5, -2^2, -2^2, -2^10 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2*3^6, same class
+#166 | I4c5a5_2 I12c7a7_2 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2*5, -2^4*3^2, -2^2, -2^10, -2^5, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^15*5^5, same class
+#167 | I4c5a5_2 I12c7a7_2b R^10 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3251404801 | det h: -2^8, -2, -2^3, -2^4, -2^3, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10*5^9, same class
+#168 | I4c5a5_2 I12c7a7_2c R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2^8*17, -2^3*3^6, -2^8*17, -2, -2^8*3^2, -3^6*17 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^4*5^5, same class
+#169 | I4c5a5_2 I12c7a7_2d R^10 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3251404801 | det h: -2^3, -2^2*5, -2^10, -2^2*5, -2*5, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#170 | I4c5a5_2 I20c7a7_2 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3274629121 | det h: -2, -3^6*17, -3^6*5, -2^11, -1, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#171 | I4c5a5_2 I20c7a7_2b R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3274629121 | det h: -2^5, -2, -2^10, -1, -2, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^10, same class
+#172 | I4c6a2 I4c6a4 R^10 | r=12 | dim 9 | N 22 digits | 6/14 | genus 3135283201 | det h: -2^2*5, -2^3, -2^2, -2^6, -2^3, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#173 | I4c6a5_2 I4c6a7_2 R^10 | r=12 | dim 9 | N 24 digits | 6/6 | genus 3135283201 | det h: -2^11, -2^4, -2^6, -2^5, -2^3, -2^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#174 | I4c6a3 I4c6a3 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3135283201 | det h: -2^4*5, -2^7, -2^2*3^8*5, -2^10, -1, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^24, same class
+#175 | I4c6a3 I4c6a3b R^10 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3135283201 | det h: -2^3, -2^2*3^6, -2^10, -2*13, -2, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^3, same class
+#176 | I4c6a3 I6c6a3 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3193344001 | det h: -2^10, -2, -2^2, -2^3, -3^2*5^5, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2*5, same class
+#177 | I4c6a3 I12c6a3 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -2, -2, -2^2, -2^11, -5, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2, same class
+#178 | I4c6a3 I12c6a3b R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3251404801 | det h: -5, -2^3, -2, -3^2, -2^2, -2^8*3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#179 | I4c6a3b I4c6a3b R^10 | r=12 | dim 9 | N 24 digits | 6/8 | genus 3135283201 | det h: -2^8, -2^2, -2^3, -2^14*3^2, -2^3, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#180 | I4c6a3b I6c6a3 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3193344001 | det h: -2^4, -2^3, -2*5, -2^2, -2^3, -2^7*3^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#181 | I4c6a3b I12c6a3 R^10 | r=12 | dim 9 | N 25 digits | 6/7 | genus 3251404801 | det h: -2^3, -2^2, -2, -2^9, -2*5, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2*5, same class
+#182 | I4c6a3b I12c6a3b R^10 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3251404801 | det h: -2^2, -2^2, -2, -2^8, -2*3^2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^6, same class
+#183 | I6c6a3 I6c6a3 R^10 | r=12 | dim 9 | N 27 digits | 6/6 | genus 3251404801 | det h: -2^3, -2^6, -2, -1, -2^6, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -17, same class
+#184 | I6c6a3 I12c6a3 R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3309465601 | det h: -2^2, -2^9, -2^11, -2^6*5^2, -2^11, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#185 | I6c6a3 I12c6a3b R^10 | r=12 | dim 9 | N 26 digits | 6/6 | genus 3309465601 | det h: -2^7, -2, -2, -2*5, -2^8, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^11, same class
+#186 | I12c6a3 I12c6a3 R^10 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3367526401 | det h: -2^2, -2*5^3, -2^6, -1, -1, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -1, same class
+#187 | I12c6a3 I12c6a3b R^10 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3367526401 | det h: -2^2, -2^10, -1, -2^3, -5, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^2, same class
+#188 | I12c6a3b I12c6a3b R^10 | r=12 | dim 9 | N 25 digits | 6/6 | genus 3367526401 | det h: -2^7, -2^5, -2^4, -2^2, -2*3^8, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (48 moves): det -2^8, same class
+#189 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W2c2a1 R^8 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3135283201 | det h: -1, -2^16, -2^2*5, -2^4, -1, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#190 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 W3c2a1 R^8 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3251404801 | det h: -2^4, -2^4, -2^3*3^8, -2^6, -2^2, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^5*5, same class
+#191 | I2c4a2 I2c4a2 W2c2a1 W3c2a1 W3c2a1 R^8 | r=13 | dim 10 | N 27 digits | 6/7 | genus 3367526401 | det h: -1, -2^6, -2^4*5, -5, -5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#192 | I2c4a2 I2c4a2 W2c2a1 W2c3a3_2 R^9 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3135283201 | det h: -2^2*5^2, -2^3, -2^12, -1, -1, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#193 | I2c4a2 I2c4a2 W2c2a1 W4c3a3_2 R^9 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3309465601 | det h: -1, -2^5, -1, -2^2, -1, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#194 | I2c4a2 I2c4a2 W2c2a1 W6c3a3_2 R^9 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3367526401 | det h: -3^2*5^2, -1, -2^2, -2^2, -2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -3^2*5^2, same class
+#195 | I2c4a2 I2c4a2 W3c2a1 W3c2a1 W3c2a1 R^8 | r=13 | dim 10 | N 27 digits | 6/7 | genus 3483648001 | det h: -2^2, -2^10, -1, -2^4, -2^3, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#196 | I2c4a2 I2c4a2 W3c2a1 W2c3a3_2 R^9 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3251404801 | det h: -2^4, -2^3*5, -2^5, -2*5, -2^4, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#197 | I2c4a2 I2c4a2 W3c2a1 W4c3a3_2 R^9 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3425587201 | det h: -2^2, -2^4, -2^4, -1, -1, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^8, same class
+#198 | I2c4a2 I2c4a2 W3c2a1 W6c3a3_2 R^9 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3483648001 | det h: -1, -2^2*5, -2^6, -5, -2^5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -5, same class
+#199 | I2c4a2 I2c4a2 W2c4a2 R^10 | r=13 | dim 10 | N 26 digits | 6/20 | genus 3135283201 | det h: -2^3, -2^8*5, -2^6, -2^6, -2^5, -2^6*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^4*5, same class
+#200 | I2c4a2 I2c4a2 W2c4a2b R^10 | r=13 | dim 10 | N 25 digits | 6/201 | genus 3135283201 | det h: -2^4, -2^4, -2^2, -2^4, -2^6, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^3, same class
+#201 | I2c4a2 I2c4a2 W3c4a2 R^10 | r=13 | dim 10 | N 27 digits | 6/10 | genus 3251404801 | det h: -2^8*3^4, -2^8, -1, -2^11, -1, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^3*5, same class
+#202 | I2c4a2 I2c4a2 W4c4a2 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3309465601 | det h: -2, -2^6, -2^8, -2^4, -2^2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -1, same class
+#203 | I2c4a2 I2c4a2 W4c4a2b R^10 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3309465601 | det h: -2^6, -1, -2^4, -2^4, -2^8, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2*5, same class
+#204 | I2c4a2 I2c4a2 W5c4a2 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3344302081 | det h: -1, -2^2, -2^2, -2, -2^4, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -5^9, same class
+#205 | I2c4a2 I2c4a2 W6c4a2 R^10 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3367526401 | det h: -2^4, -2^2, -2*5, -2^2, -2^6, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^4, same class
+#206 | I2c4a2 I2c4a2 W6c4a2b R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3367526401 | det h: -1, -2^4, -2^2, -2^2*5^2, -2^5, -2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^4, same class
+#207 | I2c4a2 I4c5a5_2 W2c2a1 W2c2a1 R^9 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3309465601 | det h: -2^5, -2^2*5^2, -1, -3^2, -2^2, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#208 | I2c4a2 I4c5a5_2 W2c2a1 W3c2a1 R^9 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3425587201 | det h: -2^5, -2, -2^3, -2^4, -2^11*5, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#209 | I2c4a2 I4c5a5_2 W3c2a1 W3c2a1 R^9 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3541708801 | det h: -2^2, -2^6, -2, -2^2, -2^4*5, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^3*5, same class
+#210 | I2c4a2 I4c5a5_2 W2c3a3_2 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3309465601 | det h: -2^2, -1, -5, -2^4, -2^4, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#211 | I2c4a2 I4c5a5_2 W4c3a3_2 R^10 | r=13 | dim 10 | N 28 digits | 6/8 | genus 3483648001 | det h: -2, -2^2, -2*5, -1, -2*3^4*5, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^18, same class
+#212 | I2c4a2 I4c5a5_2 W6c3a3_2 R^10 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3541708801 | det h: -2^6, -2^8, -2*5, -2, -2^2, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^8, same class
+#213 | I2c4a2 I4c6a3 W2c2a1 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3309465601 | det h: -2^2, -2^7, -3^4*5, -2*3^2*5, -1, -2^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^3*5^5, same class
+#214 | I2c4a2 I4c6a3 W3c2a1 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3425587201 | det h: -2^10*5, -5, -2, -2, -2^3, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^10, same class
+#215 | I2c4a2 I4c6a3b W2c2a1 R^10 | r=13 | dim 10 | N 26 digits | 6/7 | genus 3309465601 | det h: -2^2, -2^4, -2^2, -2^9, -2^7*5, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2*13, same class
+#216 | I2c4a2 I4c6a3b W3c2a1 R^10 | r=13 | dim 10 | N 26 digits | 6/8 | genus 3425587201 | det h: -2^3, -2^12, -2^7, -2^15, -2*5, -2^6*5^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2*5, same class
+#217 | I2c4a2 I6c6a3 W2c2a1 R^10 | r=13 | dim 10 | N 28 digits | 6/7 | genus 3367526401 | det h: -2^8, -2, -1, -2^6*5, -2^2*5, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^5, same class
+#218 | I2c4a2 I6c6a3 W3c2a1 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3483648001 | det h: -2^2*13, -2^5, -1, -2, -2^8, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#219 | I2c4a2 I12c6a3 W2c2a1 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3425587201 | det h: -2, -2, -2^6, -2^3, -2*5, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^11, same class
+#220 | I2c4a2 I12c6a3 W3c2a1 R^10 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3541708801 | det h: -1, -1, -2, -1, -2^2, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -1, same class
+#221 | I2c4a2 I12c6a3b W2c2a1 R^10 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3425587201 | det h: -2, -2^8*5, -2^6, -2^3*3^6, -1, -2^3*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#222 | I2c4a2 I12c6a3b W3c2a1 R^10 | r=13 | dim 10 | N 26 digits | 6/7 | genus 3541708801 | det h: -2^5, -2, -2, -2^13*5, -2^7, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#223 | I2c4a2 I4c7a7_2 R^11 | r=13 | dim 10 | N 25 digits | 6/6 | genus 3309465601 | det h: -2^2, -2^2, -2^3, -2^2*5, -2^2, -2^12 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^11*5^3, same class
+#224 | I2c4a2 I4c7a7_2b R^11 | r=13 | dim 10 | N 24 digits | 6/9 | genus 3309465601 | det h: -2^2*5, -2^3, -2^3, -2^3, -2^2, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^9, same class
+#225 | I2c4a2 I8c7a7_2 R^11 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3396556801 | det h: -1, -1, -2^2*5, -2^5*5, -2, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2*5, same class
+#226 | I2c4a2 I8c7a7_2b R^11 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3396556801 | det h: -2^5, -2^2, -2*5, -2, -2, -2^9 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^3, same class
+#227 | I2c4a2 I12c7a7_2 R^11 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3425587201 | det h: -2^8, -1, -2^5, -1, -2^6, -2^6 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^12, same class
+#228 | I2c4a2 I12c7a7_2b R^11 | r=13 | dim 10 | N 26 digits | 6/7 | genus 3425587201 | det h: -2^3, -2^8, -2^4, -2, -2^2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#229 | I2c4a2 I12c7a7_2c R^11 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3425587201 | det h: -2^8*5, -2^7, -2^4*13, -2^4, -2^4*3^6, -2^9*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^6*5, same class
+#230 | I2c4a2 I12c7a7_2d R^11 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3425587201 | det h: -2^2, -2^3, -2, -2^2, -2, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#231 | I2c4a2 I20c7a7_2 R^11 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3448811521 | det h: -2*5^3, -2^10*5, -2, -2, -2^9, -2^5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#232 | I2c4a2 I20c7a7_2b R^11 | r=13 | dim 10 | N 26 digits | 6/6 | genus 3448811521 | det h: -2^9, -2^6*5, -2^4, -2^5*3^4, -2*5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#233 | I4c5a5_2 I4c5a5_2 W2c2a1 R^10 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3483648001 | det h: -3^2*29, -5, -2^2, -2, -2, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2*3^6*5, same class
+#234 | I4c5a5_2 I4c5a5_2 W3c2a1 R^10 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3599769601 | det h: -13, -5, -2, -2^4*13, -2^3, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^4, same class
+#235 | I4c5a5_2 I4c6a3 R^11 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3483648001 | det h: -1, -2, -2*17, -5, -2^3, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^2, same class
+#236 | I4c5a5_2 I4c6a3b R^11 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3483648001 | det h: -2^4, -2^3*5, -2, -2^6, -2^3, -2^2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^10, same class
+#237 | I4c5a5_2 I6c6a3 R^11 | r=13 | dim 10 | N 28 digits | 6/6 | genus 3541708801 | det h: -2^10, -2^5, -1, -2^2, -2^6*29, -2^8*13 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2^5, same class
+#238 | I4c5a5_2 I12c6a3 R^11 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3599769601 | det h: -2^3, -2^5*5, -2*5, -1, -2^7*3^8, -2^4*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#239 | I4c5a5_2 I12c6a3b R^11 | r=13 | dim 10 | N 27 digits | 6/6 | genus 3599769601 | det h: -3^6*5, -2^3, -2, -2^5, -2^4, -2^2*13 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (52 moves): det -2, same class
+#240 | I2c4a2 I2c4a2 W2c2a1 W2c2a1 R^10 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3483648001 | det h: -1, -1, -2^4, -1, -2^4, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -1, same class
+#241 | I2c4a2 I2c4a2 W2c2a1 W3c2a1 R^10 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3599769601 | det h: -5^2, -5, -2^4*3^4, -1, -2^3, -1 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^6, same class
+#242 | I2c4a2 I2c4a2 W3c2a1 W3c2a1 R^10 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3715891201 | det h: -2, -2^2, -2^4, -2^3, -2, -5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^4, same class
+#243 | I2c4a2 I2c4a2 W2c3a3_2 R^11 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3483648001 | det h: -2^8, -2^2, -1, -2^2, -2^4, -2^4*5^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^2, same class
+#244 | I2c4a2 I2c4a2 W4c3a3_2 R^11 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3657830401 | det h: -1, -2*3^2, -2, -2^6, -2^4, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -1, same class
+#245 | I2c4a2 I2c4a2 W6c3a3_2 R^11 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3715891201 | det h: -1, -2^2, -2^2, -2^2, -2^2, -2^8*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^7*17^7, same class
+#246 | I2c4a2 I4c5a5_2 W2c2a1 R^11 | r=14 | dim 11 | N 29 digits | 6/6 | genus 3657830401 | det h: -2^2*5, -2^2, -1, -2^2, -2^3, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^2*3^4, same class
+#247 | I2c4a2 I4c5a5_2 W3c2a1 R^11 | r=14 | dim 11 | N 28 digits | 6/7 | genus 3773952001 | det h: -2, -2^2, -2^5, -1, -2^6, -2^4 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -1, same class
+#248 | I2c4a2 I4c6a3 R^12 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3657830401 | det h: -1, -2^2, -2, -2^2, -2^2, -2^8 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^9, same class
+#249 | I2c4a2 I4c6a3b R^12 | r=14 | dim 11 | N 27 digits | 6/7 | genus 3657830401 | det h: -2^2, -2^4*5, -2, -2^3*5, -2^2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2*5^3, same class
+#250 | I2c4a2 I6c6a3 R^12 | r=14 | dim 11 | N 28 digits | 6/6 | genus 3715891201 | det h: -2, -2^2, -2^4, -2, -2^14, -2*5 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^2, same class
+#251 | I2c4a2 I12c6a3 R^12 | r=14 | dim 11 | N 27 digits | 6/6 | genus 3773952001 | det h: -2*3^4, -2, -1, -5, -2*3^4, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^5*3^4, same class
+#252 | I2c4a2 I12c6a3b R^12 | r=14 | dim 11 | N 27 digits | 6/6 | genus 3773952001 | det h: -2, -1, -2, -2^5, -2^3*5, -2^11 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2^2, same class
+#253 | I4c5a5_2 I4c5a5_2 R^12 | r=14 | dim 11 | N 29 digits | 6/6 | genus 3832012801 | det h: -2^3, -1, -3^2, -2*3^4, -2^5, -2^7 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (56 moves): det -2, same class
+#254 | I2c4a2 I2c4a2 W2c2a1 R^12 | r=15 | dim 12 | N 29 digits | 6/6 | genus 3832012801 | det h: -1, -2^3, -2^2, -2^2, -2^4, -2^3 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (60 moves): det -1, same class
+#255 | I2c4a2 I2c4a2 W3c2a1 R^12 | r=15 | dim 12 | N 29 digits | 6/7 | genus 3948134401 | det h: -5, -2^2, -2^2, -1, -2^5, -2^2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (60 moves): det -2^3, same class
+#256 | I2c4a2 I4c5a5_2 R^13 | r=15 | dim 12 | N 29 digits | 6/6 | genus 4006195201 | det h: -2^2, -2, -2^3, -2, -2^2, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (60 moves): det -2, same class
+#257 | I2c4a2 I2c4a2 R^14 | r=16 | dim 13 | N 29 digits | 6/6 | genus 4180377601 | det h: -2^2, -2^2*5, -2^2, -2, -2^6, -2 | classes: [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) [-1] (split) | predicted: [-1] (split) | braid image (64 moves): det -2^2, same class
+
+== 7. Summary
+data: 257 ; data with >= 1 generating product-one tuple: 257 ; generating tuples analysed: 1610 (+ 257 braid images)
+  class [-1] (split) : 1598 tuples
+  class [-3] : 12 tuples
+data on which two tuples gave different classes (hence different braid orbits): 0
+tuples whose class agrees with the local-formula prediction  v_q(det h) = sum_j l_q(g_j) mod 2 (q = 3, 7; Severn, quoted, unproved;
+  Lambda = Z[i]^8 is self-dual because det C = 1): 1610 of 1610
+local-formula prediction over all 257 data: [-1] (split): 255, [-3]: 2
+nonsplit data found (class observed on a generating tuple):
+   I2c4a2 I12c8a4 R^10 : [-3]
+   I2c4a2 I12c8a4h R^10 : [-3]
+tuples with 7 in the class: 0 ; with 11: 0 ; with 3: 12
+primes dividing some computed det h (numerator or denominator; basis-dependent), with number of tuples: 2: 1320, 3: 124, 5: 279, 13: 21, 17: 12, 29: 2, 37: 1, 61: 1
+no point of any datum has l_7 > 0 (no class of G does), so the local formula predicts an even v_7(det h) for every tuple.
+
+== 8. The data with a point of order divisible by 7 (targets [-7], [-21])
+datum I2c4a2 I28c8a4 R^10 : r = 12, family dimension 9 (= 9), N = 669329353188650778624000
+   point I2c4a2 : order 2, c 4, age 2, |C_G| 92160, real yes, l_3 0, l_7 0, spectrum 0^4 1/2^4
+   point I28c8a4 : order 28, c 8, age 4, |C_G| 56, real no, l_3 0, l_7 0, spectrum 1/28 5/28 9/28 13/28 17/28 3/4^2 25/28
+   generating tuples: 40 (GAP attempts 41); genus [3110400001]; signature (3,3), m = 6 for all
+   det h values: -2^7, -2^5, -2^11, -2^3, -2^2, -2^2, -2^2*3^6, -2, -2^7, -2^7, -2, -2^7, -2^5, -2, -2^8, -2, -2, -2, -2^9, -2^3, -2*5^3, -2^4, -2, -2^2, -2^2, -2^2, -2, -2, -2^4, -2^2, -2^4, -2^2, -2, -2, -2, -2^2*3^6, -2^10, -2, -2^10, -2^7
+   classes: ['[-1] (split)'] ; local-formula prediction [-1] (split) ; braid image (48 moves): det -2^10, same class
+datum I2c4a2 I28c8a4b R^10 : r = 12, family dimension 9 (= 9), N = 669329353188650778624000
+   point I2c4a2 : order 2, c 4, age 2, |C_G| 92160, real yes, l_3 0, l_7 0, spectrum 0^4 1/2^4
+   point I28c8a4b : order 28, c 8, age 4, |C_G| 56, real no, l_3 0, l_7 0, spectrum 3/28 1/4^2 11/28 15/28 19/28 23/28 27/28
+   generating tuples: 40 (GAP attempts 41); genus [3110400001]; signature (3,3), m = 6 for all
+   det h values: -2^2, -2^2*3^6, -2^14, -2^10, -2, -2, -2, -2^10, -2^9, -2^2, -2^11, -2^20, -2^9, -2^10, -2^8, -2^8, -2^5, -2^8, -2^8, -2^2, -2, -2^6, -2^2, -2, -2*5^3, -2^18, -2, -2, -2^5, -2^11, -2^2*3^8, -2^10, -2, -2^6, -2^9, -2^2, -2*3^6, -2^5, -2^2*3^8, -2^2
+   classes: ['[-1] (split)'] ; local-formula prediction [-1] (split) ; braid image (48 moves): det -2, same class
+
+== 9. Comparison with AJ-3 F4/F5
+F4: total data 257 (AJ-3: 257); data with a 7-divisible point: 2 (AJ-3: 2)
+F5: shape (C1,C2,R^10): 56 data, all with tuples: True; all tuples split: 54 data; data with a nonsplit tuple: 2
+    I2c4a2 I12c8a4 R^10 ['[-3]']
+    I2c4a2 I12c8a4h R^10 ['[-3]']
+END OF OUTPUT

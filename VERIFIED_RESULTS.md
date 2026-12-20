@@ -1,5 +1,11 @@
 # Result register · not a certificate of the conjecture
 
+**COMPUTED / HEURISTIC — 311 (Phase AK); nothing newly "verified".**
+- (COMPUTED) W(E₈)·μ₄ = ⟨W(E₈), iI⟩ has exactly 257 class data for Q(i) Weil sixfolds (m = 6, (3,3), r ≥ 12). On 1610 generating tuples plus 257 braid images, only the split class and [−3] occur; [−3] occurs on two data. No [−7], [−21] or [−11]. H¹(⟨g⟩, Z[i]⁸) has no 7-torsion for any g. This replaces AJ-3's F3–F5 (`ak1-qi-we8-survey.py`; [note](research/notes/ak1-qi-we8-survey.md)). Extension to all components is CONDITIONAL on Severn's unproved local formula.
+- (COMPUTED / PROVED, unreviewed) The 18-point datum (𝓑, 𝓑, R¹⁶): 𝓑 is unique; m = 8, (4,4); split; not dominant (15 < 16). The period-map rank is 15 on the component of the explicit tuple T5 (degeneration certificate plus Schmid (4.12)) and ≥ 14 on the T0 component (`ak2-qi-18pt-eightfold.py`; [note](research/notes/ak2-qi-18pt-eightfold.md)).
+- (HEURISTIC) rStation 67 triage: Theorem B VALID at triage level (one non-blind reading); source algebraicity UNCHECKED ([triage](research/notes/ak3-rstation67-triage.md)).
+- (Packaging) `handoff/handoff-v1.zip`, integrity-checked ([311](research/checkpoints/311-phase-ak.md)).
+
 **VERIFIED (working level) / HEURISTIC — 310 (Phase AJ).**
 - (VERIFIED at working level; unrefereed, not established) Severn G34 Theorems A and B (every split Q(√−3) Weil eightfold; every Q(√−3) Weil sixfold). Every audited step has a positive blind review, §8 twice; repairs R-G34-4.3 and R-G34-10 were blind-reviewed VALID; all finite inputs are exact. These are Severn's claims ([310](research/checkpoints/310-phase-aj.md); [repairs](research/notes/aj1-g34-repairs.md); reviews [repairs](research/reviews/aj1-g34-repairs-blind.md), [§§2–3](research/reviews/aj1-g34-s2-s3-blind.md), [§8](research/reviews/aj1-g34-s8-second-blind.md)).
 - (Packaging) Handoff package `handoff/v1/`. Quick verification 12/12 PASS; the full mode has not been run end to end.

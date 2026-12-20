@@ -1,5 +1,12 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 311 (Phase AK).**
+1. Direct W(E₈)·μ₄ sources for nonsplit Q(i) classes involving 7 or 11 fail. All 257 data were sampled (1610 tuples) and only split and [−3] occur. No element of the group has 7-torsion in its local H¹ on the self-dual lattice Z[i]⁸, and 11 ∤ |G|. COMPUTED on samples; CONDITIONAL on Severn's local formula for all components.
+2. The 18-point eightfold source is split, so it reaches nonsplit sixfold classes only through the Weil-surface completion of rStation 67 Thm B, never directly.
+3. The simple-root doubled tuple T0 gives only rank ≥ 14 at the two tested degenerations, because of a linear relation among its logarithms. An explicit generic-root tuple (T5) is needed for rank 15.
+4. Process: GAP conjugacy-class representatives vary between runs even with seeded global random sources. AK-1 had to construct canonical seeded representatives for byte-reproducible output.
+5. Process: `handoff/handoff-v1.zip` already existed untracked at run start; it was verified to match `handoff/v1/` exactly and kept, not regenerated.
+
 **HEURISTIC — 310 (Phase AJ).**
 1. The scope of the Schoen Lemma 2.8 gap for G34 is wider than recorded in 309: every ramified G34 supplier has even m ≥ 4, so none is covered by Schoen's printed proof, not only those with 4 ∤ m. Repaired by R-G34-4.3, blind-reviewed VALID.
 2. Scout (HEURISTIC; computations uncommitted): G34 cannot carry Severn's G32 non-degenerate mechanism to eightfolds (no non-coalescent point), so nonsplit Q(√−3) eightfolds have no G34 source. Nonsplit Q(√−7) sixfolds via G-covers stay blocked: by our AD bound |G| ≤ 168, and by AI-platform claims for G24.

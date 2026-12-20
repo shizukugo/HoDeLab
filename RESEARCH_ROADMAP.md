@@ -1,5 +1,12 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 311 (Phase AK).** Complete; AL not started. Decision in [311](research/checkpoints/311-phase-ak.md):
+- NO-GO: a new direct Q(i) [−7]/[−21]/[−11] source inside W(E₈)·μ₄;
+- gated GO, staying on Q(i): AL-1 blind review of rStation 66 Thm B at M = 2 (decisive gate); AL-2 blind review of rStation 67 Thm B; AL-3 blind review of the AK-2 rank-15 argument;
+- pivot to ramified-symbol classes over Q(√−5)/Q(√−15) if AL-1 is structurally negative;
+- caveat: success would verify an existing unrefereed claim, not give a first.
+Awaiting the user.
+
 **HEURISTIC — 310 (Phase AJ).** Complete; AK not started. In [310](research/checkpoints/310-phase-aj.md):
 - handoff/v1 ready; the user decides whether and to whom to send it (no external action taken);
 - AK candidate 1: Q(i) Weil sixfolds of discriminant [−7], via W(E₈)·μ₄ data and the 18-point eightfold datum, plus a blind review of rStation 67 Thm B;
