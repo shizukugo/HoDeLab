@@ -1,5 +1,10 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 309 (Phase AI).**
+1. AH's O1 concern is withdrawn as a potential refutation. Its sample was biased: braids of length ≤ 9 never move I, and length ≤ 60 never moves a 3-dimensional U ⊂ I. Long conjugated twists do. Lesson: stabilizer sampling must include long conjugating braids.
+2. Severn G34 has the same expository defect as G32 Lemma 4.2. The general replacement (G34 Lemma 4.4) is applied only when 4 | m, but admissible ramified m = 6 suppliers exist. Repairable.
+3. Wording only: G34 Remark 9.2's "⟨x⟩ × Syl_p(C_G(x))" is not a direct product in 17 of 84 rows; the archive's rebuild script uses a different tuple with the same class datum.
+
 **HEURISTIC — 308 (Phase AH).**
 1. Refereed literature, proof-only gap: Schoen 1988's printed proof of Lemma 2.8 (Sublemma 2.9, pp. 18–19) covers only prime m. Composite m is in scope (p. 5) but not treated. Schoen's own Theorem 3.2 and the Addendum (m = 3, étale) are unaffected. Repaired by the Lemma 4.3 argument (blind, confidence 0.95).
 2. Orchestrator error (AH): the repairs packet was built with an empty repairs section (a sed range on a one-line comment). The reviewer detected it; the text was delivered as a hashed erratum before its verdicts. Lesson: grep each packet for its required sections before spawning.

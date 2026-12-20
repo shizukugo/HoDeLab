@@ -1,5 +1,11 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 309 (Phase AI).** See [309](research/checkpoints/309-phase-ai.md).
+1. G34: blind review of the two written repairs (Lemma 4.3 scope: apply Lemma 4.4 whenever s > 0; §10 Poincaré-duality line), of G34 §§2–3, and a second review of §8. These would make Theorems A/B VERIFIED at working level.
+2. Severn's later versions (G32 v0.19, Zenodo 24239608; the G34 record) versus the audited ones; a claimed Lean 4 formalization (Zenodo 24241039) is unchecked.
+3. External specialist confirmation of the §8 dominance criterion, Schoen's composite-m repair, and the product argument (synthesis §6).
+4. Superseded: 308 item 1 (O1) is resolved (PASS).
+
 **UNVERIFIED-OPEN — 308 (Phase AH).** See [308](research/checkpoints/308-phase-ah.md).
 1. **O1 (decisive):** a braid stabilizing the doubled G34 tuple whose monodromy on V_par moves the Lagrangian I (required by dominance). About 450 sampled stabilizer elements all preserve I.
 2. Severn G34 §§4–5 (condition (L), Brauer induction, 84-supplier identity) and §10 (product argument ⇒ all Q(√−3) sixfolds): unaudited.

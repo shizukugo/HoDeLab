@@ -3,9 +3,9 @@
 Guidance for agents working in this repository: an open-ended research investigation of the **rational Hodge Conjecture**. This is mathematics, not software.
 
 ## Resume procedure
-1. Read `RESEARCH_STATE.md`. The top line links the latest checkpoint; currently `research/checkpoints/308-phase-ah.md` (Phase AH; G32 close-out and G34 triage).
+1. Read `RESEARCH_STATE.md`. The top line links the latest checkpoint; currently `research/checkpoints/309-phase-ai.md` (Phase AI; O1 resolved, G34 §§4–5 and §10 audited).
 2. Read that checkpoint's "Unverified / pending" and "Next objective" sections before doing anything else.
-3. Continue checkpoint numbering from the next free number (309+). Never renumber or delete old checkpoints.
+3. Continue checkpoint numbering from the next free number (310+). Never renumber or delete old checkpoints.
 
 ## Principal records (keep all seven in sync after each milestone)
 `RESEARCH_STATE.md`, `VERIFIED_RESULTS.md`, `OPEN_PROBLEMS.md`, `FAILED_APPROACHES.md`, `PROOF_DEPENDENCIES.json`, `RESEARCH_ROADMAP.md`, `BIBLIOGRAPHY.bib`.

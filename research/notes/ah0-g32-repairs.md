@@ -97,3 +97,20 @@ Source: [ah0-g32-repairs-schoen-blind.md](../reviews/ah0-g32-repairs-schoen-blin
 2. **R-5.1(a), unstated premise.** Step 3 uses ρ ≇ ρ̄, so that the ρ- and ρ̄-blocks are distinct summands. This holds because a reflection in R₁ has character value 3 + ω, which is not real; the reviewer confirmed it in GAP. The step should say so.
 3. **R-4.2, fact 2, wording.** "Over S_j the inertia is the subgroup of order m/gcd(α_j, m)" is exact only at points of S_j that lie on no other branch divisor. Elsewhere the inertia contains this subgroup, so it is still nontrivial and the argument is unaffected.
 4. **R-5.1(b), citation now available.** The existence of the pointed Hurwitz space with a universal family, marked UNVERIFIED above, is CITED by the reviewer to Kanev, arXiv:2205.06020 (Thm 3.20 / 5.5), and Romagny–Wewers (Cor. 2.2). Fetched by the reviewer, 2026-12-20.
+
+---
+
+## Addendum AI-2 (2026-12-20): the two remaining G32 presentation fixes
+These come from the second blind review, [ah0-g32-second-blind.md](../reviews/ah0-g32-second-blind.md). They are recorded here as write-up corrections to Severn's G32 text (hexagon:2610.00246v3). Neither changes a statement of the paper. Both are orchestrator write-ups of reviewer findings and have not been reviewed again.
+
+**F-4.6. Prop. 4.6, passage to complex invariants.**
+- *What the text says:* "here Ω = C and k = Q, and by his Lemma 3.1 the invariants of the complexification are the complexification of the rational invariants."
+- *The problem:* Milne's Lemma 3.1 (author's version of Duke 96 (1999), p. 14) reads "(V^G) ⊗_k k^al = (V ⊗_k k^al)^{G_{k^al}}". It is stated for the algebraic closure k^al = Q̄, not for C.
+- *Fix:* cite Milne's Remark 1.6 alongside Lemma 3.1. For a coefficient extension k′ ⊇ k, S′(A) ≅ S(A)_{k′}, so Theorem 3.2 applies with coefficients k′ = C. Alternatively, pass from Q̄ to C in one line: the invariants of an algebraic group over Q̄ on a finite-dimensional representation are cut out by linear equations over Q̄, so taking invariants commutes with the field extension Q̄ ⊂ C.
+- *Effect:* Γ is a C-linear combination of products of divisor classes, exactly as Prop. 4.6 uses. (Milne 1999 author's version was fetched by the reviewer on 2026-12-20: http://jmilne.org/math/articles/1999aP.pdf.)
+
+**F-6.2. Lemma 6.2, conjugation typo in the proof.**
+- *What the text says:* the proof displays a quantity labelled "S(b,a)" and states "S(a,b) + S(b,a) = 0".
+- *The problem:* by the lemma's own definition, S(b,a) = Σ_i h_W(Q_i^{-1}F′_i + a′_i, c_i), but the display has h_W(c_i, Q_i^{-1}F′_i + a′_i), which is its complex conjugate. The literal identity is false: S(z₁, z₁) = h₀[1,1]/δ = (2/3)/√−3 ≠ 0, computed in the reviewer's scratch, not committed.
+- *Fix:* replace the label "S(b,a)" by its complex conjugate in the display and the telescoping lines, so the identity reads S(a,b) + \overline{S(b,a)} = 0, i.e. S is skew-Hermitian. That is what the telescoping argument proves.
+- *Effect:* the lemma's statement and formula are unaffected; the reviewer tested them independently on small covers.

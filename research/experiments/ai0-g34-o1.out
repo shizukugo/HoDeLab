@@ -1,0 +1,107 @@
+== 0. setup ==
+dim V_par = 14 - 6 = 8; Severn basis b1..b8; Gram matrix S (Lemma 7.2) equals the printed S (p. 28): True
+I = K<b1..b4> (S vanishes on I x I): True
+
+== 1. conventions: fast transport = Fox-calculus pullback of ah1 ==
+40 random words (seed 101, length 1..8): root-tracked tuple = rho o phi and transported b1..b8 = Fox pullback u o phi: True
+(right action: for a concatenated word A B the operator matrices compose as M_{AB} = M_B M_A)
+
+auxiliary: C0 = curve around points 3..12, rho(C0) = s2 s2 ... s6 s6 = 1, Dehn twist T_C0 = (sigma_3...sigma_11)^10 fixes g;
+  N_C0 = T_C0 - 1 has N^2 = 0 and rank 3; U := im N_C0 < I is totally isotropic and equals the span of the pair
+  classes of pairs 1, 7, 8, 9, 10 (b1 = pair class of pair 1 lies in U); W := U^perp (dim 5) contains I: True
+
+== 2. systematic search over gamma = beta sigma_j^e beta^-1 ==
+stratum short  seed 201: 5000 braids beta of length 0..9; gammas tested 95000
+    e=1 cross-pair   moves I: False count 151
+    e=1 same-pair    moves I: False count 34992
+    e=2              moves I: False count 19383
+    e=3              moves I: False count 40474
+    gammas moving I: 0 ; moving b1: 0 ; not fixing U pointwise: 0 ; with vanishing class outside W: 0
+stratum medium seed 202: 5000 braids beta of length 10..60; gammas tested 95000
+    e=1 cross-pair   moves I: False count 2968
+    e=1 cross-pair   moves I: True  count 91
+    e=1 same-pair    moves I: False count 9888
+    e=1 same-pair    moves I: True  count 3
+    e=2              moves I: False count 25863
+    e=3              moves I: False count 56187
+    gammas moving I: 94 ; moving b1: 0 ; not fixing U pointwise: 0 ; with vanishing class outside W: 0
+stratum long   seed 203: 1500 braids beta of length 61..120; gammas tested 28500
+    e=1 cross-pair   moves I: False count 1134
+    e=1 cross-pair   moves I: True  count 118
+    e=1 same-pair    moves I: False count 685
+    e=1 same-pair    moves I: True  count 6
+    e=2              moves I: False count 8839
+    e=3              moves I: False count 17718
+    gammas moving I: 124 ; moving b1: 1 ; not fixing U pointwise: 9 ; with vanishing class outside W: 9
+stratum vlong  seed 204: 1000 braids beta of length 300..600; gammas tested 19000
+    e=1 cross-pair   moves I: False count 139
+    e=1 cross-pair   moves I: True  count 124
+    e=1 same-pair    moves I: False count 15
+    e=1 same-pair    moves I: True  count 7
+    e=2              moves I: False count 6487
+    e=3              moves I: False count 12228
+    gammas moving I: 131 ; moving b1: 58 ; not fixing U pointwise: 82 ; with vanishing class outside W: 82
+TOTAL gammas tested: 237500 ; gammas whose monodromy does not preserve I: 349
+distinct nonzero vanishing classes delta (up to K-scalars): 331 ; in I: 62 ; outside I: 269 ; K-span dimension 8
+
+== 3. explicit witness ==
+shortest moving beta found: stratum medium, length 22
+after greedy letter deletion: beta of length 6
+beta = [10, -9, 8, -7, -6, -5]
+j = 4, e = 1 ; gamma = beta . sigma_4 . beta^-1 (word of length 13):
+gamma = [10, -9, 8, -7, -6, -5, 4, 5, 6, 7, -8, 9, -10]
+t = g.beta has t_4 = t_5 = reflection in the root ['1', '0', '0', '1+w', '0', '0']
+strands at positions 4, 5 of t come from points 4, 11 of g (pairs 2 and 6)
+g.gamma = g exactly (6x6 matrices, and rho o phi_gamma = rho via the free-group automorphism): True ; h = 1
+free-group word lengths of phi_gamma(l_1..l_20): [1, 1, 1, 7, 13, 13, 13, 1, 13, 1, 5, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+monodromy matrix of gamma on V_par (basis b1..b8, columns = images), Fox calculus = fast transport: True
+    1, -1, 0, 2+w, 1-w, 1-w, -1, 1-w
+    0, -2-w, 0, 5+4w, 4-w, 4-w, -3-w, 4-w
+    0, 1-w, 1, -3, 3w, 3w, 1-w, 3w
+    0, -1, 0, 3+w, 1-w, 1-w, -1, 1-w
+    0, 0, 0, 0, 1, 0, 0, 0
+    0, -1, 0, 2+w, 1-w, 2-w, -1, 1-w
+    0, 0, 0, 0, 0, 0, 1, 0
+    0, 1/3-1/3w, 0, -1, w, w, 1/3-1/3w, 1+w
+M* S M = S (gamma preserves the form S, hence h = sqrt(-3) S): True
+M = 1 + c delta S(delta, .) : a transvection; delta = ['-1', '-3-w', '1-w', '-1', '0', '-1', '0', '1/3-1/3w'], c = 1, S(delta,delta) = 0: True
+dim_K (gamma(I) + I)/I = rank of the lower-left 4x4 block of M = 1
+witness vector: b_2 in I ; gamma(b_2) has Severn coordinates ['-1', '-2-w', '1-w', '-1', '0', '-1', '0', '1/3-1/3w']
+  cocycle representative of gamma(b_2): lambda_1..lambda_20 (u_i = lambda_i v_ceil(i/2)) = ['0', '0', '1', '2', '0', '0', '1/3-1/3w', '0', '1/3+2/3w', '0', '1/3-1/3w', '0', '0', '0', '0', '0', '0', '0', '0', '0']
+  rank_K [b1..b4, 6 coboundaries] = 10 ; with gamma(b_2) appended = 11  =>  gamma(b_2) not in I + B^1
+O1 witness: gamma fixes g exactly and its monodromy does NOT preserve I: True
+further independent moving gammas (first 5 by length):  [(22, 5), (22, 8), (27, 6), (29, 6), (29, 10)] (beta length, j)
+
+== 4. diagnostics: short braids are biased at deeper levels too; certificate of absolute irreducibility ==
+  short  (length   0..  9): moving I    0 ; moving b1    0 ; not fixing U pointwise    0 ; delta outside W    0
+  medium (length  10.. 60): moving I   94 ; moving b1    0 ; not fixing U pointwise    0 ; delta outside W    0
+  long   (length  61..120): moving I  124 ; moving b1    1 ; not fixing U pointwise    9 ; delta outside W    9
+  vlong  (length 300..600): moving I  131 ; moving b1   58 ; not fixing U pointwise   82 ; delta outside W   82
+  => every gamma built on a braid of length <= 60 fixes b1 and U pointwise and preserves W (I < W), although some
+     move I: the same sampling bias recurs one and two levels deeper. Longer, better-mixed braids remove it.
+  8 stabiliser elements gamma_a = beta_a sigma_{j_a} beta_a^-1, each recomputed from its word:
+    a=1: |beta| =   6, j =  4 ; T_a = 1 + c delta_a S(delta_a, .), c = 1   ; delta_a = ['1', '3+w', '-1+w', '1', '0', '1', '0', '-1/3+1/3w']
+    a=2: |beta| =   1, j =  3 ; T_a = 1 + c delta_a S(delta_a, .), c = 1   ; delta_a = ['0', '1', '0', '0', '0', '0', '0', '0']
+    a=3: |beta| =   1, j =  7 ; T_a = 1 + c delta_a S(delta_a, .), c = 1/3 ; delta_a = ['0', '0', '0', '1', '0', '0', '0', '0']
+    a=4: |beta| =   1, j =  9 ; T_a = 1 + c delta_a S(delta_a, .), c = 1/3 ; delta_a = ['1', '3', '-1+w', '1', '0', '0', '0', '0']
+    a=5: |beta| =   9, j =  3 ; T_a = 1 + c delta_a S(delta_a, .), c = 1/3 ; delta_a = ['1', '2+w', '0', '0', '0', '0', '0', '0']
+    a=6: |beta| = 112, j = 14 ; T_a = 1 + c delta_a S(delta_a, .), c = 7/3 ; delta_a = ['1', '2/7+10/7w', '-2/7-10/7w', '4/7+6/7w', '0', '0', '4/7-1/7w', '3/7+1/7w']
+    a=7: |beta| = 101, j =  8 ; T_a = 1 + c delta_a S(delta_a, .), c = 7/3 ; delta_a = ['1', '34/7+23/7w', '-10/7+13/7w', '12/7+4/7w', '2/7+3/7w', '-1/7-5/7w', '-5/7-4/7w', '0']
+    a=8: |beta| = 536, j =  4 ; T_a = 1 + c delta_a S(delta_a, .), c = 25/3 ; delta_a = ['1', '22/5+11/5w', '-6-3/5w', '11/5+11/5w', '2/5-1/5w', '0', '4/5+2/5w', '2/5w']
+  the delta_a span V_par (rank 8) and the graph {a ~ b : S(delta_a, delta_b) != 0} is connected: True
+  lemma: if W' (in V_par (x) C) is invariant under all T_a then for each a either delta_a in W' or S(delta_a, W') = 0;
+  connectivity gives all-or-none, so W' = V_par or W' is S-orthogonal to V_par, i.e. W' = 0 (S nondegenerate).
+  independent check (Burnside): the K-algebra generated by T_1..T_8 has dimension 64 = dim M_8(K)
+  => these elements of Stab(g) act absolutely irreducibly on V_par by braid pullback: no nonzero proper subspace
+     of V_par (x) C (I, U, W and K b1 included) is invariant under the braid-pullback action of Stab(g)
+  trace(T_1 T_2) = 7 != 8: the subgroup is not unipotent
+
+== 5. braids fixing g up to simultaneous conjugation by h (coefficient twist, DW Thm 1.3 / Lemma 8.1) ==
+  beta length  0: gamma = beta . T_[2,20] . beta^-1 has g.gamma = h g h^-1, h = reflection in ['1', '-1-w', '1', 'w', '-1-w', 'w'] (not central); u -> h^-1 (u o phi_gamma) is the identity on V_par: True
+  beta length 22: gamma = beta . T_[2,20] . beta^-1 has g.gamma = h g h^-1, h = reflection in ['1', '0', '0', '1+w', '0', '0'] (not central); u -> h^-1 (u o phi_gamma) is the identity on V_par: True
+  beta length 23: gamma = beta . T_[2,20] . beta^-1 has g.gamma = h g h^-1, h = reflection in ['1', '1', 'w', '1', '1', '-1-w'] (not central); u -> h^-1 (u o phi_gamma) is the identity on V_par: True
+  beta length 17: gamma = beta . T_[2,20] . beta^-1 has g.gamma = h g h^-1, h = reflection in ['1', '-1-w', '1', 'w', '-1-w', 'w'] (not central); u -> h^-1 (u o phi_gamma) is the identity on V_par: True
+(T_[2,20] is the twist about the complement of point 1: trivial as a mapping class of the 20-pointed sphere.)
+
+O1 RESOLVED - I MOVES: an explicit braid fixing g has monodromy not preserving I
+ALL ASSERTIONS PASSED

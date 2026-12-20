@@ -1,5 +1,10 @@
 # Result register · not a certificate of the conjecture
 
+**COMPUTED / HEURISTIC — 309 (Phase AI); nothing newly "verified".**
+- (COMPUTED) O1 resolved: the braid [10,−9,8,−7,−6,−5,4,5,6,7,−8,9,−10] fixes Severn's G34 tuple and moves I; 8 stabilizer transvections act absolutely irreducibly on V_par (`ai0-g34-o1.py`; [note](research/notes/ai0-o1-result.md)).
+- (COMPUTED) All 84 rows of Severn's G34 supplier identity recomputed from the group; X*(T) = Z^60; e_σ = Σ n_i a(χ_i) (`ai1-g34-84suppliers.py`; [note](research/notes/ai1-g34-84suppliers.md)).
+- (HEURISTIC) Blind reviews: G34 §§4–5 VALID with a repairable scope gap ([review](research/reviews/ai1-g34-s4-s5-blind.md)); §10 (Theorem B from A) VALID with a minor repairable gap ([review](research/reviews/ai1-g34-s10-blind.md)).
+
 **VERIFIED (working level) / COMPUTED / HEURISTIC — 308 (Phase AH).**
 - (VERIFIED at working level; unrefereed, not established) Severn G32 Theorem A: every step positively blind-reviewed (Lemma 4.3 and Prop. 4.6 twice), repairs R-4.2 and R-5.1 blind-reviewed VALID, all finite inputs exact in committed scripts ([synthesis](research/notes/ah-g32-close-g34-triage.md), [repairs](research/notes/ah0-g32-repairs.md), [second review](research/reviews/ah0-g32-second-blind.md), [repairs review](research/reviews/ah0-g32-repairs-schoen-blind.md)). It is Severn's theorem; two trivial presentation repairs are outstanding.
 - (COMPUTED) Severn G34 finite data: group order, 17 ≥ 16, (4,4), split Gram matrix, 17 N_j = printed X_j, (H1)–(H4) with Q-span 16 (`ah1-g34-check.py`; [note](research/notes/ah1-g34-comp.md)).

@@ -1,5 +1,11 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 309 (Phase AI).** Complete; AJ not started. Recommendation in [309](research/checkpoints/309-phase-ai.md):
+- primary: external specialist handoff (verdict tables 307–309, repairs, Schoen composite-m finding, O1 witness, specialist questions);
+- optional AJ-1: blind-review the two G34 repairs, G34 §§2–3, and a second review of §8;
+- optional AJ-2: diff Severn's later versions against the audited ones.
+Awaiting the user.
+
 **HEURISTIC — 308 (Phase AH).** Complete; AI not started. Decision in [308](research/checkpoints/308-phase-ah.md): CONDITIONAL GO, gated on O1.
 - AI-0: find a tuple-stabilizing braid whose monodromy moves I (Schreier generators; exact code exists). If none exists: NO-GO, and G34 dominance is refuted.
 - AI-1 (after AI-0): blind review of G34 §§4–5 and §10, and recomputation of the 84-supplier identity.
