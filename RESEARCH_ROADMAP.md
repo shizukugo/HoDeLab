@@ -1,5 +1,13 @@
 # Research roadmap · HC-Q
 
+**HEURISTIC — 313 (Phase AM).** Complete; AN not started. Decision matrix in [313](research/checkpoints/313-phase-am.md):
+- NO-GO: Hermitian discriminant / period-map rank (no escaping component in any of the three N′ = 12 families);
+- GO (recommended), AN-a: package and harden the no-go Proposition AM. Steps: a clean criterion v2; blind reviews of the AM-2/AM-3 component proofs; an independent reimplementation of the finite inputs; a review of the N′ = 11 variant;
+- optional, AN-b: the N′ = 12 divisor case (needs a new method);
+- available: AN-c, non-cover / reflection-free constructions for class R (low prior); AN-d, the Q(i) [−7] transfer route of 311;
+- NO-GO, AN-e: other two-ramified-prime fields.
+Awaiting the user.
+
 **HEURISTIC — 312 (Phase AL).** Complete; AM not started. Decision matrix in [312](research/checkpoints/312-phase-al.md):
 - NO-GO: period-map rank and supplier identity over Q(√−5)/Q(√−15) (no candidate survives);
 - GO (recommended), AM-b: close the N′ = 12 descent components, with a blind review of the certificate. If a component escapes, the candidate is Q(√−15) G₂₇ R¹² (class R);

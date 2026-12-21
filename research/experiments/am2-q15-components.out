@@ -1,0 +1,140 @@
+AM-2: Hurwitz components of the K = Q(sqrt-15), N' = 12 descent Nielsen classes (a) and (c)(I).
+All statements below are exact outputs (COMPUTED); the deductions are in research/notes/am2-q15-components.md.
+Component = B_12-orbit on Ni(C) = {product-one generating 12-tuples in the class multiset C}.
+
+==============================================================================================================
+PART A. Class (a): G27 = 2 x 3.A6, U = reflection representation, 12 reflections
+==============================================================================================================
+  QINFO order 1080 degree 18 centre order 3 perfect true Q/Z(Q) isomorphic to A6 true
+  QINFO involutions 45 one class true
+  G27INFO |G27| = 2160 (Dixon representation faithful: true) ; entries in F = Q(sqrt-3,sqrt5): true
+  G27INFO reflections 45 ; all of order 2: true ; C2-component nontrivial for all: true ; Q-components are the involutions of Q, bijectively: true
+  G27INFO elements of Q x 1 are not reflections and det(q,1) = 1: true
+  MULT M(G27) = [ 2 ] ; M(3.A6) = [ 2 ] ; M(A6) = [ 2, 3 ]
+
+A1. Ni(a) = Ni(Q; 12 involutions), Q = 3.A6 (PROVED in the note from the GAP lines above): a reflection of G27
+    is (q, c), q an involution of Q, c the generator of C2; products of 12 reflections are (q1...q12, 1);
+    <(q_i, c)> = G27 iff <q_i> = Q.  Below, all computations are in Q (45 involutions, Inn(Q) = A6 of order 360).
+
+A2. Pair-free sets PF_k (k-tuples of involutions, any product, whose B_k-orbit has no equal adjacent entries):
+      k   classes mod Inn(Q)   tuples
+      2                    8     1980
+      3                  230    81180
+      4                 5304  1909440
+      5                  864   311040
+      6                    0        0
+    PF_6 is empty: every 6-tuple of involutions of Q is braid-equivalent to one with two equal adjacent entries.
+    product-one tuples in PF_4: 0 (so every product-one 4-tuple of involutions is braid-equivalent to one
+    with two equal adjacent entries).
+
+A3. Braid identities (asserted for all involutions s, t of Q):
+    (s, s, t) --[+2,+1]--> (t, s, s): an equal pair passes any entry, both unchanged: True
+    (t, s, s) --[-1,-2,-2,-1]--> (t, t^-1 s t, t^-1 s t): a pair is conjugated by an adjacent entry: True
+    for product-one 12-tuples T (6 seeded elements of Ni(a)): sigma_1^-1...sigma_11^-1 maps T to the cyclic
+    rotation (t2, ..., t12, t1), and sigma_1^-1...sigma_11^-1 sigma_11^-1...sigma_1^-1 maps T to t1^-1 T t1: True
+
+A4. Doubled tuples (s1,s1,...,s6,s6) generating Q, modulo the moves s_i -> s_j s_i s_j (j != i) (realized by
+    braids: conjugate pair i by the entry s_j of pair j) and simultaneous conjugation (realized by braids):
+    closed sets of involutions (= involution sets of involution-generated subgroups of Q): 330
+    generating 6-multisets of involutions (Moebius inversion over the closed sets): 15330060
+    class of the multiset (0, 0, 0, 0, 3, 15): 43148 classes mod Inn(Q), 15330060 multisets in total
+    -> every generating 6-multiset lies in this one class: True
+
+A5. Seeded elements T of Ni(a) reduced to doubled tuples by explicit braid words (6 samples):
+    sample 1: T = [43, 15, 5, 36, 11, 6, 10, 36, 35, 9, 17, 24] (tries 2) -> braid word of length  46 -> doubled tuple [24, 24, 17, 17, 37, 37, 35, 35, 36, 36, 11, 11]
+    sample 2: T = [3, 28, 38, 5, 14, 40, 2, 25, 4, 36, 9, 17] (tries 5) -> braid word of length  41 -> doubled tuple [9, 9, 36, 36, 17, 17, 4, 4, 25, 25, 14, 14]
+    sample 3: T = [15, 26, 17, 44, 8, 38, 44, 10, 22, 2, 16, 35] (tries 11) -> braid word of length  52 -> doubled tuple [35, 35, 24, 24, 16, 16, 22, 22, 10, 10, 44, 44]
+    sample 4: T = [27, 34, 6, 11, 11, 26, 21, 42, 8, 32, 3, 34] (tries 25) -> braid word of length  49 -> doubled tuple [34, 34, 39, 39, 16, 16, 8, 8, 26, 26, 11, 11]
+    sample 5: T = [41, 40, 30, 38, 24, 3, 1, 7, 1, 9, 41, 36] (tries 8) -> braid word of length  44 -> doubled tuple [36, 36, 41, 41, 0, 0, 9, 9, 24, 24, 3, 3]
+    sample 6: T = [12, 39, 10, 3, 15, 3, 39, 17, 12, 22, 9, 15] (tries 8) -> braid word of length  41 -> doubled tuple [15, 15, 9, 9, 22, 22, 12, 12, 17, 17, 3, 3]
+
+RESULT (a): Ni(a) is a single B_12-orbit, i.e. the Hurwitz space of class (a) has exactly ONE component
+  (PROVED in the note; the finite inputs PF_6 = 0, PF_4 has no product-one tuple, and the A4 count are COMPUTED).
+
+==============================================================================================================
+PART C. Class (c)(I): W(H4) x mu3, U = refl (x) omega, [L4, L5, 10 reflections]
+==============================================================================================================
+  H4INFO |W(H4)| = 14400 ; roots 120 ; action faithful true
+  W(H4): 14400 elements; reflections 60 (one class); order-3 classes of sizes [40, 400]; C40 acts without fixed roots.
+  Ni(c) = { (marked) tuples of W(H4) with one entry x in C40 marked L4 (= omega^-1 x), one entry y in C40 marked
+  L5 (= omega y), ten reflections, product 1, generating W(H4) } as B_12-sets (PROVED in the note).
+
+C2. Pair-free sets PF_k for the 60 reflections of W(H4):
+      k   classes mod Inn(W)   tuples
+      2                    4      3540
+      3                   53    199800
+      4                 1406   9563400
+      5                    0         0
+    PF_5 is empty: every 5-tuple of reflections is braid-equivalent to one with two equal adjacent entries.
+
+C3. Cores = product-one 6-tuples of type {L4, L5, R^4} (any positions).  Labels: 0..59 reflections,
+    60..99 L4, 100..139 L5.  Canonical cores with L4, L5 first: 678; B_6-orbits modulo Inn(W):
+    class  representative                  canonical forms   tuples   |<core>|
+        0  [60, 100, 0, 12, 15, 24]              360      2592000       36
+        1  [60, 101, 1, 1, 15, 24]             16200    116640000    14400
+        2  [60, 101, 3, 3, 15, 24]              1620     11664000      576
+        3  [60, 101, 4, 4, 15, 24]              1620     11664000      576
+        4  [60, 101, 15, 15, 15, 24]             540      1296000       18
+    classes generating W(H4): [1] (exactly one)
+
+C4. Exchange lemma: for each non-generating core class K (representative) and each reflection s not in <K>,
+    breadth-first search in the B_8-orbit (mod Inn(W)) of (K, s, s) for a tuple with equal adjacent reflections
+    whose complementary 6-tuple (a core) generates a strictly larger group:
+    class |<K>|  #s   found |<K'>| (histogram)            max BFS nodes
+        0    36   54   [(576, 18), (14400, 36)]                  140
+        2   576   48   [(14400, 48)]                            2481
+        3   576   48   [(14400, 48)]                            2481
+        4    18   57   [(36, 3), (576, 18), (14400, 36)]           1
+    every case found (asserted).
+
+C5. Braid identities (asserted for all reflections s and all labels t, including L4/L5 entries):
+    (s, s, t) --[+2,+1]--> (t, s, s): True ;  (t, s, s) --[-1,-2,-2,-1]--> (t, t^-1 s t, t^-1 s t): True
+    product-one 6-blocks K (200 seeded): (K, t) --[+6..+1]--> (t, K) and (t, K) --[-1..-6,-6..-1]--> (t, t^-1 K t): True
+    seeded elements T of Ni(c) (specials first) reduced to (core, 3 pairs) by explicit braid words:
+    sample 1: T = [88, 134, 30, 44, 18, 1, 10, 40, 27, 5, 47, 6] (tries 144) -> word length  36 -> core [88, 134, 17, 6, 59, 6] (class 0, |<core>| = 36) + pairs [31, 31, 27, 27, 10, 10]
+    sample 2: T = [88, 117, 34, 42, 19, 15, 36, 51, 26, 30, 25, 22] (tries 12) -> word length  28 -> core [88, 117, 20, 51, 36, 22] (class 3, |<core>| = 576) + pairs [25, 25, 26, 26, 36, 36]
+    sample 3: T = [88, 102, 49, 34, 16, 0, 27, 7, 25, 56, 8, 38] (tries 147) -> word length  33 -> core [88, 102, 35, 16, 21, 38] (class 1, |<core>| = 14400) + pairs [8, 8, 7, 7, 27, 27]
+    sample 4: T = [64, 138, 29, 1, 49, 5, 0, 29, 13, 6, 15, 25] (tries 23) -> word length  32 -> core [64, 138, 19, 31, 57, 25] (class 1, |<core>| = 14400) + pairs [15, 15, 13, 13, 0, 0]
+    sample 5: T = [74, 139, 30, 37, 51, 56, 9, 24, 39, 54, 4, 49] (tries 43) -> word length  31 -> core [74, 139, 43, 21, 5, 49] (class 3, |<core>| = 576) + pairs [4, 4, 24, 24, 9, 9]
+    sample 6: T = [94, 116, 49, 18, 36, 15, 49, 34, 6, 23, 5, 38] (tries 140) -> word length  33 -> core [94, 116, 50, 8, 27, 38] (class 3, |<core>| = 576) + pairs [5, 5, 6, 6, 49, 49]
+
+RESULT (c)(I): Ni(c) is a single B_12-orbit, i.e. the Hurwitz space of class (c)(I) has exactly ONE component
+  (PROVED in the note; the finite inputs PF_5 = 0, the 5 core classes and the exchange searches are COMPUTED).
+
+==============================================================================================================
+PART M. Invariants and the B2 monodromy certificate on seeded tuples (one component per class)
+==============================================================================================================
+Conventions: sigma = (zeta15 -> zeta15^2) restricted to F (fixes sqrt-15, moves sqrt5); U^a = Galois conjugate by
+  zeta -> zeta^a; h10(U^a) = -u + sum of ages (Chevalley-Weil), h01 = 6 - h10.
+  CASE a:G27 |G''| = 2160 reflections 45 exponent 60
+  WIT a:G27 sample 1 seed 27101 tries 5 product = 1: true ; generates G'': true ; spectra [ [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ] ]
+  H1PAR a:G27 sample 1 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/60)^x: [ [ 3, 3 ] ]
+  MON a:G27 sample 1 braid-move 0 twists [ [ 1, 3 ], [ 2, 4 ] ] (gamma = T_A^o_A T_B^o_B fixes the tuple: true) ; charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(-8*E(5)-3*E(5)^2-3*E(5)^3-8*E(5)^4)*x_1+1 ; sigma(P0) = x_1^2+(-3*E(5)-8*E(5)^2-8*E(5)^3-3*E(5)^4)*x_1+1 ; P0 in K[x]: false
+  MONSUM a:G27 sample 1 braid-move 0 candidate intervals 31 overlapping pairs 128 tried 5 ; certificates found: 1
+  WIT a:G27 sample 2 seed 27102 tries 12 product = 1: true ; generates G'': true ; spectra [ [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ], [ 0, 0, 1/2 ] ]
+  H1PAR a:G27 sample 2 braid-move 0 dim Z^1_par = 9 dim B^1 = 3 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/60)^x: [ [ 3, 3 ] ]
+  MON a:G27 sample 2 braid-move 0 twists [ [ 1, 6 ], [ 4, 9 ] ] (gamma = T_A^o_A T_B^o_B fixes the tuple: true) ; charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(-6*E(5)-10*E(5)^2-10*E(5)^3-6*E(5)^4)*x_1+1 ; sigma(P0) = x_1^2+(-10*E(5)-6*E(5)^2-6*E(5)^3-10*E(5)^4)*x_1+1 ; P0 in K[x]: false
+  MONSUM a:G27 sample 2 braid-move 0 candidate intervals 30 overlapping pairs 129 tried 7 ; certificates found: 1
+  CASE c:W(H4)xmu3 |G''| = 43200 reflections 60 |C40| = 40 C40 one W-class: true ; spectra L4 = omega^-1 C40: [ [ 0, 0, 1/3, 1/3 ] ] L5 = omega C40: [ [ 0, 0, 2/3, 2/3 ] ] ; L4, L5 are H4mu3-classes: true ; exponent 60
+  WIT c:W(H4)xmu3 sample 1 seed 43101 tries 187 product = 1: true ; generates G'': true ; spectra [ [ 0, 0, 1/3, 1/3 ], [ 0, 0, 2/3, 2/3 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ] ]
+  H1PAR c:W(H4)xmu3 sample 1 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/60)^x: [ [ 3, 3 ] ]
+  MON c:W(H4)xmu3 sample 1 braid-move 0 twists [ [ 1, 2 ], [ 2, 8 ] ] (gamma = T_A^o_A T_B^o_B fixes the tuple: true) ; charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(-E(5)-4*E(5)^2-4*E(5)^3-E(5)^4)*x_1+1 ; sigma(P0) = x_1^2+(-4*E(5)-E(5)^2-E(5)^3-4*E(5)^4)*x_1+1 ; P0 in K[x]: false
+  MONSUM c:W(H4)xmu3 sample 1 braid-move 0 candidate intervals 35 overlapping pairs 180 tried 2 ; certificates found: 1
+  WIT c:W(H4)xmu3 sample 2 seed 43102 tries 76 product = 1: true ; generates G'': true ; spectra [ [ 0, 0, 1/3, 1/3 ], [ 0, 0, 2/3, 2/3 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ], [ 0, 0, 0, 1/2 ] ]
+  H1PAR c:W(H4)xmu3 sample 2 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/60)^x: [ [ 3, 3 ] ]
+  MON c:W(H4)xmu3 sample 2 braid-move 0 twists [ [ 1, 2 ], [ 2, 9 ] ] (gamma = T_A^o_A T_B^o_B fixes the tuple: true) ; charpoly in F[x] true ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(-22*E(5)-10*E(5)^2-10*E(5)^3-22*E(5)^4)*x_1+1 ; sigma(P0) = x_1^2+(-10*E(5)-22*E(5)^2-22*E(5)^3-10*E(5)^4)*x_1+1 ; P0 in K[x]: false
+  MONSUM c:W(H4)xmu3 sample 2 braid-move 0 candidate intervals 41 overlapping pairs 255 tried 2 ; certificates found: 1
+
+B2 test: N(x) = Norm_{Q(zeta15)/Q} charpoly(C(sigma P0) (x) C(P0)^-1), factored over Q (flint):
+    a:G27 1 0 [ [ 1, 3 ], [ 2, 4 ] ]             deg N =  32, irreducible factors  1, cyclotomic factors 0 -> B2 holds (Theorem A hypotheses 1, 2)
+    a:G27 2 0 [ [ 1, 6 ], [ 4, 9 ] ]             deg N =  32, irreducible factors  1, cyclotomic factors 0 -> B2 holds (Theorem A hypotheses 1, 2)
+    c:W(H4)xmu3 1 0 [ [ 1, 2 ], [ 2, 8 ] ]       deg N =  32, irreducible factors  1, cyclotomic factors 0 -> B2 holds (Theorem A hypotheses 1, 2)
+    c:W(H4)xmu3 2 0 [ [ 1, 2 ], [ 2, 9 ] ]       deg N =  32, irreducible factors  2, cyclotomic factors 0 -> B2 holds (Theorem A hypotheses 1, 2)
+
+==============================================================================================================
+VERDICT
+==============================================================================================================
+(a)    G27, 12 reflections:            1 component; B2 certificate on it -> ALL COMPONENTS OBSTRUCTED.
+(c)(I) W(H4) x mu3, [L4, L5, R^10]:     1 component; B2 certificate on it -> ALL COMPONENTS OBSTRUCTED.
+(Statements about descended full-domain sources in the sense of AM-1 Theorem A; conditional on its CITED inputs.)
+ALL ASSERTIONS PASSED

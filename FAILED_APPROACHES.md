@@ -1,5 +1,11 @@
 # Failed approaches, implications invalidated and repairs
 
+**HEURISTIC — 313 (Phase AM).**
+1. Non-Galois field descent (rStation 115 Thm 3 (a), (b)(I), (c)(I), N′ = 12) as a full-domain source for Weil sixfolds over Q(√−15) or Q(√−5) is excluded. Each Nielsen class has one Hurwitz component, and the descent certificate holds on it. CONDITIONAL on the criterion and the rStation inputs; the component proofs are unreviewed. The divisor version stays open.
+2. Erratum to the AL-2 output: "rules out the flat isomorphism that a descended K-Weil source requires" holds only for dominant (full-domain) sources (AM-1 R7). Erratum to the AL-3 output: "irreducible factors" counts distinct factors (𝒩 = R⁸) (AM-1 R10).
+3. Erratum to the AM task brief: the Q(√−5) class iW(0₂,½₂) has 60 elements. The figure 480 in the AL-2 label `|C|=480` is its centralizer order (AM-3 §2).
+4. The criterion note as first written overstated its alignment with rStation 115: (S4) at ≥ 9 is strictly stronger than (H3) at ≥ 8. Corrected by erratum 1 (AM-1 R1).
+
 **HEURISTIC — 312 (Phase AL).**
 1. Cyclic covers over Q(√−5) or Q(√−15) cannot give Weil sixfolds: the K-carrying pieces have Q-dimension divisible by 8 (PROVED). Their eightfold-sized pieces carry Q(ζ_d) and have period dimension ≤ 4.
 2. Direct G-covers with Q(χ) = Q(√−5) or Q(√−15) fail the sixfold and eightfold budgets on the searched spaces: no pseudo-reflections; max r = 11 (resp. 9) < 12 (COMPUTED).

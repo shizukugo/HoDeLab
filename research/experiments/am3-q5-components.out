@@ -1,0 +1,176 @@
+== AM-3: Hurwitz components of the rStation 115 Thm 3 (b) descent Nielsen classes, K = Q(sqrt-5) ==
+Model (as AL-2): W(H4) in the root basis, column action, s_i = I - e_i (row i of the Cartan matrix A),
+A = [[2,-t,0,0],[-t,2,-1,0],[0,-1,2,-1],[0,0,-1,2]], t = (1+sqrt5)/2; elements of W are permutations of the 120 roots;
+G'' = <W, iI>; an element of G'' is (w, k) <-> i^k w (k in {0,1}).  Hurwitz move sigma_j: (a, b) -> (a b a^-1, a) at
+positions j, j+1 (sigma_j^-1: (a, b) -> (b, b^-1 a b)), as in AL-2.
+class W(0_2,1/2_2)              : coset W ,  450 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 64, spectrum 0 x2, 1/2 x2
+class W(0_2,1/3,2/3)            : coset W ,  400 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 72, spectrum 0 x2, 1/3 x1, 2/3 x1
+class W(0_2,1/5,4/5)            : coset W ,  144 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 200, spectrum 0 x2, 1/5 x1, 4/5 x1
+class W(0_2,2/5,3/5)            : coset W ,  144 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 200, spectrum 0 x2, 2/5 x1, 3/5 x1
+class iW(0_2,1/2_2)             : coset iW,   60 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 480, spectrum 0 x2, 1/2 x2
+class iW(0,1/4,1/2,3/4)         : coset iW, 1800 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 16, spectrum 0 x1, 1/4 x1, 1/2 x1, 3/4 x1
+class W(0_3,1/2) [reflections]  : coset W ,   60 elements = all elements of the coset with this characteristic polynomial (one G''-class), centraliser order 480, spectrum 0 x3, 1/2 x1
+Reflections: 60, one class, all of order 2.  iW(0_2,1/2_2) = {i w : w in W, w^2 = -1}: 60 elements, all involutions
+with rank(g - 1) = 2 (the assignment's "480" is the centraliser order, as printed by AL-2 as |C|=480).
+Reflection length l(w) on W by breadth-first search: a class function, and l(w) = rank(w - 1) (Carter) on all 34
+W-classes: True; distribution of l: {0: 1, 1: 60, 2: 1138, 3: 7140, 4: 6061}
+
+-- reflection subgroups of W(H4) --
+reflection subgroups (closed reflection sets): 2760; by type: 1:1, A1:60, A1xA1:450, A1xA1xA1:300, A1xA1xA1xA1:75, A1xA2:600, A1xH3:60, A1xI2(5):360, A2:200, A2xA2:100, A3:300, A4:60, D4:25, H3:60, H4:1, I2(5):72, I2(5)xI2(5):36
+every R-conjugacy class of reflections of a reflection subgroup R is the reflection set of an irreducible component
+(the components pairwise commute), and every component is oddly laced (A1, A2, I2(5), A3, A4, D4, H3, H4): True
+
+-- lemmas used on every tuple (asserted on the representatives below) --
+(a) rotation: the braid sigma_1^-1 sigma_2^-1 ... sigma_{N-1}^-1 maps (g_1, ..., g_N) to (g_2, ..., g_N, g_1) when the
+    product is 1;  (b) full twist: (sigma_2 ... sigma_{N-1})^(N-1) acts on a product-one tuple as simultaneous
+    conjugation by g_2...g_N = g_1^-1; hence (with (a)) conjugation by every entry, so by all of G'', maps each
+    B_N-orbit to itself.
+
+== (b)(I): iW(0_2,1/2_2) + iW(0_2,1/2_2) + 10 reflections, N' = 12 ==
+ordered tuples of special entries modulo simultaneous conjugation: 17 (orderings: (iW(0_2,1/2_2),iW(0_2,1/2_2))); x = (s_1...s_m)^-1 is parabolic quasi-Coxeter for 8 of them
+   special-tuple class | |orbit| | x: order, l(x) | pqC | #R (x in R, generation) | #nodes
+   (0,)                 |   60 | order  1, l = 0 | True  |   28 | 51
+   (1,)                 | 1800 | order  2, l = 2 | True  |    5 | 9
+   (4,)                 |  120 | order 10, l = 4 | True  |    1 | 1
+   (5,)                 |  120 | order  3, l = 4 | False |    1 | 0
+   (6,)                 |  120 | order 10, l = 4 | True  |    1 | 1
+   (8,)                 |  120 | order  3, l = 4 | False |    1 | 0
+   (20,)                |  120 | order  6, l = 4 | True  |    1 | 1
+   (22,)                |  120 | order  5, l = 4 | False |    1 | 0
+   (23,)                |  120 | order  4, l = 4 | False |    1 | 0
+   (25,)                |  120 | order 10, l = 4 | True  |    1 | 1
+   (26,)                |  120 | order  6, l = 4 | True  |    1 | 1
+   (28,)                |  120 | order  5, l = 4 | False |    1 | 0
+   (29,)                |  120 | order  5, l = 4 | False |    1 | 0
+   (30,)                |  120 | order 10, l = 4 | True  |    1 | 1
+   (33,)                |  120 | order  4, l = 4 | False |    1 | 0
+   (53,)                |   60 | order  2, l = 4 | False |    6 | 0
+   (54,)                |  120 | order  5, l = 4 | False |    1 | 0
+nodes with x parabolic quasi-Coxeter (each one B_10-orbit of the reflection block by DL24 Thm 18; each realised by an explicit product-one tuple of the right classes): 66
+   nodes (special-tuple class | R | block counts per component):
+      (0,)   | A1xA1xA1     | A1:2 A1:2 A1:6  (x6)
+      (0,)   | A1xA1xA1     | A1:2 A1:4 A1:4  (x6)
+      (0,)   | A1xA1xA1xA1  | A1:2 A1:2 A1:2 A1:4  (x2)
+      (0,)   | A1xA2        | A1:2 A2:8  (x4)
+      (0,)   | A1xA2        | A1:4 A2:6  (x4)
+      (0,)   | A1xA2        | A1:6 A2:4  (x4)
+      (0,)   | A1xH3        | A1:2 H3:8
+      (0,)   | A1xH3        | A1:4 H3:6
+      (0,)   | A1xI2(5)     | A1:2 I2(5):8  (x2)
+      (0,)   | A1xI2(5)     | A1:4 I2(5):6  (x2)
+      (0,)   | A1xI2(5)     | A1:6 I2(5):4  (x2)
+      (0,)   | A2           | A2:10  (x2)
+      (0,)   | A2xA2        | A2:4 A2:6  (x4)
+      (0,)   | A3           | A3:10  (x2)
+      (0,)   | A4           | A4:10
+      (0,)   | D4           | D4:10  (x2)
+      (0,)   | H3           | H3:10
+      (0,)   | H4           | H4:10
+      (0,)   | I2(5)        | I2(5):10  (x2)
+      (0,)   | I2(5)xI2(5)  | I2(5):4 I2(5):6  (x2)
+      (1,)   | A1xH3        | A1:1 H3:9
+      (1,)   | A1xH3        | A1:2 H3:8
+      (1,)   | A1xH3        | A1:3 H3:7
+      (1,)   | A1xH3        | A1:4 H3:6
+      (1,)   | A1xH3        | A1:5 H3:5
+      (1,)   | A1xH3        | A1:6 H3:4
+      (1,)   | A4           | A4:10
+      (1,)   | H3           | H3:10
+      (1,)   | H4           | H4:10
+      (4,)   | H4           | H4:10
+      (6,)   | H4           | H4:10
+      (20,)  | H4           | H4:10
+      (25,)  | H4           | H4:10
+      (26,)  | H4           | H4:10
+      (30,)  | H4           | H4:10
+special-tuple classes with x not parabolic quasi-Coxeter: 9; escape to a pqC x' by 4 single moves "loop a block entry r around a special entry": |B| (reflections r with no escaping single move) takes the values [0]; escape certified by (E1) for 9 classes and by (E2) for 0 classes: True
+connectivity: 2733 explicit moves applied to the 66 node representatives, 2637 of them landing in nodes with x pqC; connected components of the node graph: 1
+=> (b)(I): EXACTLY ONE Hurwitz component (B_12-orbit on Ni); the count is the same modulo Inn(G'') or Aut(G'').
+   (b)(I) representative 1: classes L L r r r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(I) representative 1 (explicit; product taken left to right; a reflection is given by its root):
+      (i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, r[1,0,0,0], r[1,0,0,0], r[1,1/2 + 1/2*s,0,0], r[1,1/2 + 1/2*s,0,0], r[1,1/2 + 1/2*s,1/2 + 1/2*s,0], r[1,1/2 + 1/2*s,1/2 + 1/2*s,0], r[1,1/2 + 1/2*s,1/2 + 1/2*s,1/2 + 1/2*s], r[1,1/2 + 1/2*s,1/2 + 1/2*s,1/2 + 1/2*s], r[1,0,0,0], r[1,0,0,0])
+   (b)(I) representative 1: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -56 + 24*s
+   (b)(I) representative 1: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -3 + 2*s (elliptic), sigma'(tau) = -3 - 2*s (hyperbolic).
+   (b)(I) representative 2: classes L L r r r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(I) representative 2 (explicit; product taken left to right; a reflection is given by its root):
+      (i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.3.2.1.2.3.1.2.1.2.3.1.2.1.2, r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[1/2 + 1/2*s,1,0,0], r[2 + s,2 + s,1 + s,1/2 + 1/2*s], r[0,0,1,0], r[0,1,1,0], r[3 + s,7/2 + 3/2*s,2 + s,3/2 + 1/2*s], r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s])
+   (b)(I) representative 2: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -7/24 - 1/8*s
+   (b)(I) representative 2: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -11/2 + 5/2*s (elliptic), sigma'(tau) = -11/2 - 5/2*s (hyperbolic).
+
+== (b)(II) + W(0_2,1/2_2): W(0_2,1/2_2) + iW(0_2,1/2_2) + iW(0_2,1/2_2) + 8 reflections, N' = 11 ==
+ordered tuples of special entries modulo simultaneous conjugation: 1074 (orderings: (W(0_2,1/2_2),iW(0_2,1/2_2),iW(0_2,1/2_2)), (iW(0_2,1/2_2),W(0_2,1/2_2),iW(0_2,1/2_2)), (iW(0_2,1/2_2),iW(0_2,1/2_2),W(0_2,1/2_2))); x = (s_1...s_m)^-1 is parabolic quasi-Coxeter for 957 of them
+   x (order, l, pqC): number of special-tuple classes: (1,0,True):3, (2,2,True):234, (2,4,False):3, (3,2,True):12, (3,4,False):12, (4,4,False):18, (5,2,True):24, (5,4,False):48, (6,4,False):12, (6,4,True):12, (10,4,False):24, (10,4,True):48, (12,4,True):240, (15,4,True):48, (20,4,True):288, (30,4,True):48
+nodes with x parabolic quasi-Coxeter (each one B_8-orbit of the reflection block by DL24 Thm 18; each realised by an explicit product-one tuple of the right classes): 11145
+special-tuple classes with x not parabolic quasi-Coxeter: 117; escape to a pqC x' by 6 single moves "loop a block entry r around a special entry": |B| (reflections r with no escaping single move) takes the values [0]; escape certified by (E1) for 117 classes and by (E2) for 0 classes: True
+connectivity: 82067 explicit moves applied to the 11145 node representatives, 79850 of them landing in nodes with x pqC; connected components of the node graph: 1
+=> (b)(II) + W(0_2,1/2_2): EXACTLY ONE Hurwitz component (B_11-orbit on Ni); the count is the same modulo Inn(G'') or Aut(G'').
+   (b)(II) + W(0_2,1/2_2) representative 1: classes W(0_2,1/2_2) L L r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(II) + W(0_2,1/2_2) representative 1 (explicit; product taken left to right; a reflection is given by its root):
+      (s3.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, r[0,1,1,0], r[0,1,1,0], r[3 + s,7/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[3/2 + 1/2*s,2 + s,3/2 + 1/2*s,1/2 + 1/2*s], r[5/2 + 3/2*s,7/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[1/2 + 1/2*s,3/2 + 1/2*s,3/2 + 1/2*s,1], r[0,1,1,0], r[0,1,1,0])
+   (b)(II) + W(0_2,1/2_2) representative 1: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -3/2 - 1/2*s
+   (b)(II) + W(0_2,1/2_2) representative 1: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -3/2 - 3/2*s (hyperbolic), sigma'(tau) = -3/2 + 3/2*s (elliptic).
+
+== (b)(II) + W(0_2,1/3,2/3): W(0_2,1/3,2/3) + iW(0_2,1/2_2) + iW(0_2,1/2_2) + 8 reflections, N' = 11 ==
+ordered tuples of special entries modulo simultaneous conjugation: 1200 (orderings: (W(0_2,1/3,2/3),iW(0_2,1/2_2),iW(0_2,1/2_2)), (iW(0_2,1/2_2),W(0_2,1/3,2/3),iW(0_2,1/2_2)), (iW(0_2,1/2_2),iW(0_2,1/2_2),W(0_2,1/3,2/3))); x = (s_1...s_m)^-1 is parabolic quasi-Coxeter for 990 of them
+   x (order, l, pqC): number of special-tuple classes: (2,2,True):12, (3,2,True):180, (3,4,False):6, (5,2,True):12, (5,4,False):12, (6,4,False):180, (6,4,True):6, (10,4,False):12, (10,4,True):12, (12,4,True):264, (15,4,True):228, (20,4,True):48, (30,4,True):228
+nodes with x parabolic quasi-Coxeter (each one B_8-orbit of the reflection block by DL24 Thm 18; each realised by an explicit product-one tuple of the right classes): 4830
+special-tuple classes with x not parabolic quasi-Coxeter: 210; escape to a pqC x' by 6 single moves "loop a block entry r around a special entry": |B| (reflections r with no escaping single move) takes the values [0, 1, 2, 3, 4, 5, 6, 12]; escape certified by (E1) for 158 classes and by (E2) for 52 classes: True
+connectivity: 14816 explicit moves applied to the 4830 node representatives, 13275 of them landing in nodes with x pqC; connected components of the node graph: 1
+=> (b)(II) + W(0_2,1/3,2/3): EXACTLY ONE Hurwitz component (B_11-orbit on Ni); the count is the same modulo Inn(G'') or Aut(G'').
+   (b)(II) + W(0_2,1/3,2/3) representative 1: classes W(0_2,1/3,2/3) L L r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(II) + W(0_2,1/3,2/3) representative 1 (explicit; product taken left to right; a reflection is given by its root):
+      (s3.2, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, r[3/2 + 1/2*s,1 + s,1/2 + 1/2*s,1/2 + 1/2*s], r[1/2 + 1/2*s,3/2 + 1/2*s,1/2 + 1/2*s,0], r[3/2 + 1/2*s,2 + s,3/2 + 1/2*s,1/2 + 1/2*s], r[2 + s,3 + s,3/2 + 1/2*s,1/2 + 1/2*s], r[0,1,0,0], r[2 + s,2 + s,3/2 + 1/2*s,1], r[3/2 + 1/2*s,1 + s,1/2 + 1/2*s,1/2 + 1/2*s], r[3/2 + 1/2*s,1 + s,1/2 + 1/2*s,1/2 + 1/2*s])
+   (b)(II) + W(0_2,1/3,2/3) representative 1: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -3/2 + 1/2*s
+   (b)(II) + W(0_2,1/3,2/3) representative 1: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -23/2 - 9/2*s (hyperbolic), sigma'(tau) = -23/2 + 9/2*s (elliptic).
+
+== (b)(II) + W(0_2,1/5,4/5): W(0_2,1/5,4/5) + iW(0_2,1/2_2) + iW(0_2,1/2_2) + 8 reflections, N' = 11 ==
+ordered tuples of special entries modulo simultaneous conjugation: 648 (orderings: (W(0_2,1/5,4/5),iW(0_2,1/2_2),iW(0_2,1/2_2)), (iW(0_2,1/2_2),W(0_2,1/5,4/5),iW(0_2,1/2_2)), (iW(0_2,1/2_2),iW(0_2,1/2_2),W(0_2,1/5,4/5))); x = (s_1...s_m)^-1 is parabolic quasi-Coxeter for 516 of them
+   x (order, l, pqC): number of special-tuple classes: (2,2,True):12, (3,2,True):6, (5,2,True):78, (5,4,False):48, (6,4,False):6, (10,4,False):78, (10,4,True):48, (12,4,True):24, (15,4,True):102, (20,4,True):144, (30,4,True):102
+nodes with x parabolic quasi-Coxeter (each one B_8-orbit of the reflection block by DL24 Thm 18; each realised by an explicit product-one tuple of the right classes): 2214
+special-tuple classes with x not parabolic quasi-Coxeter: 132; escape to a pqC x' by 6 single moves "loop a block entry r around a special entry": |B| (reflections r with no escaping single move) takes the values [0, 2, 3, 4, 5, 6, 10]; escape certified by (E1) for 122 classes and by (E2) for 10 classes: True
+connectivity: 8874 explicit moves applied to the 2214 node representatives, 8104 of them landing in nodes with x pqC; connected components of the node graph: 1
+=> (b)(II) + W(0_2,1/5,4/5): EXACTLY ONE Hurwitz component (B_11-orbit on Ni); the count is the same modulo Inn(G'') or Aut(G'').
+   (b)(II) + W(0_2,1/5,4/5) representative 1: classes W(0_2,1/5,4/5) L L r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(II) + W(0_2,1/5,4/5) representative 1 (explicit; product taken left to right; a reflection is given by its root):
+      (s2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, r[2 + s,3 + s,5/2 + 1/2*s,3/2 + 1/2*s], r[2 + s,3 + s,2 + s,3/2 + 1/2*s], r[3 + s,7/2 + 3/2*s,2 + s,3/2 + 1/2*s], r[3/2 + 1/2*s,3/2 + 1/2*s,1/2 + 1/2*s,0], r[3 + s,5/2 + 3/2*s,1 + s,1/2 + 1/2*s], r[1/2 + 1/2*s,1/2 + 1/2*s,1/2 + 1/2*s,0], r[2 + s,3 + s,5/2 + 1/2*s,3/2 + 1/2*s], r[2 + s,3 + s,5/2 + 1/2*s,3/2 + 1/2*s])
+   (b)(II) + W(0_2,1/5,4/5) representative 1: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -7/2 + 3/2*s
+   (b)(II) + W(0_2,1/5,4/5) representative 1: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -3/2 - 3/2*s (hyperbolic), sigma'(tau) = -3/2 + 3/2*s (elliptic).
+
+== (b)(II) + W(0_2,2/5,3/5): W(0_2,2/5,3/5) + iW(0_2,1/2_2) + iW(0_2,1/2_2) + 8 reflections, N' = 11 ==
+ordered tuples of special entries modulo simultaneous conjugation: 648 (orderings: (W(0_2,2/5,3/5),iW(0_2,1/2_2),iW(0_2,1/2_2)), (iW(0_2,1/2_2),W(0_2,2/5,3/5),iW(0_2,1/2_2)), (iW(0_2,1/2_2),iW(0_2,1/2_2),W(0_2,2/5,3/5))); x = (s_1...s_m)^-1 is parabolic quasi-Coxeter for 516 of them
+   x (order, l, pqC): number of special-tuple classes: (2,2,True):12, (3,2,True):6, (5,2,True):78, (5,4,False):48, (6,4,False):6, (10,4,False):78, (10,4,True):48, (12,4,True):24, (15,4,True):102, (20,4,True):144, (30,4,True):102
+nodes with x parabolic quasi-Coxeter (each one B_8-orbit of the reflection block by DL24 Thm 18; each realised by an explicit product-one tuple of the right classes): 2214
+special-tuple classes with x not parabolic quasi-Coxeter: 132; escape to a pqC x' by 6 single moves "loop a block entry r around a special entry": |B| (reflections r with no escaping single move) takes the values [0, 2, 3, 4, 5, 6, 10]; escape certified by (E1) for 122 classes and by (E2) for 10 classes: True
+connectivity: 9858 explicit moves applied to the 2214 node representatives, 8943 of them landing in nodes with x pqC; connected components of the node graph: 1
+=> (b)(II) + W(0_2,2/5,3/5): EXACTLY ONE Hurwitz component (B_11-orbit on Ni); the count is the same modulo Inn(G'') or Aut(G'').
+   (b)(II) + W(0_2,2/5,3/5) representative 1: classes W(0_2,2/5,3/5) L L r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(II) + W(0_2,2/5,3/5) representative 1 (explicit; product taken left to right; a reflection is given by its root):
+      (s2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[3/2 + 1/2*s,3/2 + 1/2*s,1,0], r[3/2 + 1/2*s,3/2 + 1/2*s,1/2 + 1/2*s,0], r[1/2 + 1/2*s,3/2 + 1/2*s,3/2 + 1/2*s,1/2 + 1/2*s], r[3/2 + 1/2*s,2 + s,3/2 + 1/2*s,1], r[7/2 + 3/2*s,4 + 2*s,5/2 + 3/2*s,3/2 + 1/2*s], r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s], r[7/2 + 3/2*s,9/2 + 3/2*s,3 + s,3/2 + 1/2*s])
+   (b)(II) + W(0_2,2/5,3/5) representative 1: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -3/2 + 1/2*s
+   (b)(II) + W(0_2,2/5,3/5) representative 1: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -3/2 - 3/2*s (hyperbolic), sigma'(tau) = -3/2 + 3/2*s (elliptic).
+
+== (b)(III): iW(0_2,1/2_2) + iW(0,1/4,1/2,3/4) + 9 reflections, N' = 11 ==
+ordered tuples of special entries modulo simultaneous conjugation: 32 (orderings: (iW(0_2,1/2_2),iW(0,1/4,1/2,3/4)), (iW(0,1/4,1/2,3/4),iW(0_2,1/2_2))); x = (s_1...s_m)^-1 is parabolic quasi-Coxeter for 30 of them
+   x (order, l, pqC): number of special-tuple classes: (2,1,True):2, (2,3,False):2, (4,3,True):4, (6,3,True):8, (10,3,True):16
+nodes with x parabolic quasi-Coxeter (each one B_9-orbit of the reflection block by DL24 Thm 18; each realised by an explicit product-one tuple of the right classes): 508
+special-tuple classes with x not parabolic quasi-Coxeter: 2; escape to a pqC x' by 4 single moves "loop a block entry r around a special entry": |B| (reflections r with no escaping single move) takes the values [2]; escape certified by (E1) for 2 classes and by (E2) for 0 classes: True
+connectivity: 5507 explicit moves applied to the 508 node representatives, 5184 of them landing in nodes with x pqC; connected components of the node graph: 1
+=> (b)(III): EXACTLY ONE Hurwitz component (B_11-orbit on Ni); the count is the same modulo Inn(G'') or Aut(G'').
+   (b)(III) representative 1: classes L iW(0,1/4,1/2,3/4) r r r r r r r r r; product 1, generates G'' (order 28800), rotation and full-twist lemmas: True; Hodge numbers (h10, h01) = (3,3) at all four embeddings of F (Chevalley-Weil, 16 units mod 60)
+   (b)(III) representative 1 (explicit; product taken left to right; a reflection is given by its root):
+      (i*s4.3.2.1.2.3.4.1.2.3.1.2.1.2.3.4.2.1.2.3.1.2.1.2.3.1.2.1.2.1, i*s4.3.2, r[1/2 + 1/2*s,3/2 + 1/2*s,1,0], r[2 + s,3 + s,2 + s,3/2 + 1/2*s], r[3/2 + 1/2*s,3/2 + 1/2*s,1,1], r[2 + s,3 + s,2 + s,3/2 + 1/2*s], r[2 + s,3 + s,5/2 + 1/2*s,1], r[1/2 + 1/2*s,3/2 + 1/2*s,1,0], r[1/2 + 1/2*s,3/2 + 1/2*s,1,0], r[1/2 + 1/2*s,3/2 + 1/2*s,1,0], r[1/2 + 1/2*s,3/2 + 1/2*s,1,0])
+   (b)(III) representative 1: dim H^1_par(U) = 6 (Fox calculus); cup product skew-Hermitian, zero on coboundaries; h = iS has signature (3,3) at both real places of Q(sqrt5); det h = -1 + 2/5*s
+   (b)(III) representative 1: CERTIFICATE (test B1): gamma = product of two stabiliser transvections (braid words of lengths 81 and 81); charpoly(gamma) = (x-1)^4 (x^2 - tau x + 1), tau = -23/2 + 9/2*s (elliptic), sigma'(tau) = -23/2 - 9/2*s (hyperbolic).
+
+== Summary ==
+Nielsen class | N' | special-tuple classes | nodes (x pqC) | components | certificate (test B1) on every component
+  (b)(I)                     | 12 |   17 |    66 | 1 | True
+  (b)(II) + W(0_2,1/2_2)     | 11 | 1074 | 11145 | 1 | True
+  (b)(II) + W(0_2,1/3,2/3)   | 11 | 1200 |  4830 | 1 | True
+  (b)(II) + W(0_2,1/5,4/5)   | 11 |  648 |  2214 | 1 | True
+  (b)(II) + W(0_2,2/5,3/5)   | 11 |  648 |  2214 | 1 | True
+  (b)(III)                   | 11 |   32 |   508 | 1 | True
+Verdict: every Nielsen class of rStation 115 Thm 3 (b) has exactly one Hurwitz component, and the descent obstruction
+(Theorem A via test B1, sigma': sqrt5 -> -sqrt5, i -> -i) holds on it.  Inputs: DL24 Thm 18 and LR16 Cor. 1.4 (cited),
+the criterion note's cited inputs (I1), (I2).
+ALL ASSERTIONS PASSED

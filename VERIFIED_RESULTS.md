@@ -1,5 +1,14 @@
 # Result register · not a certificate of the conjecture
 
+**COMPUTED / PROVED / CONDITIONAL — 313 (Phase AM); nothing newly "verified".** See [313](research/checkpoints/313-phase-am.md) and the [synthesis](research/notes/am-descent-synthesis.md).
+- (PROVED; **blind-reviewed VALID with repairable gaps, 0.88**) [Descent criterion, Theorem A](research/notes/am1-descent-obstruction-arg.md). A stabilizer braid γ whose non-root-of-unity eigenvalues have no root-of-unity ratio with those of σρ(γ) excludes descended full-domain sources dense in that Hurwitz component. Tests B1 and B2 are VALID (0.97 / 0.96). [Review](research/reviews/am1-descent-obstruction-blind.md); errata 1–9 are appended to the criterion note.
+- (PROVED + COMPUTED, unreviewed) Each of the three rStation 115 N′ = 12 descent Nielsen classes is a single B₁₂-orbit:
+  - Q(√−15) G₂₇ R¹² and W(H₄)×μ₃ [L4, L5, R¹⁰]: [AM-2](research/notes/am2-q15-components.md), no external theorem;
+  - Q(√−5) W(H₄)·μ₄ [L, L, R¹⁰]: [AM-3](research/notes/am3-q5-components.md), via Douvropoulos–Lewis 2024 Thm 18.
+  The five Q(√−5) N′ = 11 classes also have one component each.
+- (COMPUTED) The certificate holds on each unique component: B2 for G₂₇ and W(H₄)×μ₃, B1 for W(H₄)·μ₄ and the five N′ = 11 classes. Both scripts were rerun byte-identical: `am2-q15-components.py` (2 min 10 s) and `am3-q5-components.py` (5 min 31 s).
+- (CONDITIONAL) **Proposition AM:** no descended full-domain (9-dimensional) source of type (a), (b)(I) or (c)(I) exists over Q(√−5) or Q(√−15). It is conditional on Theorem A, on the rStation inputs (I1) and (I2) (unrefereed), and on the unreviewed component proofs. The N′ = 12 divisor case (rStation's (H3)) remains UNDECIDED.
+
 **COMPUTED / HEURISTIC — 312 (Phase AL); nothing newly "verified".**
 - (COMPUTED / PROVED) Over Q(√−5) and Q(√−15), cyclic covers never give a Weil sixfold (8 | φ(d)). Eightfold-sized pieces carry Q(ζ_d) and have period dimension ≤ 4.
 - (COMPUTED / PROVED) Characters with Q(χ) = K:

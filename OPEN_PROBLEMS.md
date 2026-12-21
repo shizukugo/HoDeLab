@@ -1,5 +1,11 @@
 # Unresolved statements
 
+**UNVERIFIED-OPEN — 313 (Phase AM).** See [313](research/checkpoints/313-phase-am.md).
+1. AN-a: independent verification of Proposition AM. This means blind reviews of the AM-2 and AM-3 component proofs (including DL24 Thm 18's hypotheses and the pqC checks), a second implementation of their finite inputs, and a review of the N′ = 11 variant (erratum 6) and of erratum 2 (morphism into the fine Hurwitz space).
+2. AN-b (structural): can a divisor in the unique 9-dimensional Hurwitz component of G₂₇ R¹², W(H₄)×μ₃ (c)(I) or W(H₄)·μ₄ (b)(I) carry the twist H¹_par(U) ≅ H¹_par(U^σ)? This is rStation 115 §6's N′ = 12 question; Theorem A does not apply.
+3. Q(√−15) N′ = 11 descent classes ((a) [rank 2 + R¹⁰], (c)(II)/(III)): components and certificates not treated. The Zariski-closure form of rStation 115 §6 is not decided for any class.
+4. Class R over Q(√−5)/Q(√−15) after Proposition AM: only reflection-free sources (d ≥ 9) or constructions other than covers of P¹ remain (HEURISTIC diagnosis). The Q(i) [−7] transfer route of 311 remains gated on rStation 66 Thm B (M = 2).
+
 **UNVERIFIED-OPEN — 312 (Phase AL).** See [312](research/checkpoints/312-phase-al.md).
 1. AM-b: do the three N′ = 12 descent Nielsen classes (Q(√−5) W(H₄)·μ₄ (b)(I); Q(√−15) G₂₇ R¹², W(H₄)×μ₃ (c)(I)) have a Hurwitz component without the monodromy obstruction? Needed: a component-free certificate or a component count, and a blind review of the certificate argument.
 2. Algebraicity of Weil classes on the full domains over Q(√−5) and Q(√−15): class R, inert-involving classes, split eightfolds. All unclaimed within the AL-1 coverage; no exact cover source is known.
