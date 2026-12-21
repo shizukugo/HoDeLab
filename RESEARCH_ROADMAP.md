@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**320 (Phase AT).** handoff/v2 delivered. Next: short confirmation of at3 §3.1 + AM note v2; or AN divisor case.
+
 **319 (Phase AS).** Phase AT: v2 of both standalone notes + all-powers note, short confirming reads, citation checks, handoff/v2/ + zip (checklist in research/notes/as-synthesis.md).
 
 **318 (Phase AR).** Q(i) arc closed at working level. Phase AS options: review standalone notes → handoff/v2; all-powers citation repairs; AN divisor case.
