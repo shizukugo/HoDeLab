@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**316 (Phase AP).** Weil classes algebraic on every Q(i)-Weil sixfold (all discriminants incl. [−7]), volume-free assembly ([proof](research/notes/ap1-qi-weil-volumefree-proof.md)): blind-reviewed VALID 0.75, CONDITIONAL on unrefereed rStation 66/67/40 v4 and OpenAI Gale inputs, all of which now have independent blind reviews of the parts used (AO-1, AO-2, AP-2). Working-level verified except the F1 convention resolution (erratum 1), not yet re-reviewed. Attribution: rStation 66/67. All powers: not verified. See [316](research/checkpoints/316-phase-ap.md).
+
 **315 (Phase AO).** Blind-reviewed: rStation 66 Thm B (VALID 0.85; M = 2 VALID 0.88), rStation 67 Thm B (VALID 0.85), AK-2 rank 15 on T5 (VALID 0.85). These are reviews of unrefereed claims; nothing newly VERIFIED as a case of HC. See [315](research/checkpoints/315-phase-ao.md).
 
 **314 (Phase AN).** Proposition AM (full-domain N′ = 12 no-go over Q(√−5)/Q(√−15)): working-level VERIFIED, CONDITIONAL on rStation 115/75 inputs. Component counts reviewed three times and reproduced by three implementations. See [314](research/checkpoints/314-phase-an.md).

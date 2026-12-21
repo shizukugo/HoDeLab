@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**316 (Phase AP).** Phase AQ recommendation: (1) blind re-read of AP-1 §3.1/§4 with errata; (2) all-powers repairs R3/R5/R4/R6; (3) if (1) passes, standalone attributed note / handoff v2. Deprioritized: AN divisor case.
+
 **315 (Phase AO).** GO for AP: volume-free proof file for Weil classes on all Q(i)-Weil sixfolds (rStation 66 Thm B at M = 2 + AK-2 T5 rank 15 + rStation 67 Thm B + determinant → W_K step), blind review; audit all-powers inputs.
 
 **314 (Phase AN).** Next options: review an5 and attack the silent boundary types; AN-d (Q(i) [−7]); standalone note for Proposition AM.

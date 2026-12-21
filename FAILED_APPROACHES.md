@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**316 (Phase AP).** rStation 40 v4 §2 claim "every D(R) has type (a,a)" is FALSE for ramified covers in general (unused by §8.2; true at M = 2). rStation 56 §9 mis-citations: "[16, Prop 5]" (should be rStation 3 Prop 5 = [17]) and "[13, Thm 0.2, Prop 3.8, §5.11]" (should be Moonen–Zarhin = [14]). AP-1 manuscript §3.1 "Koszul-signed alternating" wording wrong (erratum 1).
+
 **315 (Phase AO).** No FALSE step found in rStation 66 Thm B, rStation 67 Thm B or AK-2 rank 15; the Q(i) transfer route is not closed.
 
 **314 (Phase AN).** Test B1 FALSE as stated for general F (correct only for real σ(τ)); boundary-unipotent method for the divisor case fails (quasi-unipotent local monodromy); boundary LMHS induction does not close (silent types, N′ = 11 recursion).

@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**316 (Phase AP).** Open: second blind read of F1 resolution / errata 1–3 of the AP-1 proof; all-powers repairs R3 (rStation 56 eq. (25)), R5 (Markman discriminant convention vs Milne Prop 1.6), R4, R6; citation numbers (Landherr, Pontryagin, Schmid); Deligne Hodge III 8.2.5 checked only from memory.
+
 **315 (Phase AO).** Open: the determinant → W_K(A) step for the eightfold factor (rStation 67 §3); all-powers inputs (rStation 56 §9, rStation 3 Prop 5, Milne Thm 1.8, "[16, Cor. 1.11]").
 
 **314 (Phase AN).** N′ = 12 divisor case remains OPEN; boundary induction leaves residuals R1–R5 ([an5](research/notes/an5-divisor-boundary.md)). Q(√−5) N′ = 11 connectivity not independently reproduced.
