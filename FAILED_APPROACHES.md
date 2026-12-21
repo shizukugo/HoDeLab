@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**315 (Phase AO).** No FALSE step found in rStation 66 Thm B, rStation 67 Thm B or AK-2 rank 15; the Q(i) transfer route is not closed.
+
 **314 (Phase AN).** Test B1 FALSE as stated for general F (correct only for real σ(τ)); boundary-unipotent method for the divisor case fails (quasi-unipotent local monodromy); boundary LMHS induction does not close (silent types, N′ = 11 recursion).
 
 

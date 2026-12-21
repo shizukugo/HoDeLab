@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**315 (Phase AO).** Open: the determinant → W_K(A) step for the eightfold factor (rStation 67 §3); all-powers inputs (rStation 56 §9, rStation 3 Prop 5, Milne Thm 1.8, "[16, Cor. 1.11]").
+
 **314 (Phase AN).** N′ = 12 divisor case remains OPEN; boundary induction leaves residuals R1–R5 ([an5](research/notes/an5-divisor-boundary.md)). Q(√−5) N′ = 11 connectivity not independently reproduced.
 
 
