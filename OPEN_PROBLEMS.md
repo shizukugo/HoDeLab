@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**319 (Phase AS).** Open: confirming read of all-powers errata 1–3 (R2 group S(A); §9.1 type-III via Lefschetz group + Markman Cor 1.6.1); R2 different-normal-closure case; AS-3 F1 (f_k(v) ∈ im j^*, action convention); citation numbers (Schmid, Scharlau, Birkenhake–Lange, Markman Lemma 3.1.3).
+
 **318 (Phase AR).** Open: review of the two standalone notes; all-powers R1/R2/R6 and rStation 56 §9.1, §9.4(f), §9.5; AN divisor case; B1-label discrepancy AM-2 vs AN-3 on some Q(√−15) tuples (B2 unaffected); Corollary C of Prop. AM relies on unreviewed an1-descent-obstruction-v2.md.
 
 **317 (Phase AQ).** Open: joint blind read of AP-1 §3.1 with rStation 66 Thm B and errata 6–7; all-powers citation repairs R1, R2, R6; rStation 56 §9.1 type-III volume tensors, §9.4(f), §9.5.

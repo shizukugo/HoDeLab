@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**319 (Phase AS).** Our R2 repair Step 2 initially used the wrong group (SU(φ) instead of S(A)=U_{L_B}×U_{L_C}); corrected by erratum 2. rStation 56 §9.1 type-III all-powers step was only sketched (van Geemen–Verra citation not sufficient as written).
+
 **318 (Phase AR).** No FALSE step found in the final re-read; the AQ-1 GAP was a packet-scope artifact (resolved by including rStation 66 Thm B verbatim).
 
 **317 (Phase AQ).** AP-3's R3 premise ("(25) unseen") was a packet artifact: eq. (25) is in rStation 56 §9 (line ~776) and its argument is CLOSED. AQ-3 conditional note not written (AQ-1 overall GAP).

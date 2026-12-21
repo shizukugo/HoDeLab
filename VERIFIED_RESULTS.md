@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**319 (Phase AS).** All powers of Q(i)-Weil sixfolds (rStation 67 Thm A): nonsimple part at working level after [repairs](research/notes/as1-allpowers-repairs.md) errata 1–3 (unreviewed), CONDITIONAL on unrefereed rStation 3/56/67; not yet VERIFIED. Standalone notes blind-reviewed: Prop. AM note VALID 0.83; Q(i) note VALID with repairable gaps 0.70. See [319](research/checkpoints/319-phase-as.md).
+
 **318 (Phase AR).** Weil classes algebraic on every Q(i)-Weil sixfold (incl. [−7]): working-level VERIFIED (AR-1 VALID 0.8), CONDITIONAL on unrefereed rStation 66/67/40 v4 and OpenAI Gale inputs, each blind-reviewed for the parts used. Attribution rStation 66/67; ours the volume-free T5 simplification. Note: [ar3](research/notes/ar3-qi-weil-volumefree-note.md). Proposition AM standalone: [ar2](research/notes/ar2-proposition-am-standalone.md) (unreviewed write-up). See [318](research/checkpoints/318-phase-ar.md).
 
 **317 (Phase AQ).** Q(i) Weil-class (volume-free) proof: F1–F3 errata VALID on blind re-read; overall AQ-1 GAP only at §3.1 (rStation 66 Thm B outside packet; reviewed VALID in AO-1). Not yet fully verified at working level. All-powers nonsimple: R3, R4, R5 CLOSED. See [317](research/checkpoints/317-phase-aq.md).

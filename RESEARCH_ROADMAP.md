@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**319 (Phase AS).** Phase AT: v2 of both standalone notes + all-powers note, short confirming reads, citation checks, handoff/v2/ + zip (checklist in research/notes/as-synthesis.md).
+
 **318 (Phase AR).** Q(i) arc closed at working level. Phase AS options: review standalone notes → handoff/v2; all-powers citation repairs; AN divisor case.
 
 **317 (Phase AQ).** Phase AR: blind read of §3.1+§4+errata 1–7 with rStation 66 Thm B verbatim; if VALID write the standalone note; then close the Q(i) arc (Proposition AM note or AN divisor case).
