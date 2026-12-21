@@ -1,5 +1,8 @@
 # Failed approaches, implications invalidated and repairs
 
+**314 (Phase AN).** Test B1 FALSE as stated for general F (correct only for real σ(τ)); boundary-unipotent method for the divisor case fails (quasi-unipotent local monodromy); boundary LMHS induction does not close (silent types, N′ = 11 recursion).
+
+
 **HEURISTIC — 313 (Phase AM).**
 1. Non-Galois field descent (rStation 115 Thm 3 (a), (b)(I), (c)(I), N′ = 12) as a full-domain source for Weil sixfolds over Q(√−15) or Q(√−5) is excluded. Each Nielsen class has one Hurwitz component, and the descent certificate holds on it. CONDITIONAL on the criterion and the rStation inputs; the component proofs are unreviewed. The divisor version stays open.
 2. Erratum to the AL-2 output: "rules out the flat isomorphism that a descended K-Weil source requires" holds only for dominant (full-domain) sources (AM-1 R7). Erratum to the AL-3 output: "irreducible factors" counts distinct factors (𝒩 = R⁸) (AM-1 R10).

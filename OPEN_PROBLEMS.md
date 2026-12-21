@@ -1,5 +1,8 @@
 # Unresolved statements
 
+**314 (Phase AN).** N′ = 12 divisor case remains OPEN; boundary induction leaves residuals R1–R5 ([an5](research/notes/an5-divisor-boundary.md)). Q(√−5) N′ = 11 connectivity not independently reproduced.
+
+
 **UNVERIFIED-OPEN — 313 (Phase AM).** See [313](research/checkpoints/313-phase-am.md).
 1. AN-a: independent verification of Proposition AM. This means blind reviews of the AM-2 and AM-3 component proofs (including DL24 Thm 18's hypotheses and the pqC checks), a second implementation of their finite inputs, and a review of the N′ = 11 variant (erratum 6) and of erratum 2 (morphism into the fine Hurwitz space).
 2. AN-b (structural): can a divisor in the unique 9-dimensional Hurwitz component of G₂₇ R¹², W(H₄)×μ₃ (c)(I) or W(H₄)·μ₄ (b)(I) carry the twist H¹_par(U) ≅ H¹_par(U^σ)? This is rStation 115 §6's N′ = 12 question; Theorem A does not apply.

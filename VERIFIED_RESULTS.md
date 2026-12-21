@@ -1,5 +1,8 @@
 # Result register · not a certificate of the conjecture
 
+**314 (Phase AN).** Proposition AM (full-domain N′ = 12 no-go over Q(√−5)/Q(√−15)): working-level VERIFIED, CONDITIONAL on rStation 115/75 inputs. Component counts reviewed three times and reproduced by three implementations. See [314](research/checkpoints/314-phase-an.md).
+
+
 **COMPUTED / PROVED / CONDITIONAL — 313 (Phase AM); nothing newly "verified".** See [313](research/checkpoints/313-phase-am.md) and the [synthesis](research/notes/am-descent-synthesis.md).
 - (PROVED; **blind-reviewed VALID with repairable gaps, 0.88**) [Descent criterion, Theorem A](research/notes/am1-descent-obstruction-arg.md). A stabilizer braid γ whose non-root-of-unity eigenvalues have no root-of-unity ratio with those of σρ(γ) excludes descended full-domain sources dense in that Hurwitz component. Tests B1 and B2 are VALID (0.97 / 0.96). [Review](research/reviews/am1-descent-obstruction-blind.md); errata 1–9 are appended to the criterion note.
 - (PROVED + COMPUTED, unreviewed) Each of the three rStation 115 N′ = 12 descent Nielsen classes is a single B₁₂-orbit:

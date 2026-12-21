@@ -1,5 +1,8 @@
 # Research roadmap · HC-Q
 
+**314 (Phase AN).** Next options: review an5 and attack the silent boundary types; AN-d (Q(i) [−7]); standalone note for Proposition AM.
+
+
 **HEURISTIC — 313 (Phase AM).** Complete; AN not started. Decision matrix in [313](research/checkpoints/313-phase-am.md):
 - NO-GO: Hermitian discriminant / period-map rank (no escaping component in any of the three N′ = 12 families);
 - GO (recommended), AN-a: package and harden the no-go Proposition AM. Steps: a clean criterion v2; blind reviews of the AM-2/AM-3 component proofs; an independent reimplementation of the finite inputs; a review of the N′ = 11 variant;
