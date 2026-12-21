@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**322 (Phase AV).** Zilber–Pink / atypical-intersection theorems (BKU, KO, KOU, BT, BaU, KhU): give finiteness, cannot exclude a single atypical divisor (level 1). AU-3 Prop. 3 has a scope gap at non-étale points (AV-2). Schur route for H1 via distinct Hodge numbers never applies (all constituents (1,1) or (2,2)).
+
 **321 (Phase AU).** Graded log-IVHS / Kodaira–Spencer rank test and normal-weight test on silent boundary types: PROVED vacuous (0 of 1 660). Braid group of 𝓗, rigidity, Hodge-locus codimension count, strong approximation, Galois conjugation: do not exclude a divisor (AU-3). AN-5 residual list was incomplete (two-node strata).
 
 **320 (Phase AT).** First version of the at3 §3.1 type-III repair mixed groups (subgroup of L vs Hg) and over-applied Markman Cor 1.6.1 to powers (AT-2); rewritten.

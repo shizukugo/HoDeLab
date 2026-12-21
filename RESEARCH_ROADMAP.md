@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**322 (Phase AV).** NO-GO; close the divisor arc as OPEN and pivot.
+
 **321 (Phase AU).** NO-GO for closing the divisor case with boundary/infinitesimal methods; record as OPEN with precise obstruction; pivot recommended (publication of Q(i)/AM notes or other fields).
 
 **320 (Phase AT).** handoff/v2 delivered. Next: short confirmation of at3 §3.1 + AM note v2; or AN divisor case.

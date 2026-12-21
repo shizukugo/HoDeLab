@@ -1,0 +1,162 @@
+fine boundary types: 2733 ; verdict counts: {'INCOMPATIBLE': 20, 'ONE-ACTIVE': 898, 'SILENT': 1660, 'TWO-ACTIVE': 155}
+SILENT types by r: {0: 444, 1: 643, 2: 454, 3: 119}
+asserted: identical to AN-5 (2733 fine types, 1660 SILENT, r-distribution {0: 444, 1: 643, 2: 454, 3: 119})
+
+====================================================================================================
+G. Criterion G (graded log-IVHS): explicit witness on every silent type
+====================================================================================================
+Witness codes per piece: S = sigma-symmetric group (V(U) = V(U^s) as VHS over the whole piece space; constituentwise
+  Hodge numbers equal), Z = H^1_par = 0, D = definite (theta = 0 on both sides; equal total Hodge numbers),
+  R = rigid (no tangent direction; equal total Hodge numbers). Gr_0, Gr_2: rank N = r on both sides.
+silent types with a criterion-G witness: 1660 of 1660 ; witness patterns (unordered pieces): {'SS': 1198, 'SZ': 446, 'ZZ': 16}
+=> criterion G rules out 0 of 1660 silent types (asserted: every type has a witness).
+
+====================================================================================================
+M. Criterion M (semisimple local monodromy around S): orders of the node class on silent types
+====================================================================================================
+order of g_I on silent types: {1: 604, 2: 982, 3: 28, 4: 42, 6: 4} ; spectrum of g_I sigma-stable (U vs U^s): {True: 1660}
+Contact order e divisible by lcm of these orders makes T^e unipotent on both sides: criterion M rules out 0 types.
+
+====================================================================================================
+X. AU-2 criterion X recomputed, then restricted to constituents where (H1) is PROVED / (H2) is not refuted
+====================================================================================================
+asserted on all 1660 silent types: h^{1,0}(Gr_1) = h^{0,1}(Gr_1) = 3 - r on both sides
+distinct exact gluing keys over all three variants: 775167 ; original-variant keys: 662937
+GLUECHECK elements identical to export: true ; traces of M = chi_U and of MS = GaloisCyc(M,17) = chi_U^sigma: true ; MS is a representation: true
+variant orig      {'matched': 983, 'mixed': 137, 'obstructed': 96, 'r=0': 444} ; obstructed by r: {1: 72, 2: 24}
+variant h01pos    {'matched': 983, 'mixed': 137, 'obstructed': 96, 'r=0': 444} ; obstructed by r: {1: 72, 2: 24}
+variant h1proved  {'matched': 1162, 'mixed': 30, 'obstructed': 24, 'r=0': 444} ; obstructed by r: {2: 24}
+asserted: variant orig reproduces AU-2 (96 obstructed / 137 mixed / 983 matched / 444 r=0)
+
+On the 96 AU-2 X-obstructed types: {'H1 PROVED for every relevant constituent': 24, 'H1 PROVED for some relevant constituent': 24, 'all relevant constituents have h01 = 0': 0, 'some relevant constituent has h01 = 0 (H2 FAILS for it)': 0, 'still obstructed using only H1-PROVED constituents': 24, 'still obstructed using only h01>0 constituents': 96}
+Per type: k | g-class | A cls | B cls | r | hU(A) | hU(B) | relevant constrained (piece,idx) | h01=0 among them | H1-PROVED among them | verdict(h01>0 only) | verdict(H1-proved only)
+  k=2 g=c0 A=C2(#14) B=C2xD8(#4) r=1 hA=((0, 0),) hB=((0, 0), (2, 2)) rel=[('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=2 g=c0 A=C2(#14) B=C2xD8(#4) r=1 hA=((0, 0),) hB=((1, 1), (1, 1)) rel=[('B', 1), ('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=2 g=c0 A=C2(#14) B=C2xS4(#5) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=2 g=c0 A=C2(#14) B=C2xS4(#6) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=2 g=c0 A=C2(#14) B=S4(#9) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=2 g=c0 A=C2(#14) B=S4(#11) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=C2xC2(#10) B=C2xS4(#6) r=1 hA=((0, 0), (0, 0)) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=C2xC2(#10) B=S4(#9) r=1 hA=((0, 0), (0, 0)) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=C2xC2(#13) B=C2xS4(#5) r=1 hA=((0, 0), (0, 0)) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=C2xC2(#13) B=S4(#11) r=1 hA=((0, 0), (0, 0)) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=D10(#15) B=C2xS4(#5) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=D10(#15) B=C2xS4(#6) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=D10(#15) B=S4(#9) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=D10(#15) B=S4(#11) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=S3(#16) B=C2xS4(#5) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=S3(#16) B=S4(#11) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=S3(#18) B=C2xS4(#6) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=3 g=c7 A=S3(#18) B=S4(#9) r=1 hA=((0, 0),) hB=((2, 2),) rel=[('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=4 g=c0 A=C2xC2(#10) B=C2xS4(#5) r=2 hA=((0, 0), (0, 0)) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=C2xC2(#10) B=S4(#11) r=2 hA=((0, 0), (0, 0)) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=C2xC2(#13) B=C2xS4(#6) r=2 hA=((0, 0), (0, 0)) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=C2xC2(#13) B=S4(#9) r=2 hA=((0, 0), (0, 0)) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=C2(#14) B=C2xD8(#4) r=1 hA=((1, 1),) hB=((0, 0), (1, 1)) rel=[('A', 1), ('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=4 g=c0 A=C2(#14) B=C2xS4(#5) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=4 g=c0 A=C2(#14) B=C2xS4(#6) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=4 g=c0 A=C2(#14) B=S4(#9) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=4 g=c0 A=C2(#14) B=S4(#11) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=4 g=c0 A=D10(#15) B=C2xS4(#5) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=D10(#15) B=C2xS4(#6) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=D10(#15) B=S4(#9) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=D10(#15) B=S4(#11) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=S3(#16) B=C2xS4(#5) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=S3(#16) B=S4(#11) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=S3(#18) B=C2xS4(#6) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=4 g=c0 A=S3(#18) B=S4(#9) r=2 hA=((0, 0),) hB=((1, 1),) rel=[('B', 1)] vac=[] h1=[('B', 1)] | obstructed | obstructed
+  k=5 g=c7 A=C2xC2(#10) B=C2xS4(#6) r=1 hA=((0, 0), (1, 1)) hB=((1, 1),) rel=[('A', 2), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#10) B=C2xS4(#6) r=1 hA=((1, 1), (0, 0)) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#10) B=S4(#9) r=1 hA=((0, 0), (1, 1)) hB=((1, 1),) rel=[('A', 2), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#10) B=S4(#9) r=1 hA=((1, 1), (0, 0)) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#13) B=C2xS4(#5) r=1 hA=((0, 0), (1, 1)) hB=((1, 1),) rel=[('A', 2), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#13) B=C2xS4(#5) r=1 hA=((1, 1), (0, 0)) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#13) B=S4(#11) r=1 hA=((0, 0), (1, 1)) hB=((1, 1),) rel=[('A', 2), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=C2xC2(#13) B=S4(#11) r=1 hA=((1, 1), (0, 0)) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=S3(#16) B=C2xS4(#5) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=S3(#16) B=S4(#11) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=S3(#18) B=C2xS4(#6) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=5 g=c7 A=S3(#18) B=S4(#9) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=6 g=c0 A=S3(#16) B=S3(#16) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=6 g=c0 A=S3(#18) B=S3(#18) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=C2xS4(#5) B=C2xC2(#13) r=1 hA=((1, 1),) hB=((0, 0), (1, 1)) rel=[('A', 1), ('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=C2xS4(#5) B=C2xC2(#13) r=1 hA=((1, 1),) hB=((1, 1), (0, 0)) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=C2xS4(#5) B=S3(#16) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=C2xS4(#6) B=C2xC2(#10) r=1 hA=((1, 1),) hB=((0, 0), (1, 1)) rel=[('A', 1), ('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=C2xS4(#6) B=C2xC2(#10) r=1 hA=((1, 1),) hB=((1, 1), (0, 0)) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=C2xS4(#6) B=S3(#18) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=S4(#9) B=C2xC2(#10) r=1 hA=((1, 1),) hB=((0, 0), (1, 1)) rel=[('A', 1), ('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=S4(#9) B=C2xC2(#10) r=1 hA=((1, 1),) hB=((1, 1), (0, 0)) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=S4(#9) B=S3(#18) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=S4(#11) B=C2xC2(#13) r=1 hA=((1, 1),) hB=((0, 0), (1, 1)) rel=[('A', 1), ('B', 2)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=S4(#11) B=C2xC2(#13) r=1 hA=((1, 1),) hB=((1, 1), (0, 0)) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=7 g=c7 A=S4(#11) B=S3(#16) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=8 g=c0 A=C2xD8(#4) B=C2(#14) r=1 hA=((0, 0), (1, 1)) hB=((1, 1),) rel=[('A', 2), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=8 g=c0 A=C2xS4(#5) B=C2xC2(#10) r=2 hA=((1, 1),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=C2xS4(#5) B=C2(#14) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=8 g=c0 A=C2xS4(#5) B=D10(#15) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=C2xS4(#5) B=S3(#16) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=C2xS4(#6) B=C2xC2(#13) r=2 hA=((1, 1),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=C2xS4(#6) B=C2(#14) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=8 g=c0 A=C2xS4(#6) B=D10(#15) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=C2xS4(#6) B=S3(#18) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=S4(#9) B=C2xC2(#13) r=2 hA=((1, 1),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=S4(#9) B=C2(#14) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=8 g=c0 A=S4(#9) B=D10(#15) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=S4(#9) B=S3(#18) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=S4(#11) B=C2xC2(#10) r=2 hA=((1, 1),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=S4(#11) B=C2(#14) r=1 hA=((1, 1),) hB=((1, 1),) rel=[('A', 1), ('B', 1)] vac=[] h1=[] | obstructed | matched
+  k=8 g=c0 A=S4(#11) B=D10(#15) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=8 g=c0 A=S4(#11) B=S3(#16) r=2 hA=((1, 1),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[('A', 1)] | obstructed | obstructed
+  k=9 g=c7 A=C2xS4(#5) B=C2xC2(#13) r=1 hA=((2, 2),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=C2xS4(#5) B=D10(#15) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=C2xS4(#5) B=S3(#16) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=C2xS4(#6) B=C2xC2(#10) r=1 hA=((2, 2),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=C2xS4(#6) B=D10(#15) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=C2xS4(#6) B=S3(#18) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=S4(#9) B=C2xC2(#10) r=1 hA=((2, 2),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=S4(#9) B=D10(#15) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=S4(#9) B=S3(#18) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=S4(#11) B=C2xC2(#13) r=1 hA=((2, 2),) hB=((0, 0), (0, 0)) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=S4(#11) B=D10(#15) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=9 g=c7 A=S4(#11) B=S3(#16) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=10 g=c0 A=C2xD8(#4) B=C2(#14) r=1 hA=((0, 0), (2, 2)) hB=((0, 0),) rel=[('A', 2)] vac=[] h1=[] | obstructed | matched
+  k=10 g=c0 A=C2xD8(#4) B=C2(#14) r=1 hA=((1, 1), (1, 1)) hB=((0, 0),) rel=[('A', 1), ('A', 2)] vac=[] h1=[] | obstructed | matched
+  k=10 g=c0 A=C2xS4(#5) B=C2(#14) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=10 g=c0 A=C2xS4(#6) B=C2(#14) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=10 g=c0 A=S4(#9) B=C2(#14) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+  k=10 g=c0 A=S4(#11) B=C2(#14) r=1 hA=((2, 2),) hB=((0, 0),) rel=[('A', 1)] vac=[] h1=[] | obstructed | matched
+
+====================================================================================================
+R6. Two-node strata: chains A - C - B, k_A + k_C + k_B = 12, k_A, k_B >= 2, k_C >= 1 (dim 7)
+====================================================================================================
+read research/experiments/an5-divisor-boundary.out sha256 f3df4af8d9042c36b0cf8f2351d9f1fe36e372499970528bc8da127893554804
+AN-5 active piece types parsed: 155 ; certified (one component each): 136
+R6 outer types (k_A, k_C, k_B, A-piece key, B-piece key; up to chain reversal) realised by a middle block that
+  closes the product and jointly generates G27: 21777
+R6 verdicts: {'EXCLUDED (outer certified active piece; R5 caveat)': 6412, 'RESIDUAL: both outer pieces silent': 14276, 'RESIDUAL: outer active piece uncertified': 1089}
+R6 by (k_A,k_C,k_B):
+   (2, 2, 8) {'EXCLUDED': 188, 'RESIDUAL': 536}
+   (2, 3, 7) {'EXCLUDED': 208, 'RESIDUAL': 414}
+   (2, 4, 6) {'EXCLUDED': 216, 'RESIDUAL': 424}
+   (2, 5, 5) {'EXCLUDED': 152, 'RESIDUAL': 344}
+   (2, 6, 4) {'EXCLUDED': 16, 'RESIDUAL': 432}
+   (2, 7, 3) {'RESIDUAL': 224}
+   (2, 8, 2) {'RESIDUAL': 36}
+   (3, 2, 7) {'EXCLUDED': 688, 'RESIDUAL': 1253}
+   (3, 3, 6) {'EXCLUDED': 752, 'RESIDUAL': 1480}
+   (3, 4, 5) {'EXCLUDED': 532, 'RESIDUAL': 1204}
+   (3, 5, 4) {'EXCLUDED': 56, 'RESIDUAL': 1512}
+   (3, 6, 3) {'RESIDUAL': 406}
+   (4, 2, 6) {'EXCLUDED': 1438, 'RESIDUAL': 2514}
+   (4, 3, 5) {'EXCLUDED': 1146, 'RESIDUAL': 2288}
+   (4, 4, 4) {'EXCLUDED': 111, 'RESIDUAL': 1485}
+   (5, 2, 5) {'EXCLUDED': 909, 'RESIDUAL': 813}
+outer-piece status counts over R6 types: {('cert', 'cert'): 269, ('cert', 'nocert'): 101, ('cert', 'silent'): 6042, ('nocert', 'nocert'): 15, ('nocert', 'silent'): 1008, ('silent', 'silent'): 14276, ('silent', 'untested'): 66}
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+H1/H2 on the 96: {'H1 PROVED for every relevant constituent': 24, 'H1 PROVED for some relevant constituent': 24, 'all relevant constituents have h01 = 0': 0, 'some relevant constituent has h01 = 0 (H2 FAILS for it)': 0, 'still obstructed using only H1-PROVED constituents': 24, 'still obstructed using only h01>0 constituents': 96}
+X variants (obstructed on all pairs): {'orig': 96, 'h01pos': 96, 'h1proved': 24}
+R6: 21777 outer types; {'EXCLUDED (outer certified active piece; R5 caveat)': 6412, 'RESIDUAL: both outer pieces silent': 14276, 'RESIDUAL: outer active piece uncertified': 1089}

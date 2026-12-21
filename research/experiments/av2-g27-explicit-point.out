@@ -1,0 +1,257 @@
+AV-2 explicit cyclically symmetric points of H (G27, 12 reflections).  Exact arithmetic only.
+|G27| = 2160 ; reflections: 45 ; |Z(G27)| = 6 ; conjugacy classes: 34
+#{12-tuples of reflections with product 1} = 63857943132795945
+  degree of H -> (config space of 12 points) = #{generating such tuples}/360 <= 177383175368877
+genus of the Galois G27-cover X (Riemann-Hurwitz): 4321
+
+====================================================================================================
+m = 6 (tau: t -> zeta_6 t), k = 2 reflection points of Y; branch set of X: {t : t^6 in {u_1..u_2}}; symmetric family dimension k - 1 = 1
+====================================================================================================
+
+type: spec(g0) = ['0', '1/3', '2/3']  spec(ginf) = ['0', '1/3', '2/3']  orders [3, 2, 2, 3]  genus(Y) = 361
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..5): [1, 1, 2, 2, 2, 1]
+  convention s=+1: H_j (h10,h01), j=0..5: [(0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 0, 3, 0, 3, 0], for theta': [3, 0, 3, 0, 3, 0] ; block dims match T: False ; rank(theta) <= 5, rank(theta') <= 5
+  convention s=-1: H_j (h10,h01), j=0..5: [(0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 1), (0, 0), (1, 1), (0, 0), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 0, 3, 0, 3, 0], for theta': [3, 0, 3, 0, 3, 0] ; block dims match T: False ; rank(theta) <= 5, rank(theta') <= 5
+
+type: spec(g0) = ['1/6', '1/2', '5/6']  spec(ginf) = ['1/6', '1/2', '5/6']  orders [6, 2, 2, 6]  genus(Y) = 721
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..5): [1, 1, 2, 2, 2, 1]
+  convention s=+1: H_j (h10,h01), j=0..5: [(1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0)]
+                   H'_j (U^sigma)          : [(1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0)]   equal to H: True
+                   N(c) for theta: [3, 0, 3, 0, 3, 0], for theta': [3, 0, 3, 0, 3, 0] ; block dims match T: False ; rank(theta) <= 5, rank(theta') <= 5
+  convention s=-1: H_j (h10,h01), j=0..5: [(1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0)]
+                   H'_j (U^sigma)          : [(1, 1), (0, 0), (1, 1), (0, 0), (1, 1), (0, 0)]   equal to H: True
+                   N(c) for theta: [3, 0, 3, 0, 3, 0], for theta': [3, 0, 3, 0, 3, 0] ; block dims match T: False ; rank(theta) <= 5, rank(theta') <= 5
+
+====================================================================================================
+m = 4 (tau: t -> zeta_4 t), k = 3 reflection points of Y; branch set of X: {t : t^4 in {u_1..u_3}}; symmetric family dimension k - 1 = 2
+====================================================================================================
+
+type: spec(g0) = ['0', '0', '1/2']  spec(ginf) = ['0', '1/4', '3/4']  orders [2, 2, 2, 2, 4]  genus(Y) = 811
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..3): [2, 2, 3, 2]
+  convention s=+1: H_j (h10,h01), j=0..3: [(0, 0), (1, 1), (1, 1), (1, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 1), (1, 1), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+  convention s=-1: H_j (h10,h01), j=0..3: [(0, 0), (1, 1), (1, 1), (1, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 1), (1, 1), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+
+type: spec(g0) = ['0', '1/4', '3/4']  spec(ginf) = ['0', '0', '1/2']  orders [4, 2, 2, 2, 2]  genus(Y) = 811
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..3): [2, 2, 3, 2]
+  convention s=+1: H_j (h10,h01), j=0..3: [(0, 0), (1, 1), (1, 1), (1, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 1), (1, 1), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+  convention s=-1: H_j (h10,h01), j=0..3: [(0, 0), (1, 1), (1, 1), (1, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 1), (1, 1), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+
+type: spec(g0) = ['0', '1/4', '3/4']  spec(ginf) = ['1/4', '1/2', '3/4']  orders [4, 2, 2, 2, 4]  genus(Y) = 1081
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..3): [2, 2, 3, 2]
+  convention s=+1: H_j (h10,h01), j=0..3: [(1, 1), (1, 0), (1, 1), (0, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 0), (1, 1), (0, 1)]   equal to H: True
+                   N(c) for theta: [2, 2, 3, 2], for theta': [2, 2, 3, 2] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..3: [(1, 1), (0, 1), (1, 1), (1, 0)]
+                   H'_j (U^sigma)          : [(1, 1), (0, 1), (1, 1), (1, 0)]   equal to H: True
+                   N(c) for theta: [2, 2, 3, 2], for theta': [2, 2, 3, 2] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+type: spec(g0) = ['0', '1/2', '1/2']  spec(ginf) = ['1/4', '1/2', '3/4']  orders [2, 2, 2, 2, 4]  genus(Y) = 811
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..3): [2, 2, 3, 2]
+  convention s=+1: H_j (h10,h01), j=0..3: [(1, 1), (1, 1), (0, 0), (1, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 1), (0, 0), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+  convention s=-1: H_j (h10,h01), j=0..3: [(1, 1), (1, 1), (0, 0), (1, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 1), (0, 0), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+
+type: spec(g0) = ['1/4', '1/2', '3/4']  spec(ginf) = ['0', '1/4', '3/4']  orders [4, 2, 2, 2, 4]  genus(Y) = 1081
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..3): [2, 2, 3, 2]
+  convention s=+1: H_j (h10,h01), j=0..3: [(1, 1), (0, 1), (1, 1), (1, 0)]
+                   H'_j (U^sigma)          : [(1, 1), (0, 1), (1, 1), (1, 0)]   equal to H: True
+                   N(c) for theta: [2, 2, 3, 2], for theta': [2, 2, 3, 2] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..3: [(1, 1), (1, 0), (1, 1), (0, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 0), (1, 1), (0, 1)]   equal to H: True
+                   N(c) for theta: [2, 2, 3, 2], for theta': [2, 2, 3, 2] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+type: spec(g0) = ['1/4', '1/2', '3/4']  spec(ginf) = ['0', '1/2', '1/2']  orders [4, 2, 2, 2, 2]  genus(Y) = 811
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..3): [2, 2, 3, 2]
+  convention s=+1: H_j (h10,h01), j=0..3: [(1, 1), (1, 1), (0, 0), (1, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 1), (0, 0), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+  convention s=-1: H_j (h10,h01), j=0..3: [(1, 1), (1, 1), (0, 0), (1, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 1), (0, 0), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 2, 2, 2], for theta': [3, 2, 2, 2] ; block dims match T: False ; rank(theta) <= 8, rank(theta') <= 8
+
+====================================================================================================
+m = 3 (tau: t -> zeta_3 t), k = 4 reflection points of Y; branch set of X: {t : t^3 in {u_1..u_4}}; symmetric family dimension k - 1 = 3
+====================================================================================================
+
+type: spec(g0) = ['0', '0', '0']  spec(ginf) = ['0', '1/3', '2/3']  orders [1, 2, 2, 2, 2, 3]  genus(Y) = 721
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(0, 0), (2, 1), (1, 2)]
+                   H'_j (U^sigma)          : [(0, 0), (2, 1), (1, 2)]   equal to H: True
+                   N(c) for theta: [4, 4, 1], for theta': [4, 4, 1] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+  convention s=-1: H_j (h10,h01), j=0..2: [(0, 0), (1, 2), (2, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 2), (2, 1)]   equal to H: True
+                   N(c) for theta: [4, 1, 4], for theta': [4, 1, 4] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+
+type: spec(g0) = ['0', '1/3', '2/3']  spec(ginf) = ['0', '0', '0']  orders [3, 2, 2, 2, 2, 1]  genus(Y) = 721
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(0, 0), (1, 2), (2, 1)]
+                   H'_j (U^sigma)          : [(0, 0), (1, 2), (2, 1)]   equal to H: True
+                   N(c) for theta: [4, 1, 4], for theta': [4, 1, 4] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+  convention s=-1: H_j (h10,h01), j=0..2: [(0, 0), (2, 1), (1, 2)]
+                   H'_j (U^sigma)          : [(0, 0), (2, 1), (1, 2)]   equal to H: True
+                   N(c) for theta: [4, 4, 1], for theta': [4, 4, 1] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+
+type: spec(g0) = ['0', '1/3', '2/3']  spec(ginf) = ['0', '1/3', '2/3']  orders [3, 2, 2, 2, 2, 3]  genus(Y) = 1441
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(1, 1), (1, 1), (1, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 1), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 3, 3], for theta': [3, 3, 3] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..2: [(1, 1), (1, 1), (1, 1)]
+                   H'_j (U^sigma)          : [(1, 1), (1, 1), (1, 1)]   equal to H: True
+                   N(c) for theta: [3, 3, 3], for theta': [3, 3, 3] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+type: spec(g0) = ['0', '1/3', '2/3']  spec(ginf) = ['1/3', '1/3', '1/3']  orders [3, 2, 2, 2, 2, 3]  genus(Y) = 1441
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(1, 2), (2, 1), (0, 0)]
+                   H'_j (U^sigma)          : [(2, 1), (0, 0), (1, 2)]   equal to H: False
+                   N(c) for theta: [4, 1, 4], for theta': [4, 1, 4] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+  convention s=-1: H_j (h10,h01), j=0..2: [(1, 2), (0, 0), (2, 1)]
+                   H'_j (U^sigma)          : [(2, 1), (1, 2), (0, 0)]   equal to H: False
+                   N(c) for theta: [4, 4, 1], for theta': [4, 4, 1] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+
+type: spec(g0) = ['0', '1/3', '2/3']  spec(ginf) = ['2/3', '2/3', '2/3']  orders [3, 2, 2, 2, 2, 3]  genus(Y) = 1441
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(2, 1), (0, 0), (1, 2)]
+                   H'_j (U^sigma)          : [(1, 2), (2, 1), (0, 0)]   equal to H: False
+                   N(c) for theta: [4, 1, 4], for theta': [4, 1, 4] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+  convention s=-1: H_j (h10,h01), j=0..2: [(2, 1), (1, 2), (0, 0)]
+                   H'_j (U^sigma)          : [(1, 2), (0, 0), (2, 1)]   equal to H: False
+                   N(c) for theta: [4, 4, 1], for theta': [4, 4, 1] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+
+type: spec(g0) = ['1/3', '1/3', '1/3']  spec(ginf) = ['0', '1/3', '2/3']  orders [3, 2, 2, 2, 2, 3]  genus(Y) = 1441
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(1, 2), (0, 0), (2, 1)]
+                   H'_j (U^sigma)          : [(2, 1), (1, 2), (0, 0)]   equal to H: False
+                   N(c) for theta: [4, 4, 1], for theta': [4, 4, 1] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+  convention s=-1: H_j (h10,h01), j=0..2: [(1, 2), (2, 1), (0, 0)]
+                   H'_j (U^sigma)          : [(2, 1), (0, 0), (1, 2)]   equal to H: False
+                   N(c) for theta: [4, 1, 4], for theta': [4, 1, 4] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+
+type: spec(g0) = ['2/3', '2/3', '2/3']  spec(ginf) = ['0', '1/3', '2/3']  orders [3, 2, 2, 2, 2, 3]  genus(Y) = 1441
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..2): [3, 3, 3]
+  convention s=+1: H_j (h10,h01), j=0..2: [(2, 1), (1, 2), (0, 0)]
+                   H'_j (U^sigma)          : [(1, 2), (0, 0), (2, 1)]   equal to H: False
+                   N(c) for theta: [4, 4, 1], for theta': [4, 4, 1] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+  convention s=-1: H_j (h10,h01), j=0..2: [(2, 1), (0, 0), (1, 2)]
+                   H'_j (U^sigma)          : [(1, 2), (2, 1), (0, 0)]   equal to H: False
+                   N(c) for theta: [4, 1, 4], for theta': [4, 1, 4] ; block dims match T: False ; rank(theta) <= 7, rank(theta') <= 7
+
+====================================================================================================
+m = 2 (tau: t -> zeta_2 t), k = 6 reflection points of Y; branch set of X: {t : t^2 in {u_1..u_6}}; symmetric family dimension k - 1 = 5
+====================================================================================================
+
+type: spec(g0) = ['0', '0', '0']  spec(ginf) = ['0', '1/2', '1/2']  orders [1, 2, 2, 2, 2, 2, 2, 2]  genus(Y) = 1621
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..1): [5, 4]
+  convention s=+1: H_j (h10,h01), j=0..1: [(1, 1), (2, 2)]
+                   H'_j (U^sigma)          : [(1, 1), (2, 2)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..1: [(1, 1), (2, 2)]
+                   H'_j (U^sigma)          : [(1, 1), (2, 2)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+type: spec(g0) = ['0', '0', '1/2']  spec(ginf) = ['0', '0', '1/2']  orders [2, 2, 2, 2, 2, 2, 2, 2]  genus(Y) = 2161
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..1): [5, 4]
+  convention s=+1: H_j (h10,h01), j=0..1: [(1, 1), (2, 2)]
+                   H'_j (U^sigma)          : [(1, 1), (2, 2)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..1: [(1, 1), (2, 2)]
+                   H'_j (U^sigma)          : [(1, 1), (2, 2)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+type: spec(g0) = ['0', '1/2', '1/2']  spec(ginf) = ['0', '1/2', '1/2']  orders [2, 2, 2, 2, 2, 2, 2, 2]  genus(Y) = 2161
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..1): [5, 4]
+  convention s=+1: H_j (h10,h01), j=0..1: [(2, 2), (1, 1)]
+                   H'_j (U^sigma)          : [(2, 2), (1, 1)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..1: [(2, 2), (1, 1)]
+                   H'_j (U^sigma)          : [(2, 2), (1, 1)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+type: spec(g0) = ['1/2', '1/2', '1/2']  spec(ginf) = ['0', '0', '1/2']  orders [2, 2, 2, 2, 2, 2, 2, 2]  genus(Y) = 2161
+  witness: 12-tuple T_{i,l} = g0^i r_l g0^-i: product = 1, generates G27, all reflections, tau-shift = conjugation by g0^{+-1}  [asserted]
+  tangent weights T_c (c = 0..1): [5, 4]
+  convention s=+1: H_j (h10,h01), j=0..1: [(2, 2), (1, 1)]
+                   H'_j (U^sigma)          : [(2, 2), (1, 1)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+  convention s=-1: H_j (h10,h01), j=0..1: [(2, 2), (1, 1)]
+                   H'_j (U^sigma)          : [(2, 2), (1, 1)]   equal to H: True
+                   N(c) for theta: [5, 4], for theta': [5, 4] ; block dims match T: True ; rank(theta) <= 9, rank(theta') <= 9
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+m=6 k=2 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['0', '1/3', '2/3'] s=+1 : theta block-compatible=False rank<=5/5 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=6 k=2 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['0', '1/3', '2/3'] s=-1 : theta block-compatible=False rank<=5/5 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=6 k=2 spec(g0)=['1/6', '1/2', '5/6'] spec(ginf)=['1/6', '1/2', '5/6'] s=+1 : theta block-compatible=False rank<=5/5 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=6 k=2 spec(g0)=['1/6', '1/2', '5/6'] spec(ginf)=['1/6', '1/2', '5/6'] s=-1 : theta block-compatible=False rank<=5/5 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '0', '1/2'] spec(ginf)=['0', '1/4', '3/4'] s=+1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '0', '1/2'] spec(ginf)=['0', '1/4', '3/4'] s=-1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '1/4', '3/4'] spec(ginf)=['0', '0', '1/2'] s=+1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '1/4', '3/4'] spec(ginf)=['0', '0', '1/2'] s=-1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '1/4', '3/4'] spec(ginf)=['1/4', '1/2', '3/4'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '1/4', '3/4'] spec(ginf)=['1/4', '1/2', '3/4'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '1/2', '1/2'] spec(ginf)=['1/4', '1/2', '3/4'] s=+1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['0', '1/2', '1/2'] spec(ginf)=['1/4', '1/2', '3/4'] s=-1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['1/4', '1/2', '3/4'] spec(ginf)=['0', '1/4', '3/4'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['1/4', '1/2', '3/4'] spec(ginf)=['0', '1/4', '3/4'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['1/4', '1/2', '3/4'] spec(ginf)=['0', '1/2', '1/2'] s=+1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=4 k=3 spec(g0)=['1/4', '1/2', '3/4'] spec(ginf)=['0', '1/2', '1/2'] s=-1 : theta block-compatible=False rank<=8/8 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '0', '0'] spec(ginf)=['0', '1/3', '2/3'] s=+1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '0', '0'] spec(ginf)=['0', '1/3', '2/3'] s=-1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['0', '0', '0'] s=+1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['0', '0', '0'] s=-1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['0', '1/3', '2/3'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['0', '1/3', '2/3'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['1/3', '1/3', '1/3'] s=+1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['1/3', '1/3', '1/3'] s=-1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['2/3', '2/3', '2/3'] s=+1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['0', '1/3', '2/3'] spec(ginf)=['2/3', '2/3', '2/3'] s=-1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['1/3', '1/3', '1/3'] spec(ginf)=['0', '1/3', '2/3'] s=+1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['1/3', '1/3', '1/3'] spec(ginf)=['0', '1/3', '2/3'] s=-1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['2/3', '2/3', '2/3'] spec(ginf)=['0', '1/3', '2/3'] s=+1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=3 k=4 spec(g0)=['2/3', '2/3', '2/3'] spec(ginf)=['0', '1/3', '2/3'] s=-1 : theta block-compatible=False rank<=7/7 ; eigen-Hodge(H)=eigen-Hodge(H')=False
+m=2 k=6 spec(g0)=['0', '0', '0'] spec(ginf)=['0', '1/2', '1/2'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['0', '0', '0'] spec(ginf)=['0', '1/2', '1/2'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['0', '0', '1/2'] spec(ginf)=['0', '0', '1/2'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['0', '0', '1/2'] spec(ginf)=['0', '0', '1/2'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['0', '1/2', '1/2'] spec(ginf)=['0', '1/2', '1/2'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['0', '1/2', '1/2'] spec(ginf)=['0', '1/2', '1/2'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['1/2', '1/2', '1/2'] spec(ginf)=['0', '0', '1/2'] s=+1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+m=2 k=6 spec(g0)=['1/2', '1/2', '1/2'] spec(ginf)=['0', '0', '1/2'] s=-1 : theta block-compatible=True rank<=9/9 ; eigen-Hodge(H)=eigen-Hodge(H')=True
+verdicts independent of the sign convention s: True [asserted]
+types where theta is provably NOT an isomorphism (period map of H not etale; (S4) fails at x): 12
+types where tau-equivariance allows theta to be an isomorphism: 7
+done

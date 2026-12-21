@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**322 (Phase AV).** COMPUTED (verified rerun): explicit symmetric points of 𝓗 with IVHS rank drops (av2); 21 777 two-node types, 6 412 excluded by certified outer pieces (av3, R5 caveat). PROVED: H1 for 24 X-types; Prop. 3′. Nothing newly VERIFIED. See [322](research/checkpoints/322-phase-av.md).
+
 **321 (Phase AU).** COMPUTED (verified rerun): AN-5 counts reproduced; infinitesimal criteria G, M vacuous on all 1 660 silent types (PROVED). PROVED, conditional: finite-index π₁(D) ⇒ D excluded (AU-3 Thm 2). Nothing newly VERIFIED. See [321](research/checkpoints/321-phase-au.md).
 
 **320 (Phase AT).** Q(i) Weil-class note v2: §4 Step 2 confirmed VALID 0.90 — working-level VERIFIED, conditional on audited unrefereed inputs. All powers (rStation 67 Thm A): R1, R2 VALID; §3.1 type-III repaired after a GAP, unconfirmed — not VERIFIED. Prop AM note v2 (editorial). Handoff: handoff/v2.zip. See [320](research/checkpoints/320-phase-at.md).
