@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**318 (Phase AR).** Q(i) arc closed at working level. Phase AS options: review standalone notes → handoff/v2; all-powers citation repairs; AN divisor case.
+
 **317 (Phase AQ).** Phase AR: blind read of §3.1+§4+errata 1–7 with rStation 66 Thm B verbatim; if VALID write the standalone note; then close the Q(i) arc (Proposition AM note or AN divisor case).
 
 **316 (Phase AP).** Phase AQ recommendation: (1) blind re-read of AP-1 §3.1/§4 with errata; (2) all-powers repairs R3/R5/R4/R6; (3) if (1) passes, standalone attributed note / handoff v2. Deprioritized: AN divisor case.

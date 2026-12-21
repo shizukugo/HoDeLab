@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**318 (Phase AR).** Open: review of the two standalone notes; all-powers R1/R2/R6 and rStation 56 §9.1, §9.4(f), §9.5; AN divisor case; B1-label discrepancy AM-2 vs AN-3 on some Q(√−15) tuples (B2 unaffected); Corollary C of Prop. AM relies on unreviewed an1-descent-obstruction-v2.md.
+
 **317 (Phase AQ).** Open: joint blind read of AP-1 §3.1 with rStation 66 Thm B and errata 6–7; all-powers citation repairs R1, R2, R6; rStation 56 §9.1 type-III volume tensors, §9.4(f), §9.5.
 
 **316 (Phase AP).** Open: second blind read of F1 resolution / errata 1–3 of the AP-1 proof; all-powers repairs R3 (rStation 56 eq. (25)), R5 (Markman discriminant convention vs Milne Prop 1.6), R4, R6; citation numbers (Landherr, Pontryagin, Schmid); Deligne Hodge III 8.2.5 checked only from memory.

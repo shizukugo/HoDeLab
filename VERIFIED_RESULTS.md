@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**318 (Phase AR).** Weil classes algebraic on every Q(i)-Weil sixfold (incl. [−7]): working-level VERIFIED (AR-1 VALID 0.8), CONDITIONAL on unrefereed rStation 66/67/40 v4 and OpenAI Gale inputs, each blind-reviewed for the parts used. Attribution rStation 66/67; ours the volume-free T5 simplification. Note: [ar3](research/notes/ar3-qi-weil-volumefree-note.md). Proposition AM standalone: [ar2](research/notes/ar2-proposition-am-standalone.md) (unreviewed write-up). See [318](research/checkpoints/318-phase-ar.md).
+
 **317 (Phase AQ).** Q(i) Weil-class (volume-free) proof: F1–F3 errata VALID on blind re-read; overall AQ-1 GAP only at §3.1 (rStation 66 Thm B outside packet; reviewed VALID in AO-1). Not yet fully verified at working level. All-powers nonsimple: R3, R4, R5 CLOSED. See [317](research/checkpoints/317-phase-aq.md).
 
 **316 (Phase AP).** Weil classes algebraic on every Q(i)-Weil sixfold (all discriminants incl. [−7]), volume-free assembly ([proof](research/notes/ap1-qi-weil-volumefree-proof.md)): blind-reviewed VALID 0.75, CONDITIONAL on unrefereed rStation 66/67/40 v4 and OpenAI Gale inputs, all of which now have independent blind reviews of the parts used (AO-1, AO-2, AP-2). Working-level verified except the F1 convention resolution (erratum 1), not yet re-reviewed. Attribution: rStation 66/67. All powers: not verified. See [316](research/checkpoints/316-phase-ap.md).

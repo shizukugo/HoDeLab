@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**318 (Phase AR).** No FALSE step found in the final re-read; the AQ-1 GAP was a packet-scope artifact (resolved by including rStation 66 Thm B verbatim).
+
 **317 (Phase AQ).** AP-3's R3 premise ("(25) unseen") was a packet artifact: eq. (25) is in rStation 56 §9 (line ~776) and its argument is CLOSED. AQ-3 conditional note not written (AQ-1 overall GAP).
 
 **316 (Phase AP).** rStation 40 v4 §2 claim "every D(R) has type (a,a)" is FALSE for ramified covers in general (unused by §8.2; true at M = 2). rStation 56 §9 mis-citations: "[16, Prop 5]" (should be rStation 3 Prop 5 = [17]) and "[13, Thm 0.2, Prop 3.8, §5.11]" (should be Moonen–Zarhin = [14]). AP-1 manuscript §3.1 "Koszul-signed alternating" wording wrong (erratum 1).
