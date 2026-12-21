@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**323 (Phase AW).** Divisor case (a) OPEN (arc closed). New: Q(√−2) descent classes (G31·μ8, W(E8)·μ8, ⟨W(F4),φ/√2⟩·μ4) untreated; their discriminant; rStation 66 at M = 6 for E3; dim ρ ≥ 14 eightfold data; Q(√−7), −11 nonsplit wholly unclaimed.
+
 **322 (Phase AV).** Divisor case (a) OPEN. Remaining handles: H2 for 24 types (8-point S4 period data); H1 for 72 r=1 types (piece monodromy irreducibility); 15 365 two-node residual types (middle-piece data); evaluation of Prop. 3′ (Gauss–Manin data of genus-4321 cover); emptiness of σ-graph atypical components (no known theorem).
 
 **321 (Phase AU).** Divisor case (a) OPEN. Irreducible obstruction: atypical algebraic Hodge-locus divisor, dense SU(3,3) monodromy, infinite-index π₁ image. Sub-problems: two-node strata (R6); (H1)/(H2) for the 96 conditional exclusions; r = 0 smoothing cross term and Gr₁→Gr₀ block; explicit point of 𝓗 for AU-3 Prop 3; codim-2 Lemma T for R1.

@@ -1,0 +1,54 @@
+== Q2: K = Q(sqrt-2), G inside G12 wr S4 ==
+G12: three unitary reflections with roots [['-1-1*s', '-1-1*s'], ['-1-1*s', '-1'], ['-1-1*s', '0']] generate a group of order 48 (exact closure) with 12 reflections; traces ['-2', '-1', '-1*s', '0', '1*s', '1', '2']
+Q2-a: generators x_k (distinct entries), moving ranks [2, 1, 2, 1, 2, 1, 1, 1, 1]; 18-entry tuple: product I, sum c_j = 24, multiplicity -16 + sum c_j = 8, Hodge numbers of the rho-multiplicity space (4, 4)
+   commutant of <x_k> in M_8(K): dimension 1 (absolutely irreducible)
+   a non-real trace (in K = Q(sqrt-2), s = sqrt-2): 6+1*s -> character field K, rho not self-conjugate
+   |<x_k>| = 127401984 (GAP over GF(11), sqrt(-2) -> 3; injective: Minkowski reduction lemma, p odd, p unramified in K, entries 11-integral)
+   dim_K V_par = 8; S skew-Hermitian, zero on coboundaries; h = sqrt(-2) S: signature (4, 4, 0), det h = 192
+   cup form invariant under sigma_1..sigma_17 (Fox-calculus pullback): True
+   caterpillar tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [2, 1, 2, 1, 1, 1, 1, 1, 1, 2, 4, 4, 4, 3, 2]; S(x, N_e y) signatures [(0, 2), (0, 1), (0, 2), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 2), (0, 4), (0, 4), (0, 4), (0, 3), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 9
+   balanced tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [2, 1, 2, 1, 1, 1, 1, 1, 1, 2, 3, 2, 4, 2, 2]; S(x, N_e y) signatures [(0, 2), (0, 1), (0, 2), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 2), (0, 3), (0, 2), (0, 4), (0, 2), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 9
+Q2-b: generators x_k (distinct entries), moving ranks [1, 1, 1, 2, 2, 2, 1, 1, 1]; 18-entry tuple: product I, sum c_j = 24, multiplicity -16 + sum c_j = 8, Hodge numbers of the rho-multiplicity space (4, 4)
+   commutant of <x_k> in M_8(K): dimension 1 (absolutely irreducible)
+   a non-real trace (in K = Q(sqrt-2), s = sqrt-2): 6+1*s -> character field K, rho not self-conjugate
+   |<x_k>| = 127401984 (GAP over GF(11), sqrt(-2) -> 3; injective: Minkowski reduction lemma, p odd, p unramified in K, entries 11-integral)
+   dim_K V_par = 8; S skew-Hermitian, zero on coboundaries; h = sqrt(-2) S: signature (4, 4, 0), det h = 288
+   cup form invariant under sigma_1..sigma_17 (Fox-calculus pullback): True
+   caterpillar tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 2, 3, 3, 2]; S(x, N_e y) signatures [(0, 1), (0, 1), (0, 1), (0, 2), (0, 2), (0, 1), (0, 1), (0, 1), (0, 1), (0, 2), (0, 2), (0, 2), (0, 3), (0, 3), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 9
+   balanced tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 3, 2, 2, 3, 2]; S(x, N_e y) signatures [(0, 1), (0, 1), (0, 1), (0, 2), (0, 2), (0, 1), (0, 1), (0, 1), (0, 1), (0, 2), (0, 3), (0, 2), (0, 2), (0, 3), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 9
+
+== Q3: K = Q(sqrt-3), G inside G(3,3,8) ==
+Q3-a: generators x_k (distinct entries), moving ranks [1, 1, 1, 1, 1, 1, 1, 1, 4]; 18-entry tuple: product I, sum c_j = 24, multiplicity -16 + sum c_j = 8, Hodge numbers of the rho-multiplicity space (4, 4)
+   commutant of <x_k> in M_8(K): dimension 1 (absolutely irreducible)
+   a non-real trace (in K = Q(sqrt-3), s = sqrt-3): 9/2+1/2*s -> character field K, rho not self-conjugate
+   |<x_k>| = 88179840 (GAP over GF(7), sqrt(-3) -> 2; injective: Minkowski reduction lemma, p odd, p unramified in K, entries 7-integral)
+   dim_K V_par = 8; S skew-Hermitian, zero on coboundaries; h = sqrt(-3) S: signature (4, 4, 0), det h = 81
+   cup form invariant under sigma_1..sigma_17 (Fox-calculus pullback): True
+   caterpillar tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [1, 1, 1, 1, 1, 1, 1, 1, 4, 2, 3, 3, 3, 4, 4]; S(x, N_e y) signatures [(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 4), (0, 2), (0, 3), (0, 3), (0, 3), (0, 4), (0, 4)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 10
+   balanced tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [1, 1, 1, 1, 1, 1, 1, 1, 4, 2, 2, 2, 3, 2, 4]; S(x, N_e y) signatures [(0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 4), (0, 2), (0, 2), (0, 2), (0, 3), (0, 2), (0, 4)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 10
+Q3-b: generators x_k (distinct entries), moving ranks [2, 1, 2, 1, 1, 1, 2, 1, 1]; 18-entry tuple: product I, sum c_j = 24, multiplicity -16 + sum c_j = 8, Hodge numbers of the rho-multiplicity space (4, 4)
+   commutant of <x_k> in M_8(K): dimension 1 (absolutely irreducible)
+   a non-real trace (in K = Q(sqrt-3), s = sqrt-3): 3/2-1/2*s -> character field K, rho not self-conjugate
+   |<x_k>| = 88179840 (GAP over GF(7), sqrt(-3) -> 2; injective: Minkowski reduction lemma, p odd, p unramified in K, entries 7-integral)
+   dim_K V_par = 8; S skew-Hermitian, zero on coboundaries; h = sqrt(-3) S: signature (4, 4, 0), det h = 81
+   cup form invariant under sigma_1..sigma_17 (Fox-calculus pullback): True
+   caterpillar tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [2, 1, 2, 1, 1, 1, 2, 1, 1, 3, 4, 4, 4, 4, 2]; S(x, N_e y) signatures [(0, 2), (0, 1), (0, 2), (0, 1), (0, 1), (0, 1), (0, 2), (0, 1), (0, 1), (0, 3), (0, 4), (0, 4), (0, 4), (0, 4), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 12
+   balanced tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [2, 1, 2, 1, 1, 1, 2, 1, 1, 3, 3, 2, 4, 4, 2]; S(x, N_e y) signatures [(0, 2), (0, 1), (0, 2), (0, 1), (0, 1), (0, 1), (0, 2), (0, 1), (0, 1), (0, 3), (0, 3), (0, 2), (0, 4), (0, 4), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 12
+
+== E3: K = Q(sqrt-3), G = <W(E8), zeta_3 I>; tuple (g, g^-1, r1, r1, ..., r8, r8) ==
+g = zeta_3 w, w = product of the Coxeter elements of four orthogonal A2 subsystems of E8: g^3 = 1, rank(g - 1) = 4; local exponent sums (sum a, sum 1-a): g ('8/3', '4/3') , g^-1 ('4/3', '8/3') ; inertia orders 3 and 2, lcm M = 6 (divides 12)
+E3: generators x_k (distinct entries), moving ranks [4, 1, 1, 1, 1, 1, 1, 1, 1]; 18-entry tuple: product I, sum c_j = 24, multiplicity -16 + sum c_j = 8, Hodge numbers of the rho-multiplicity space (4, 4)
+   commutant of <x_k> in M_8(K): dimension 1 (absolutely irreducible)
+   a non-real trace (in K = Q(sqrt-3), s = sqrt-3): 2-2*s -> character field K, rho not self-conjugate
+   |<x_k>| = 2090188800 (GAP over GF(7), sqrt(-3) -> 2; injective: Minkowski reduction lemma, p odd, p unramified in K, entries 7-integral)
+   dim_K V_par = 8; S skew-Hermitian, zero on coboundaries; h = sqrt(-3) S: signature (4, 4, 0), det h = 324
+   cup form invariant under sigma_1..sigma_17 (Fox-calculus pullback): True
+   caterpillar tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [4, 1, 1, 1, 1, 1, 1, 1, 1, 4, 4, 4, 4, 3, 2]; S(x, N_e y) signatures [(0, 4), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 4), (0, 4), (0, 4), (0, 4), (0, 3), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 15
+   balanced tree: 16 pants with parabolic H^1 = 0; N_e^2 = 0, N_e N_f = 0, I = sum im N_e of K-dim 4 killed by all N_e; rk N_e = [4, 1, 1, 1, 1, 1, 1, 1, 1, 4, 2, 2, 4, 3, 2]; S(x, N_e y) signatures [(0, 4), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 4), (0, 2), (0, 2), (0, 4), (0, 3), (0, 2)], sum (0, 4, 4); dim_K span{N_e} = dim_Q span{N_e} = 15
+E3: |G| = 3 |W(E8)| = 2090188800: G = W(E8) x mu_3 (W(E8) contains -I, so G contains mu_6)
+
+|G(3,3,8)| = 3^7 * 8! = 88179840 ; orders of the generated groups: {'Q3-a': 88179840, 'Q3-b': 88179840}
+spans of the fifteen logarithms: {'Q2-a': {'caterpillar': 9, 'balanced': 9}, 'Q2-b': {'caterpillar': 9, 'balanced': 9}, 'Q3-a': {'caterpillar': 10, 'balanced': 10}, 'Q3-b': {'caterpillar': 12, 'balanced': 12}, 'E3': {'caterpillar': 15, 'balanced': 15}}
+Fermat sextic curve: 20 characters (a,b,c), 10 holomorphic (genus 10); conductors [3, 6], i.e. CM field Q(zeta_3) = Q(sqrt-3) for every character: J(F_6) ~ E_{sqrt-3}^10
+
+ALL ASSERTIONS PASSED

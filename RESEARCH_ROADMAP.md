@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**323 (Phase AW).** Phase AX: rStation 115 descent classes over Q(√−2) — components, B2/B1 certificates, discriminant; secondary: review rStation 66 at M = 6 (E3).
+
 **322 (Phase AV).** NO-GO; close the divisor arc as OPEN and pivot.
 
 **321 (Phase AU).** NO-GO for closing the divisor case with boundary/infinitesimal methods; record as OPEN with precise obstruction; pivot recommended (publication of Q(i)/AM notes or other fields).

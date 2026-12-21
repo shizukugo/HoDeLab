@@ -1,0 +1,148 @@
+AW-2 exact cover-family search (bounded)
+base tables scanned: 84 ; twists C_k, k in [1, 2, 3, 4, 6, 8, 12] ; wreath C_k wr S_r: [(3, 2), (3, 3), (3, 4), (3, 5), (3, 6), (4, 2), (4, 3), (4, 4), (4, 5), (4, 6), (6, 2), (6, 3), (6, 4)] ; deg rho <= 40
+missing from CTblLib: []
+(char, twist) pairs with Q(chi) imaginary quadratic (descent-free): 11252
+fields occurring (K: #(table, deg) pairs; min deg):
+  Q(i): 373; min d = 1
+  Q(sqrt-2): 4; min d = 10
+  Q(sqrt-3): 411; min d = 1
+  Q(sqrt-7): 19; min d = 3
+  Q(sqrt-11): 6; min d = 5
+  Q(sqrt-15): 4; min d = 21
+  Q(sqrt-19): 3; min d = 9
+
+PROVED counting bounds (c >= 1 per effective point):
+  P^1 base: sum c = 2d + 2n, so N <= 2d + 2n (all), N <= d + n (nonreflection, c >= 2).
+  elliptic base: sum c = 2n, N <= 2n, moduli 1 + N <= 2n + 1; genus g0 >= 2: sum c = 2n - (2g0-2)d.
+  n=3: hypersurface (N-3 >= 8) needs d >= 3 (any classes), d >= 8 (nonreflection); elliptic moduli <= 7 < 8
+  n=4: hypersurface (N-3 >= 15) needs d >= 5 (any classes), d >= 14 (nonreflection); elliptic moduli <= 9 < 15
+
+DP runs: 863 ; duplicate (table, char-data) skipped: 8863 ; rows with a p = q solution: 687
+
+FIELD TABLE: best DP row per (n, K, variant) over all searched groups (excess = moduli - period dim)
+n|K|variant|table|chi|d|C_k,a|maxN|moduli|period|excess|M|M|8 or M|12|prod-one count|witness (ord,c)xmult
+3|Q(i)|all|C4wrS6|2|6|1,0|18|15|9|6|4|True|184288333056|(4,1)x18
+3|Q(i)|invol|C4wrS6|2|6|1,0|18|15|9|6|2|True|3186633670656|(2,1)x18
+3|Q(i)|nonrefl|C4wrS5|147|10|1,0|13|10|9|1|4|True|0|(2,2)x1 (4,2)x12
+3|Q(sqrt-3)|all|6_1.U4(3).2_2|122|6|1,0|18|15|9|6|2|True|3458716905102239591512022434176|(2,1)x18
+3|Q(sqrt-3)|invol|6_1.U4(3).2_2|122|6|1,0|18|15|9|6|2|True|3458716905102239591512022434176|(2,1)x18
+3|Q(sqrt-3)|nonrefl|C3wrS5|25|15|1,0|12|9|9|0|3|True|3640045|(3,3)x12
+3|Q(sqrt-7)|all|L2(7)|2|3|2,1|12|9|9|0|2|True|43789136707953|(2,1)x12
+3|Q(sqrt-7)|invol|L2(7)|2|3|2,1|12|9|9|0|2|True|43789136707953|(2,1)x12
+4|Q(i)|all|C4wrS6|2|6|1,0|20|17|16|1|4|True|5635043394816|(4,1)x20
+4|Q(i)|invol|C4wrS6|2|6|1,0|20|17|16|1|2|True|114461110173696|(2,1)x20
+4|Q(sqrt-3)|all|6_1.U4(3).2_2|122|6|1,0|20|17|16|1|2|True|53156881418005688696848731710595456|(2,1)x20
+4|Q(sqrt-3)|invol|6_1.U4(3).2_2|122|6|1,0|20|17|16|1|2|True|53156881418005688696848731710595456|(2,1)x20
+3|Q(sqrt-2)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-2)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-2)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-7)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-11)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-11)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-11)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-15)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-15)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-15)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-19)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-19)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+3|Q(sqrt-19)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(i)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-2)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-2)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-2)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-3)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-7)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-7)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-7)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-11)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-11)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-11)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-15)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-15)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-15)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-19)|all|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-19)|nonrefl|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+4|Q(sqrt-19)|invol|NO p = q SOLUTION in any searched (table, chi, C_k) (or pruned: N <= C/min c too small)
+
+SUMMARY: hypersurface-or-better (excess >= -1) with product-one count > 0 and central generation;
+one line per (n, K, variant, table, d, C_k); top 6 per (n, K, variant) by excess, then count of the rest
+n|K|variant|table|d|C_k|maxN|moduli|period|excess|M|M|8 or M|12|witness (ord,c)xmult
+3|Q(i)|all|C4wrS6|6|1|18|15|9|6|4|True|(4,1)x18
+3|Q(i)|all|C4wrS6|6|2|18|15|9|6|4|True|(4,1)x18
+3|Q(i)|all|C4wrS6|6|4|18|15|9|6|4|True|(4,1)x18
+3|Q(i)|all|2.O8+(2).2|8|4|16|13|9|4|4|True|(2,1)x14 (4,4)x2
+3|Q(i)|all|C4wrS5|5|1|16|13|9|4|4|True|(4,1)x16
+3|Q(i)|all|C4wrS5|5|2|16|13|9|4|4|True|(4,1)x16
+  ... 23 further (table, d, C_k) lines for (3, 'Q(i)', 'all')
+3|Q(i)|invol|C4wrS6|6|1|18|15|9|6|2|True|(2,1)x18
+3|Q(i)|invol|C4wrS6|6|2|18|15|9|6|2|True|(2,1)x18
+3|Q(i)|invol|C4wrS5|5|1|16|13|9|4|2|True|(2,1)x16
+3|Q(i)|invol|C4wrS5|5|2|16|13|9|4|2|True|(2,1)x16
+3|Q(i)|invol|C4wrS6|5|1|16|13|9|4|2|True|(2,1)x16
+3|Q(i)|invol|C4wrS6|5|2|16|13|9|4|2|True|(2,1)x16
+  ... 10 further (table, d, C_k) lines for (3, 'Q(i)', 'invol')
+3|Q(i)|nonrefl|C4wrS5|15|1|12|9|9|0|4|True|(4,3)x12
+3|Q(i)|nonrefl|C4wrS5|15|2|12|9|9|0|4|True|(4,3)x12
+3|Q(i)|nonrefl|C4wrS5|15|4|12|9|9|0|4|True|(4,3)x12
+3|Q(sqrt-3)|all|6_1.U4(3).2_2|6|1|18|15|9|6|2|True|(2,1)x18
+3|Q(sqrt-3)|all|6_1.U4(3).2_2|6|2|18|15|9|6|2|True|(2,1)x18
+3|Q(sqrt-3)|all|6_1.U4(3).2_2|6|3|18|15|9|6|6|True|(2,1)x16 (6,1)x2
+3|Q(sqrt-3)|all|6_1.U4(3).2_2|6|6|18|15|9|6|6|True|(2,1)x16 (6,1)x2
+3|Q(sqrt-3)|all|C3wrS6|6|1|18|15|9|6|3|True|(3,1)x18
+3|Q(sqrt-3)|all|C3wrS6|6|2|18|15|9|6|6|True|(2,1)x2 (3,1)x16
+  ... 57 further (table, d, C_k) lines for (3, 'Q(sqrt-3)', 'all')
+3|Q(sqrt-3)|invol|6_1.U4(3).2_2|6|1|18|15|9|6|2|True|(2,1)x18
+3|Q(sqrt-3)|invol|6_1.U4(3).2_2|6|2|18|15|9|6|2|True|(2,1)x18
+3|Q(sqrt-3)|invol|C3wrS6|6|1|18|15|9|6|2|True|(2,1)x18
+3|Q(sqrt-3)|invol|C3wrS6|6|2|18|15|9|6|2|True|(2,1)x18
+3|Q(sqrt-3)|invol|2.U4(2)|5|2|16|13|9|4|2|True|(2,1)x16
+3|Q(sqrt-3)|invol|C3wrS5|5|1|16|13|9|4|2|True|(2,1)x16
+  ... 18 further (table, d, C_k) lines for (3, 'Q(sqrt-3)', 'invol')
+3|Q(sqrt-3)|nonrefl|C3wrS5|15|1|12|9|9|0|3|True|(3,3)x12
+3|Q(sqrt-3)|nonrefl|C3wrS5|15|3|12|9|9|0|3|True|(3,3)x12
+3|Q(sqrt-7)|all|2.L2(7)|3|2|12|9|9|0|4|True|(4,1)x12
+3|Q(sqrt-7)|all|L2(7)|3|2|12|9|9|0|2|True|(2,1)x12
+3|Q(sqrt-7)|invol|L2(7)|3|2|12|9|9|0|2|True|(2,1)x12
+4|Q(i)|all|C4wrS6|6|1|20|17|16|1|4|True|(4,1)x20
+4|Q(i)|all|C4wrS6|6|2|20|17|16|1|4|True|(4,1)x20
+4|Q(i)|all|C4wrS6|6|4|20|17|16|1|4|True|(4,1)x20
+4|Q(i)|all|2.O8+(2).2|8|4|18|15|16|-1|4|True|(2,1)x16 (4,4)x2
+4|Q(i)|all|C4wrS5|5|1|18|15|16|-1|4|True|(4,1)x18
+4|Q(i)|all|C4wrS5|5|2|18|15|16|-1|4|True|(4,1)x18
+  ... 3 further (table, d, C_k) lines for (4, 'Q(i)', 'all')
+4|Q(i)|invol|C4wrS6|6|1|20|17|16|1|2|True|(2,1)x20
+4|Q(i)|invol|C4wrS6|6|2|20|17|16|1|2|True|(2,1)x20
+4|Q(i)|invol|C4wrS5|5|1|18|15|16|-1|2|True|(2,1)x18
+4|Q(i)|invol|C4wrS5|5|2|18|15|16|-1|2|True|(2,1)x18
+4|Q(i)|invol|C4wrS6|5|1|18|15|16|-1|2|True|(2,1)x18
+4|Q(i)|invol|C4wrS6|5|2|18|15|16|-1|2|True|(2,1)x18
+4|Q(sqrt-3)|all|6_1.U4(3).2_2|6|1|20|17|16|1|2|True|(2,1)x20
+4|Q(sqrt-3)|all|6_1.U4(3).2_2|6|2|20|17|16|1|2|True|(2,1)x20
+4|Q(sqrt-3)|all|6_1.U4(3).2_2|6|3|20|17|16|1|6|True|(2,1)x18 (6,1)x2
+4|Q(sqrt-3)|all|6_1.U4(3).2_2|6|6|20|17|16|1|6|True|(2,1)x18 (6,1)x2
+4|Q(sqrt-3)|all|C3wrS6|6|1|20|17|16|1|3|True|(3,1)x20
+4|Q(sqrt-3)|all|C3wrS6|6|2|20|17|16|1|6|True|(2,1)x2 (3,1)x18
+  ... 12 further (table, d, C_k) lines for (4, 'Q(sqrt-3)', 'all')
+4|Q(sqrt-3)|invol|6_1.U4(3).2_2|6|1|20|17|16|1|2|True|(2,1)x20
+4|Q(sqrt-3)|invol|6_1.U4(3).2_2|6|2|20|17|16|1|2|True|(2,1)x20
+4|Q(sqrt-3)|invol|C3wrS6|6|1|20|17|16|1|2|True|(2,1)x20
+4|Q(sqrt-3)|invol|C3wrS6|6|2|20|17|16|1|2|True|(2,1)x20
+4|Q(sqrt-3)|invol|2.U4(2)|5|2|18|15|16|-1|2|True|(2,1)x18
+4|Q(sqrt-3)|invol|C3wrS5|5|1|18|15|16|-1|2|True|(2,1)x18
+  ... 4 further (table, d, C_k) lines for (4, 'Q(sqrt-3)', 'invol')
+
+census of SUMMARY lines (n, K, variant): count
+  (3, 'Q(i)', 'all') 29
+  (3, 'Q(i)', 'invol') 16
+  (3, 'Q(i)', 'nonrefl') 3
+  (3, 'Q(sqrt-3)', 'all') 63
+  (3, 'Q(sqrt-3)', 'invol') 24
+  (3, 'Q(sqrt-3)', 'nonrefl') 2
+  (3, 'Q(sqrt-7)', 'all') 2
+  (3, 'Q(sqrt-7)', 'invol') 1
+  (4, 'Q(i)', 'all') 9
+  (4, 'Q(i)', 'invol') 6
+  (4, 'Q(sqrt-3)', 'all') 18
+  (4, 'Q(sqrt-3)', 'invol') 10
+ALL ASSERTIONS PASSED
+sha256(self) a7137b54c3962511417ce6dba758d5b40ec5ff6f62b5e2f751584da7c0943bf3

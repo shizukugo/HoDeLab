@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**323 (Phase AW).** COMPUTED (verified reruns): AW-2 bounded descent-free cover search (no new field); AW-3 E3 datum W(E8)×μ3 over Q(√−3) with period rank 15. PROVED (unreviewed): elliptic-base dimension bound; eightfold cover-datum structure theorem (modulo unfetched classification). Nothing newly VERIFIED. See [323](research/checkpoints/323-phase-aw.md).
+
 **322 (Phase AV).** COMPUTED (verified rerun): explicit symmetric points of 𝓗 with IVHS rank drops (av2); 21 777 two-node types, 6 412 excluded by certified outer pieces (av3, R5 caveat). PROVED: H1 for 24 X-types; Prop. 3′. Nothing newly VERIFIED. See [322](research/checkpoints/322-phase-av.md).
 
 **321 (Phase AU).** COMPUTED (verified rerun): AN-5 counts reproduced; infinitesimal criteria G, M vacuous on all 1 660 silent types (PROVED). PROVED, conditional: finite-index π₁(D) ⇒ D excluded (AU-3 Thm 2). Nothing newly VERIFIED. See [321](research/checkpoints/321-phase-au.md).
