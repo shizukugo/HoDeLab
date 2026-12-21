@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**321 (Phase AU).** NO-GO for closing the divisor case with boundary/infinitesimal methods; record as OPEN with precise obstruction; pivot recommended (publication of Q(i)/AM notes or other fields).
+
 **320 (Phase AT).** handoff/v2 delivered. Next: short confirmation of at3 §3.1 + AM note v2; or AN divisor case.
 
 **319 (Phase AS).** Phase AT: v2 of both standalone notes + all-powers note, short confirming reads, citation checks, handoff/v2/ + zip (checklist in research/notes/as-synthesis.md).

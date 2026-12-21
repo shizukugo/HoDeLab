@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**321 (Phase AU).** COMPUTED (verified rerun): AN-5 counts reproduced; infinitesimal criteria G, M vacuous on all 1 660 silent types (PROVED). PROVED, conditional: finite-index π₁(D) ⇒ D excluded (AU-3 Thm 2). Nothing newly VERIFIED. See [321](research/checkpoints/321-phase-au.md).
+
 **320 (Phase AT).** Q(i) Weil-class note v2: §4 Step 2 confirmed VALID 0.90 — working-level VERIFIED, conditional on audited unrefereed inputs. All powers (rStation 67 Thm A): R1, R2 VALID; §3.1 type-III repaired after a GAP, unconfirmed — not VERIFIED. Prop AM note v2 (editorial). Handoff: handoff/v2.zip. See [320](research/checkpoints/320-phase-at.md).
 
 **319 (Phase AS).** All powers of Q(i)-Weil sixfolds (rStation 67 Thm A): nonsimple part at working level after [repairs](research/notes/as1-allpowers-repairs.md) errata 1–3 (unreviewed), CONDITIONAL on unrefereed rStation 3/56/67; not yet VERIFIED. Standalone notes blind-reviewed: Prop. AM note VALID 0.83; Q(i) note VALID with repairable gaps 0.70. See [319](research/checkpoints/319-phase-as.md).

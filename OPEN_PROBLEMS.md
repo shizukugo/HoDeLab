@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**321 (Phase AU).** Divisor case (a) OPEN. Irreducible obstruction: atypical algebraic Hodge-locus divisor, dense SU(3,3) monodromy, infinite-index π₁ image. Sub-problems: two-node strata (R6); (H1)/(H2) for the 96 conditional exclusions; r = 0 smoothing cross term and Gr₁→Gr₀ block; explicit point of 𝓗 for AU-3 Prop 3; codim-2 Lemma T for R1.
+
 **320 (Phase AT).** Open: confirmation of the repaired type-III paragraph (at3 §3.1) and its item-level citation; re-review of Prop AM note v2; rStation 3 Step 1 Galois case analysis; Scharlau/Birkenhake–Lange item numbers; AN divisor case.
 
 **319 (Phase AS).** Open: confirming read of all-powers errata 1–3 (R2 group S(A); §9.1 type-III via Lefschetz group + Markman Cor 1.6.1); R2 different-normal-closure case; AS-3 F1 (f_k(v) ∈ im j^*, action convention); citation numbers (Schmid, Scharlau, Birkenhake–Lange, Markman Lemma 3.1.3).

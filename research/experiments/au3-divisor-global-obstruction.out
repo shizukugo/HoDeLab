@@ -1,0 +1,5 @@
+Lemma T witnesses verified on 219 normalized diagonal B
+random rational B: V not triple-closed in 200 of 200 samples
+dim H1par = 6, (h10,h01) = (3,3), dim I_{3,3} = 9 = dim Hurwitz = h^{-1,1}(Hom(U,U^s))
+genus of Galois cover C: 4321
+ALL ASSERTIONS PASSED

@@ -1,0 +1,79 @@
+fine boundary types: 2733 ; verdict counts: {'INCOMPATIBLE': 20, 'ONE-ACTIVE': 898, 'SILENT': 1660, 'TWO-ACTIVE': 155}
+SILENT types by r: {0: 444, 1: 643, 2: 454, 3: 119}
+asserted: identical to AN-5 (2733 fine types, 1660 SILENT, r-distribution {0: 444, 1: 643, 2: 454, 3: 119})
+
+====================================================================================================
+G. Criterion G (graded log-IVHS): explicit witness on every silent type
+====================================================================================================
+Witness codes per piece: S = sigma-symmetric group (V(U) = V(U^s) as VHS over the whole piece space; constituentwise
+  Hodge numbers equal), Z = H^1_par = 0, D = definite (theta = 0 on both sides; equal total Hodge numbers),
+  R = rigid (no tangent direction; equal total Hodge numbers). Gr_0, Gr_2: rank N = r on both sides.
+silent types with a criterion-G witness: 1660 of 1660 ; witness patterns (unordered pieces): {'SS': 1198, 'SZ': 446, 'ZZ': 16}
+=> criterion G rules out 0 of 1660 silent types (asserted: every type has a witness).
+
+====================================================================================================
+M. Criterion M (semisimple local monodromy around S): orders of the node class on silent types
+====================================================================================================
+order of g_I on silent types: {1: 604, 2: 982, 3: 28, 4: 42, 6: 4} ; spectrum of g_I sigma-stable (U vs U^s): {True: 1660}
+Contact order e divisible by lcm of these orders makes T^e unipotent on both sides: criterion M rules out 0 types.
+
+====================================================================================================
+X. Criterion X (gluing datum on K = Gr_2, r >= 1): exact matching test for every Nielsen split pair
+====================================================================================================
+distinct exact gluing keys (J_A, g, J_B, constrained constituents, r) over silent types with r >= 1: 662937
+  of which with no constrained constituent (trivially matched): 22557
+GLUECHECK elements identical to export: true ; traces of M = chi_U and of MS = GaloisCyc(M,17) = chi_U^sigma: true ; MS is a representation: true
+gluing keys by outcome: {'Phi-never-invertible': 3600, 'matched': 449340, 'no-solution': 187440, 'unconstrained': 22557}
+gluing keys by (r, outcome): {(1, 'Phi-never-invertible'): 2520, (1, 'matched'): 241110, (1, 'no-solution'): 157680, (2, 'Phi-never-invertible'): 1080, (2, 'matched'): 208230, (2, 'no-solution'): 29760, (3, 'unconstrained'): 22557}
+
+Table X1. Silent fine types by (r, k) and criterion-X outcome (CONDITIONAL on (H1), (H2) of the note):
+  r    k                 r=0 (no Gr_2)      X-matched (all pairs)                    X-mixed   X-obstructed (all pairs)   total
+  0    2                             5                          0                          0                          0   5
+  0    3                            46                          0                          0                          0   46
+  0    4                            36                          0                          0                          0   36
+  0    5                           124                          0                          0                          0   124
+  0    6                            22                          0                          0                          0   22
+  0    7                           124                          0                          0                          0   124
+  0    8                            36                          0                          0                          0   36
+  0    9                            46                          0                          0                          0   46
+  0    10                            5                          0                          0                          0   5
+  1    2                             0                          1                          0                          6   7
+  1    3                             0                          8                         12                         12   32
+  1    4                             0                        123                         18                          5   146
+  1    5                             0                         63                          8                         12   83
+  1    6                             0                         74                         31                          2   107
+  1    7                             0                         63                          8                         12   83
+  1    8                             0                        123                         18                          5   146
+  1    9                             0                          8                         12                         12   32
+  1    10                            0                          1                          0                          6   7
+  2    4                             0                         39                         15                         12   66
+  2    5                             0                         88                          0                          0   88
+  2    6                             0                        146                          0                          0   146
+  2    7                             0                         88                          0                          0   88
+  2    8                             0                         39                         15                         12   66
+  3    6                             0                        119                          0                          0   119
+totals: {'r=0 (no Gr_2)': 444, 'X-matched (all pairs)': 983, 'X-mixed': 137, 'X-obstructed (all pairs)': 96}
+asserted: outcome counts for k and 12-k coincide
+
+Examples (first 12 X-obstructed fine types): k | g-class | A group, B group | r | #pairs | outcome reasons
+  k=2 g=c0 A=C2(#14) B=C2xD8(#4) r=1 pairs=1440 reasons={'no-solution': 1440}
+  k=2 g=c0 A=C2(#14) B=C2xD8(#4) r=1 pairs=1440 reasons={'no-solution': 1440}
+  k=2 g=c0 A=C2(#14) B=C2xS4(#5) r=1 pairs=540 reasons={'no-solution': 540}
+  k=2 g=c0 A=C2(#14) B=C2xS4(#6) r=1 pairs=540 reasons={'no-solution': 540}
+  k=2 g=c0 A=C2(#14) B=S4(#9) r=1 pairs=540 reasons={'no-solution': 540}
+  k=2 g=c0 A=C2(#14) B=S4(#11) r=1 pairs=540 reasons={'no-solution': 540}
+  k=3 g=c7 A=C2xC2(#10) B=C2xS4(#6) r=1 pairs=180 reasons={'no-solution': 180}
+  k=3 g=c7 A=C2xC2(#10) B=S4(#9) r=1 pairs=180 reasons={'no-solution': 180}
+  k=3 g=c7 A=C2xC2(#13) B=C2xS4(#5) r=1 pairs=180 reasons={'no-solution': 180}
+  k=3 g=c7 A=C2xC2(#13) B=S4(#11) r=1 pairs=180 reasons={'no-solution': 180}
+  k=3 g=c7 A=D10(#15) B=C2xS4(#5) r=1 pairs=540 reasons={'no-solution': 540}
+  k=3 g=c7 A=D10(#15) B=C2xS4(#6) r=1 pairs=540 reasons={'no-solution': 540}
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+silent fine types: 1660 ; by r: {0: 444, 1: 643, 2: 454, 3: 119}
+criterion G (graded log-IVHS, every tangent hyperplane containing T_pS): ruled out 0 (PROVED witness on all 1660)
+criterion M (normal weights / semisimple local monodromy): ruled out 0 (vacuous for suitable contact order)
+criterion X (gluing datum on Gr_2; CONDITIONAL on H1 + H2): {'r=0 (no Gr_2)': 444, 'X-matched (all pairs)': 983, 'X-mixed': 137, 'X-obstructed (all pairs)': 96}
+by r: {0: {'r=0 (no Gr_2)': 444}, 1: {'X-matched (all pairs)': 464, 'X-mixed': 107, 'X-obstructed (all pairs)': 72}, 2: {'X-matched (all pairs)': 400, 'X-mixed': 30, 'X-obstructed (all pairs)': 24}, 3: {'X-matched (all pairs)': 119}}

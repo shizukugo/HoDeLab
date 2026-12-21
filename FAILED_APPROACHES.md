@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**321 (Phase AU).** Graded log-IVHS / Kodaira–Spencer rank test and normal-weight test on silent boundary types: PROVED vacuous (0 of 1 660). Braid group of 𝓗, rigidity, Hodge-locus codimension count, strong approximation, Galois conjugation: do not exclude a divisor (AU-3). AN-5 residual list was incomplete (two-node strata).
+
 **320 (Phase AT).** First version of the at3 §3.1 type-III repair mixed groups (subgroup of L vs Hg) and over-applied Markman Cor 1.6.1 to powers (AT-2); rewritten.
 
 **319 (Phase AS).** Our R2 repair Step 2 initially used the wrong group (SU(φ) instead of S(A)=U_{L_B}×U_{L_C}); corrected by erratum 2. rStation 56 §9.1 type-III all-powers step was only sketched (van Geemen–Verra citation not sufficient as written).
