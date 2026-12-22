@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**325 (Phase AY).** (e)(II) W(E8)·μ8, both configurations: component count (blocks with x elliptic and not quasi-Coxeter; 185 / 260 undecided triple classes over one anchor pair; reaching the anchor from every component). Review of AY-3's (e)(I)/(e)(III) argument. Exact counts for six (d) configurations (bounds 5; 2, 3, 3; 2, 6). N′ = 12 divisor cases (d)(I), (e)(I). Question 4: (C1) (Mackey condition) for the unknown (G, H) and existence of a 5-ramified cover producing [5].
+
 **324 (Phase AX).** Q(√−2) descent: (e) W(E8)·μ8 component counts (all 11 configurations); exact (d) counts (upper bounds only); N′ = 12 divisor cases (d)(I), (e)(I); q = 5: lattice conditions (C1)–(C2) and covers B′ → B with 5 ∣ e carrying (d)/(e) data — the only way left for this route to reach a nonsplit class ([5], [13], …); reviews of ax1 Theorem F / fibre method and ax2 Lemma 2–Theorem 6.
 
 **323 (Phase AW).** Divisor case (a) OPEN (arc closed). New: Q(√−2) descent classes (G31·μ8, W(E8)·μ8, ⟨W(F4),φ/√2⟩·μ4) untreated; their discriminant; rStation 66 at M = 6 for E3; dim ρ ≥ 14 eightfold data; Q(√−7), −11 nonsplit wholly unclaimed.

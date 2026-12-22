@@ -1,0 +1,210 @@
+AY-2 independent reimplementation for the AX-2 note (packet 2); exact arithmetic; seeded
+
+== Part 0. Proposition 1 (restriction Q^x/N(K^x) -> F+^x/N(F^x))
+res(q) for q in {-1} and the 78 primes < 400: trivial exactly for q > 0, q != 7 mod 8: True
+  for q = 7 mod 8 the symbol -1 sits exactly at the two places above q; for -1 at iota1, iota2; explicit y with y*conj(y) = q exhibited for every trivial q
+  table (q < 120): -1:iota1,iota2; 2:1; 3:1; 5:1; 7:p7[sqrt2=3],p7[sqrt2=4]; 11:1; 13:1; 17:1; 19:1; 23:p23[sqrt2=5],p23[sqrt2=18]; 29:1; 31:p31[sqrt2=8],p31[sqrt2=23]; 37:1; 41:1; 43:1; 47:p47[sqrt2=7],p47[sqrt2=40]; 53:1; 59:1; 61:1; 67:1; 71:p71[sqrt2=12],p71[sqrt2=59]; 73:1; 79:p79[sqrt2=9],p79[sqrt2=70]; 83:1; 89:1; 97:1; 101:1; 103:p103[sqrt2=38],p103[sqrt2=65]; 107:1; 109:1; 113:1
+Prop 1 (1)<=>(2)<=>[res trivial] on all 1824 squarefree x <= 3000: True
+  delta = 5: S_K = [2, 5], res trivial = True
+  delta = 13: S_K = [2, 13], res trivial = True
+  delta = 7: S_K = [2, 7], res trivial = False
+  delta = 23: S_K = [2, 23], res trivial = False
+  delta = 35: S_K = [5, 7], res trivial = False
+  delta = 65: S_K = [5, 13], res trivial = True
+  delta = 455: S_K = [2, 5, 7, 13], res trivial = False
+  delta = 161: S_K = [7, 23], res trivial = False
+Prop 1 (3): 600 random x in F+: product formula holds (dyadic symbol by norm compatibility); 87 sigma-invariant symbol vectors, each equal to that of res(y), y = +-prod{p = 7 mod 8}: True
+
+== Part 1. Validation of the cup-form formula (independent derivation, review section 4)
+permutation local system, degree 2, 6 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 4, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+permutation local system, degree 2, 8 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 6, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+permutation local system, degree 5, 5 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 12, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+permutation local system, degree 4, 5 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 6, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+permutation local system, degree 5, 5 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 6, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+permutation local system, degree 4, 6 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 6, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+permutation local system, degree 5, 6 branch points: H^1_par(Z^n) = H^1(curve, Z) of rank 10, Gram determinant of the cup form on a Z-basis = 1 (unimodular)
+rank-one systems zeta8^k_i (60 seeded random tuples, N = 3..7): signature of iS at iota1 = (h(1), h(7)), at iota2 = (h(5), h(3)), h(t) = -1 + sum <t k_i/8> (Chevalley-Weil): True in all cases
+
+== Part 2. Groups, conjugacy classes, Table-1 slots
+E8: 240 roots, 120 reflections, Cartan matrix det = 1 (Bourbaki labels)
+|G31| = 46080, |G31.mu8| = 92160 (118 classes); |W(F4)| = 1152, |M.mu4| = 4608 (58 classes); |G_F| = 2304 (29 classes)
+|W(E8)| = 696729600 (112 classes); |W(E8).mu8| = 2786918400; |W(E8).mu4| = 1393459200
+orders factored: G31.mu8 2^11*3^2*5, W(E8).mu8 2^16*3^5*5^2*7, M.mu4 2^9*3^2, G_F 2^8*3^2
+G31.mu8: (coset, spectrum, |C|) separates the 118 classes; pseudo-reflections: 60 in 1 class(es), all of order 2: True
+M.mu4: (coset, spectrum, |C|) separates the 58 classes; pseudo-reflections: 24 in 1 class(es), all of order 2: True
+G_F: (coset, spectrum, |C|) separates the 29 classes; pseudo-reflections: 24 in 1 class(es), all of order 2: True
+W(E8): (charpoly, |C_W|) separates the 112 classes: True
+canonical class representatives (seeded search, class fixed by GAP centraliser order): G31.mu8 118/118, M.mu4 58/58, G_F 29/29, W(E8) 112/112 classes (1 rounds for W(E8))
+W(E8).mu8: 448 classes (pairs (W-class, s), s < 4); pseudo-reflections: 120, all in W
+W(E8).mu4: 224 classes (pairs (W-class, s), s < 2); pseudo-reflections: 120, all in W
+
+== Part 3. Table-1 configurations, Chevalley-Weil, witnesses
+(d) slot II G31 (0_2,1/2_2): 2 class(es), |C| = [256, 3072]
+(d) slot II G31 (0_2,1/3,2/3): 1 class(es), |C| = [144]
+(d) slot II G31 (0_2,1/4,3/4): 1 class(es), |C| = [512]
+(d) slot III z8G31 (0,1/4,1/2,3/4): 2 class(es), |C| = [32, 64]
+(d) slot III z8G31 (0,1/8,1/2,7/8): 1 class(es), |C| = [128]
+(d) slot III z8G31 (0,3/8,1/2,5/8): 1 class(es), |C| = [128]
+(d) L = z8G31:(0_2,1/2_2): unique class, |C| = 384
+(e) A_s = s:(0_2,1/4_2,1/2_2,3/4_2): unique class for s = 1 and s = 3 (same W-class), |C| = 768
+(e) slot II 0:(0_6,1/2_2): 1 class(es), |C| = [737280]
+(e) slot II 0:(0_6,1/3,2/3): 1 class(es), |C| = [1244160]
+(e) slot III A_1 + 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8): 2 class(es), |C| = [64, 256]
+(e) slot III A_1 + 3:(0,1/24,1/4,3/8,1/2,17/24,3/4,7/8): 1 class(es), |C| = [192]
+(e) slot III A_1 + 3:(0,5/24,1/4,3/8,1/2,13/24,3/4,7/8): 1 class(es), |C| = [192]
+(e) slot III A_3 + 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8): 2 class(es), |C| = [64, 256]
+(e) slot III A_3 + 1:(0,1/8,1/4,11/24,1/2,5/8,3/4,19/24): 1 class(es), |C| = [192]
+(e) slot III A_3 + 1:(0,1/8,1/4,7/24,1/2,5/8,3/4,23/24): 1 class(es), |C| = [192]
+(f) rank-2 involutions in coset tW: 1 class(es), |C| = [64]
+(f) rank-2 involutions in coset iW: 1 class(es), |C| = [384]
+(f) rank-2 involutions in coset itW: 1 class(es), |C| = [192]
+Table-1 configurations: 21 ((d) 9, (e) 11, (f) 1)
+G_F: unique rank-2 class outside W(F4): coset i*tau*W, size 24, |C| = 96, order 2
+W(E8).mu4: unique class i*w of spectrum (0_4,1/2_4) (w^2 = -1), |C| = 92160
+W(E8).mu4 over Q(i): balanced rank-8 classes i*w with data (i-involution, i*w, R^10): order 12: 10, order 8: 2, order 4: 2
+Chevalley-Weil: h^{1,0}(U^t) = 3 for every t in (Z/24)^x, for all 21 configurations, V1, V2, V3: True
+orders of the special (non-reflection) classes of the 21 configurations: [2, 3, 4, 8, 24] (all divide 24); reflections have order 2
+Theorem 4 (b) inputs: the reflections in e_1..e_4 (Gram matrix I) lie in G31 and in W(F4); the simple reflections of E8 have Gram matrix C with det C = 1
+witness search: 108 candidates (seeded), 102 generate G''; kept 2 per datum (72 tuples); every kept tuple has product 1, the Table-1 class multiset (GAP IsConjugate) and generates G'' (GAP Size)
+
+== Part 4. H^1_par, cup form, Hermitian form iS, signatures, det, factorisation, local symbols
+convention: S = cup form on H^1_par(P^1 - N pts, U) built from H0; h = i*S; delta_F = (-1)^3 det(iS) = det S;
+symbols are (delta_F, -1)_v of F = F+(i) over F+ at every place v of F+ where delta_F is not a unit, at iota1, iota2, (sqrt2)
+[0] d-I z8G31:(0_2,1/2_2),384 + z8G31:(0_2,1/2_2),384 + R^10
+  d-I #0.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/2-1*sqrt2 = eps^-2*(sqrt2)^-2; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-I #0.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/4-1/2*sqrt2 = eps^-2*(sqrt2)^-4; F/F+ symbols -1 at: none; sigma-invariant: True
+[1] d-II z8G31:(0_2,1/2_2),384 + z8G31:(0_2,1/2_2),384 + G31:(0_2,1/2_2),256 + R^8
+  d-II #1.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4+2/3*sqrt2 = eps^1*(sqrt2)^3*(3)^-1*(5-2*sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-II #1.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/2-1*sqrt2 = eps^-2*(sqrt2)^-2; F/F+ symbols -1 at: none; sigma-invariant: True
+[2] d-II z8G31:(0_2,1/2_2),384 + z8G31:(0_2,1/2_2),384 + G31:(0_2,1/2_2),3072 + R^8
+  d-II #2.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/4-1/2*sqrt2 = eps^-2*(sqrt2)^-4; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-II #2.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2-1*sqrt2 = eps^-1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True
+[3] d-II z8G31:(0_2,1/2_2),384 + z8G31:(0_2,1/2_2),384 + G31:(0_2,1/3,2/3),144 + R^8
+  d-II #3.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/8+1/16*sqrt2 = eps^1*(sqrt2)^-7; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-II #3.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/4+1/8*sqrt2 = eps^1*(sqrt2)^-5; F/F+ symbols -1 at: none; sigma-invariant: True
+[4] d-II z8G31:(0_2,1/2_2),384 + z8G31:(0_2,1/2_2),384 + G31:(0_2,1/4,3/4),512 + R^8
+  d-II #4.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/8+1/4*sqrt2 = eps^2*(sqrt2)^-6; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-II #4.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/8-1/4*sqrt2 = eps^-2*(sqrt2)^-6; F/F+ symbols -1 at: none; sigma-invariant: True
+[5] d-III z8G31:(0_2,1/2_2),384 + z8G31:(0,1/4,1/2,3/4),32 + R^9
+  d-III #5.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/4+1/2*sqrt2 = eps^2*(sqrt2)^-4; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-III #5.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2+1*sqrt2 = eps^1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True
+[6] d-III z8G31:(0_2,1/2_2),384 + z8G31:(0,1/4,1/2,3/4),64 + R^9
+  d-III #6.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2+1*sqrt2 = eps^1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-III #6.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/8 = (sqrt2)^-6; F/F+ symbols -1 at: none; sigma-invariant: True
+[7] d-III z8G31:(0_2,1/2_2),384 + z8G31:(0,1/8,1/2,7/8),128 + R^9
+  d-III #7.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1 = 1; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-III #7.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/4-1/8*sqrt2 = eps^-1*(sqrt2)^-5; F/F+ symbols -1 at: none; sigma-invariant: True
+[8] d-III z8G31:(0_2,1/2_2),384 + z8G31:(0,3/8,1/2,5/8),128 + R^9
+  d-III #8.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/4 = (sqrt2)^-4; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  d-III #8.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/4-1/2*sqrt2 = eps^-2*(sqrt2)^-4; F/F+ symbols -1 at: none; sigma-invariant: True
+[9] e-I 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0_2,1/4_2,1/2_2,3/4_2),768 + R^10
+  e-I #9.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1 = 1; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-I #9.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3-3/2*sqrt2 = eps^-1*(sqrt2)^-1*(3); F/F+ symbols -1 at: none; sigma-invariant: True
+[10] e-II 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0_2,1/4_2,1/2_2,3/4_2),768 + 0:(0_6,1/2_2),737280 + R^8
+  e-II #10.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 24-12*sqrt2 = eps^-1*(sqrt2)^5*(3); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-II #10.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/3 = (3)^-1; F/F+ symbols -1 at: none; sigma-invariant: True
+[11] e-II 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0_2,1/4_2,1/2_2,3/4_2),768 + 0:(0_6,1/3,2/3),1244160 + R^8
+  e-II #11.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 6+4*sqrt2 = eps^2*(sqrt2)^2; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-II #11.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 6 = (sqrt2)^2*(3); F/F+ symbols -1 at: none; sigma-invariant: True
+[12] e-III 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),64 + R^9
+  e-III #12.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1+1/2*sqrt2 = eps^1*(sqrt2)^-1; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #12.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2+1*sqrt2 = eps^1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True
+[13] e-III 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),256 + R^9
+  e-III #13.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 17-12*sqrt2 = eps^-4; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #13.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 5-2*sqrt2 = (5-2*sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True
+[14] e-III 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0,1/24,1/4,3/8,1/2,17/24,3/4,7/8),192 + R^9
+  e-III #14.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2-1*sqrt2 = eps^-1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #14.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1+1/2*sqrt2 = eps^1*(sqrt2)^-1; F/F+ symbols -1 at: none; sigma-invariant: True
+[15] e-III 1:(0_2,1/4_2,1/2_2,3/4_2),768 + 3:(0,5/24,1/4,3/8,1/2,13/24,3/4,7/8),192 + R^9
+  e-III #15.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1+2/3*sqrt2 = eps^2*(3)^-1; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #15.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1-1/2*sqrt2 = eps^-1*(sqrt2)^-1; F/F+ symbols -1 at: none; sigma-invariant: True
+[16] e-III 3:(0_2,1/4_2,1/2_2,3/4_2),768 + 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),64 + R^9
+  e-III #16.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 5-7/2*sqrt2 = eps^-3*(sqrt2)^-1; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #16.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 14-29/3*sqrt2 = eps^-3*(sqrt2)*(3)^-1*(7+2*sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True
+[17] e-III 3:(0_2,1/4_2,1/2_2,3/4_2),768 + 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),256 + R^9
+  e-III #17.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2+1*sqrt2 = eps^1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #17.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2+1*sqrt2 = eps^1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True
+[18] e-III 3:(0_2,1/4_2,1/2_2,3/4_2),768 + 1:(0,1/8,1/4,11/24,1/2,5/8,3/4,19/24),192 + R^9
+  e-III #18.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/2+1*sqrt2 = eps^2*(sqrt2)^-2; F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #18.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1+1/2*sqrt2 = eps^1*(sqrt2)^-1; F/F+ symbols -1 at: none; sigma-invariant: True
+[19] e-III 3:(0_2,1/4_2,1/2_2,3/4_2),768 + 1:(0,1/8,1/4,7/24,1/2,5/8,3/4,23/24),192 + R^9
+  e-III #19.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2+1*sqrt2 = eps^1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  e-III #19.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 8+4*sqrt2 = eps^1*(sqrt2)^5; F/F+ symbols -1 at: none; sigma-invariant: True
+[20] f iW:(0_2,1/2_2),384 + itW:(0_2,1/2_2),192 + tW:(0_2,1/2_2),64 + R^8
+  f #20.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2-1*sqrt2 = eps^-1*(sqrt2); F/F+ symbols -1 at: none; sigma-invariant: True; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  f #20.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/4+1/8*sqrt2 = eps^1*(sqrt2)^-5; F/F+ symbols -1 at: none; sigma-invariant: True
+[21] V1-G_F itW:(0_2,1/2_2),96 + itW:(0_2,1/2_2),96 + R^10
+  V1-G_F #21.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 128 = (sqrt2)^14; F/F+ symbols -1 at: none; sigma-invariant: True; over K: delta_K = -det(sqrt-2*S) = 1024, S_K(delta_K) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V1-G_F #21.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/4 = (sqrt2)^-4*(3); F/F+ symbols -1 at: none; sigma-invariant: True; over K: delta_K = -det(sqrt-2*S) = 6, S_K(delta_K) = []
+[22] V2 1:(0_4,1/2_4),92160 + 1:(1/4_4,7/12_2,11/12_2),5184 + R^10
+  V2 #22.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2 = (sqrt2)^2; over Q(i): delta = -det(i*S) = 2, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #22.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 8 = (sqrt2)^6; over Q(i): delta = -det(i*S) = 8, S(delta) = []
+[23] V2 1:(0_4,1/2_4),92160 + 1:(1/4_4,7/12,3/4_2,11/12),2304 + R^10
+  V2 #23.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4/5 = (sqrt2)^4*(5)^-1; over Q(i): delta = -det(i*S) = 4/5, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #23.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 8 = (sqrt2)^6; over Q(i): delta = -det(i*S) = 8, S(delta) = []
+[24] V2 1:(0_4,1/2_4),92160 + 1:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),96 + R^10
+  V2 #24.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 8 = (sqrt2)^6; over Q(i): delta = -det(i*S) = 8, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #24.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4 = (sqrt2)^4; over Q(i): delta = -det(i*S) = 4, S(delta) = []
+[25] V2 1:(0_4,1/2_4),92160 + 1:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),432 + R^10
+  V2 #25.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4/5 = (sqrt2)^4*(5)^-1; over Q(i): delta = -det(i*S) = 4/5, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #25.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4 = (sqrt2)^4; over Q(i): delta = -det(i*S) = 4, S(delta) = []
+[26] V2 1:(0_4,1/2_4),92160 + 1:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),864 + R^10
+  V2 #26.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 9/4 = (sqrt2)^-4*(3)^2; over Q(i): delta = -det(i*S) = 9/4, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #26.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 5/2 = (sqrt2)^-2*(5); over Q(i): delta = -det(i*S) = 5/2, S(delta) = []
+[27] V2 1:(0_4,1/2_4),92160 + 1:(1/12,1/4_2,5/12,3/4_4),2304 + R^10
+  V2 #27.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2 = (sqrt2)^2; over Q(i): delta = -det(i*S) = 2, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #27.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/8 = (sqrt2)^-6; over Q(i): delta = -det(i*S) = 1/8, S(delta) = []
+[28] V2 1:(0_4,1/2_4),92160 + 1:(1/12_2,5/12_2,7/12_2,11/12_2),3456 + R^10
+  V2 #28.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1 = 1; over Q(i): delta = -det(i*S) = 1, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #28.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/2 = (sqrt2)^-2; over Q(i): delta = -det(i*S) = 1/2, S(delta) = []
+[29] V2 1:(0_4,1/2_4),92160 + 1:(1/12_2,5/12_2,3/4_4),5184 + R^10
+  V2 #29.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/2 = (sqrt2)^-2; over Q(i): delta = -det(i*S) = 1/2, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #29.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4 = (sqrt2)^4; over Q(i): delta = -det(i*S) = 4, S(delta) = []
+[30] V2 1:(0_4,1/2_4),92160 + 1:(1/6,1/4_2,1/3,7/12,2/3,5/6,11/12),288 + R^10
+  V2 #30.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 24 = (sqrt2)^6*(3); over Q(i): delta = -det(i*S) = 24, S(delta) = [2, 3]; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #30.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 6 = (sqrt2)^2*(3); over Q(i): delta = -det(i*S) = 6, S(delta) = [2, 3]
+[31] V2 1:(0_4,1/2_4),92160 + 1:(1/12,1/6,1/3,5/12,2/3,3/4_2,5/6),288 + R^10
+  V2 #31.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3/2 = (sqrt2)^-2*(3); over Q(i): delta = -det(i*S) = 3/2, S(delta) = [2, 3]; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V2 #31.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 3 = (3); over Q(i): delta = -det(i*S) = 3, S(delta) = [2, 3]
+[32] V3 1:(0_4,1/2_4),92160 + 1:(1/8,1/4_2,3/8,5/8,3/4_2,7/8),128 + R^10
+  V3 #32.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 8/13 = (sqrt2)^6*(13)^-1; over Q(i): delta = -det(i*S) = 8/13, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V3 #32.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1 = 1; over Q(i): delta = -det(i*S) = 1, S(delta) = []
+[33] V3 1:(0_4,1/2_4),92160 + 1:(1/8_2,3/8_2,5/8_2,7/8_2),384 + R^10
+  V3 #33.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 4 = (sqrt2)^4; over Q(i): delta = -det(i*S) = 4, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V3 #33.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/2 = (sqrt2)^-2; over Q(i): delta = -det(i*S) = 1/2, S(delta) = []
+[34] V3 1:(0_4,1/2_4),92160 + 1:(1/4_4,3/4_4),12288 + R^10
+  V3 #34.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2 = (sqrt2)^2; over Q(i): delta = -det(i*S) = 2, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V3 #34.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 1/8 = (sqrt2)^-6; over Q(i): delta = -det(i*S) = 1/8, S(delta) = []
+[35] V3 1:(0_4,1/2_4),92160 + 1:(1/4_4,3/4_4),442368 + R^10
+  V3 #35.1: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 8/5 = (sqrt2)^6*(5)^-1; over Q(i): delta = -det(i*S) = 8/5, S(delta) = []; checks: S on coboundaries = 0, preimage-independent, skew-Hermitian, Hurwitz-move isometry
+  V3 #35.2: dim=6, sig(iS)=(3,3)@iota1,(3,3)@iota2, det S = 2 = (sqrt2)^2; over Q(i): delta = -det(i*S) = 2, S(delta) = []
+odd places in the support of det S over the 42 Table-1 witnesses: (3), p17[sqrt2=11], p41[sqrt2=17]
+V2 (Q(i), W(E8).mu4, i-involution + order-12 rank-8 point + R^10): 10 balanced classes; nonsplit (S = {2,3}) on both witnesses: 1:(1/6,1/4_2,1/3,7/12,2/3,5/6,11/12),288; 1:(1/12,1/6,1/3,5/12,2/3,3/4_2,5/6),288; the other 8 split on both witnesses
+V3 (order 4 or 8): 4 balanced classes, all 8 witnesses split
+V1 (G_F over K): delta_K = 1024, 6 on the two witnesses: split
+
+== Part 5. Proposition 3 tested directly: reduction modulo a prime L of F above l = 7 mod 8 (and a control at 3)
+l = 7, prime #1 (zeta8 -> omega): 22 tuples (first witness of each of the 21 configurations and V1): ranks r_i preserved, no invariants mod L, dim H^1_par(k^u) = 6, cup form nondegenerate over k = F_7^2
+l = 7, prime #2 (zeta8 -> omega^3): 22 tuples (first witness of each of the 21 configurations and V1): ranks r_i preserved, no invariants mod L, dim H^1_par(k^u) = 6, cup form nondegenerate over k = F_7^2
+l = 23, prime #1 (zeta8 -> omega): 22 tuples (first witness of each of the 21 configurations and V1): ranks r_i preserved, no invariants mod L, dim H^1_par(k^u) = 6, cup form nondegenerate over k = F_23^2
+l = 23, prime #2 (zeta8 -> omega^3): 22 tuples (first witness of each of the 21 configurations and V1): ranks r_i preserved, no invariants mod L, dim H^1_par(k^u) = 6, cup form nondegenerate over k = F_23^2
+characteristic-0 det S of all 44 tuples: valuations at places above l = 7 mod 8 are even; nonzero ones: none
+control V2 1:(0_4,1/2_4),92160 + 1:(1/6,1/4_2,1/3,7/12,2/3,5/6,11/12),288 + R^10: mod 3 (inert in Q(i), divides the local order 12): ranks r_i preserved: False; dim H^1_par(F_9^8) = 5 (not 6: the base change of Prop. 3 fails); cup form on it nondegenerate; delta = 24 has odd v_3
+control V2 1:(0_4,1/2_4),92160 + 1:(1/12,1/6,1/3,5/12,2/3,3/4_2,5/6),288 + R^10: mod 3 (inert in Q(i), divides the local order 12): ranks r_i preserved: False; dim H^1_par(F_9^8) = 5 (not 6: the base change of Prop. 3 fails); cup form on it nondegenerate; delta = 3/2 has odd v_3
+
+== Part 6. The note's Section 6.3 table (42 printed values): exact consistency of the printed factorisations
+42/42 printed values equal their printed factorisation (eps = 1+sqrt2, p17 = (5-2sqrt2) [sqrt2 = 11 mod 17], p137 = (13+4sqrt2) [sqrt2 = 31 mod 137]) and have trivial class in F+^x/N(F^x)
+odd primes in the support of the printed values: (13), (3), (5), p137[sqrt2=31], p17[sqrt2=11]
+note's V1 value delta_K = 8/3: S_K = [] (split)
+
+== Part 7. Section 8 counting: first degree n of B'->B with a point of type (q, 1^{n-q})
+reading: b = number of branch values of B'->B (not defined in the packet); constraints N_B >= 11, N_B <= b + N'/2 (CLAIMED input), Riemann-Hurwitz sum_p (n - #fibre) = 2n - 2
+N' = 11, q = 5: minimal degree n = 6 (b_min = 6); explicit transitive tuple: one 5-cycle and 6 transpositions in S_6 with product 1 (genus 0 by Riemann-Hurwitz)
+N' = 11, q = 7: minimal degree n = 7 (b_min = 6); explicit transitive tuple: one 7-cycle and 6 transpositions in S_7 with product 1 (genus 0 by Riemann-Hurwitz)
+N' = 12, q = 5: minimal degree n = 5 (b_min = 5); explicit transitive tuple: one 5-cycle and 4 transpositions in S_5 with product 1 (genus 0 by Riemann-Hurwitz)
+N' = 12, q = 7: minimal degree n = 7 (b_min = 5); explicit transitive tuple: one 7-cycle and 6 transpositions in S_7 with product 1 (genus 0 by Riemann-Hurwitz)
+
+== Summary
+Theorem 4 consistency: [delta_F] = 1 in F+^x/N(F^x) for all 42 witnesses of the 21 Table-1 configurations (signature (3,3) at both real places, no place with symbol -1)
+Proposition 1, Proposition 3 (mod-L test, l = 7, 23), V1, V2, V3, the note's printed table and the Section 8 counting reproduced as stated above
+ALL ASSERTIONS PASSED

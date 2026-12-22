@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**325 (Phase AY).** Phase AZ (recommended, not started): close class (e) to working level — blind review with an independent reimplementation of AY-3 §3 (node lemma, escape criteria, pair graph, DL24/LR16 inputs), and in parallel attack (e)(II) via maximal-rank reflection subgroups containing elliptic non-quasi-Coxeter x. Then a standalone note on the Q(√−2) descent classes (Proposition AX, (e), Theorem 6) with errata folded in and one confirming blind read.
+
 **324 (Phase AX).** Phase AY (recommended, not started): harden Phase AX — blind reviews with independent reimplementations of ax1 Theorem F + (d) fibre method and of ax2 Lemma 2 / Prop. 3 / Theorem 4 / Prop. 5 / Theorem 6; then (e) W(E8)·μ8 components via the AM-3 node method (fetch DL24, LR16). Secondary: standalone Q(√−3) Weil-class note (repairs folded in).
 
 **323 (Phase AW).** Phase AX: rStation 115 descent classes over Q(√−2) — components, B2/B1 certificates, discriminant; secondary: review rStation 66 at M = 6 (E3).
