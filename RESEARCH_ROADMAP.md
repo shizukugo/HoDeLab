@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**326 (Phase AZ).** Phase BA (recommended, not started): close the Q(√−2) arc at working level — blind review with an independent reimplementation of AZ-2 (the two (e)(II) configurations), a confirming blind read of `research/notes/az3-q2-descent-standalone.md`, then a local `handoff/v3/` release with the note (no external action). Alternative: the 8-dimensional divisor cases of (d)(I), (e)(I), or another field of the Phase AW frontier map.
+
 **325 (Phase AY).** Phase AZ (recommended, not started): close class (e) to working level — blind review with an independent reimplementation of AY-3 §3 (node lemma, escape criteria, pair graph, DL24/LR16 inputs), and in parallel attack (e)(II) via maximal-rank reflection subgroups containing elliptic non-quasi-Coxeter x. Then a standalone note on the Q(√−2) descent classes (Proposition AX, (e), Theorem 6) with errata folded in and one confirming blind read.
 
 **324 (Phase AX).** Phase AY (recommended, not started): harden Phase AX — blind reviews with independent reimplementations of ax1 Theorem F + (d) fibre method and of ax2 Lemma 2 / Prop. 3 / Theorem 4 / Prop. 5 / Theorem 6; then (e) W(E8)·μ8 components via the AM-3 node method (fetch DL24, LR16). Secondary: standalone Q(√−3) Weil-class note (repairs folded in).

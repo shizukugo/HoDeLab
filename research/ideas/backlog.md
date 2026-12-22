@@ -27,3 +27,15 @@
 **HEURISTIC — AY (325), numerical checks of the discriminant chain.** An integral Gram test of Proposition 3 (Hermite normal forms over Z[ζ8]) and a numerical test of Lemma 2's Shapiro-with-forms step on an explicit index-2 example would close the two steps of Theorem 6 checked only on paper or modulo 𝔏. See [ay2 §7](../reviews/ay2-ax2-discriminants-blind.md).
 
 **HEURISTIC — AY (325), Question 4 for small (G, H).** Decide the Mackey condition of ay3 §7 Q4.3 for the smallest groups G ⊃ H with a 5-cycle on G/H (degrees 5, 6) carrying (d)/(e) data, and write the local factor of δ_K at a 5-ramified point. See [ay3 §7](../notes/ay3-e-we8mu8-components.md).
+
+**HEURISTIC — AZ (326), a Conjecture-1-type lemma for tuples with non-reflection specials.** For the W(E₈)·μ₈ configurations the Hurwitz orbits on generating tuples turned out to be determined by the class multiset alone. A general lemma reducing such tuples to DL24's Conjecture 1 (through the pair-fibre decomposition of az2 §2.4) would replace the per-configuration computations. See [az2 §9](../notes/az2-e2-components.md), item 5.
+
+**HEURISTIC — AZ (326), a structural lemma for the criterion-D stuck triples.** In development runs the stuck vertices of two x′-classes had c commuting with x′ (UNVERIFIED). If every stuck triple is of the type "W′ centralizes c", a lemma would remove the GAP conjugators from P6 and shorten the (e)(II) proof to a few explicit cases. See [az2 §9](../notes/az2-e2-components.md), item 2.
+
+**HEURISTIC — AZ (326), citation chain and procedure in AY-3.** Replace LR16 Cor. 1.4 / BGRW17 Thm 1.1 by the uniform WY23 Thm 1.1 / Thm 1.4 in the (C3) condition, record DL24 Cor. 9 as the reason criterion (A) never fires in round 1, and state the escape procedure (sequential vs synchronous) with the A/B/C split marked order-dependent. See [az1 review](../reviews/az1-e-we8mu8-blind.md), backlog items 1–2.
+
+**HEURISTIC — AZ (326), symmetries and certificate search.** Use the negation isomorphism III-C ≅ III-D (D = −C, C₈ = −C₈) and the twin automorphism φ (with σ-symmetric B2) to halve computations and transport certificates; when plain block-twist products fail to certify a tuple, use products of conjugated block twists (they succeeded at about 2 % on an L₂+C tuple). See [az1 review](../reviews/az1-e-we8mu8-blind.md), backlog items 3–4.
+
+**HEURISTIC — AZ (326), monodromy groups per component.** A study of the Zariski closure of the monodromy group of H¹_par(U) on each component (rather than one hyperbolic stabilizer element) would make the existence of certificates structural, and would bear on rStation 115 §6 in its Zariski-closure form. See [az1 review](../reviews/az1-e-we8mu8-blind.md), backlog item 5.
+
+**HEURISTIC — AZ (326), the divisor cases by boundary induction.** With one component now known for (e)(I), a boundary-induction argument (AN-5 style) on the 9-dimensional Hurwitz space might reach the 8-dimensional divisor case; the at2 §4.2 warning (boundary unipotents alone cannot fire B1/B2) applies. See [az2 §9](../notes/az2-e2-components.md), item 4.

@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**326 (Phase AZ).** Blind review with an independent reimplementation of AZ-2's (e)(II) argument (fibre per W-class of x′, criterion-D search Lemma 2.5, D-stuck triples via GAP conjugators, the six per-(pair, c) rules); a confirming blind read of the standalone Q(√−2) note; the 8-dimensional divisor cases of (d)(I) and (e)(I); exact counts for six (d) configurations; the q = 5 / class [5] question; completeness of rStation 115 Thm 3 (CLAIMED) unchecked; [Weg17] and Dyer's theorem (behind BGRW17 Cor. 1.3) not fetched.
+
 **325 (Phase AY).** (e)(II) W(E8)·μ8, both configurations: component count (blocks with x elliptic and not quasi-Coxeter; 185 / 260 undecided triple classes over one anchor pair; reaching the anchor from every component). Review of AY-3's (e)(I)/(e)(III) argument. Exact counts for six (d) configurations (bounds 5; 2, 3, 3; 2, 6). N′ = 12 divisor cases (d)(I), (e)(I). Question 4: (C1) (Mackey condition) for the unknown (G, H) and existence of a 5-ramified cover producing [5].
 
 **324 (Phase AX).** Q(√−2) descent: (e) W(E8)·μ8 component counts (all 11 configurations); exact (d) counts (upper bounds only); N′ = 12 divisor cases (d)(I), (e)(I); q = 5: lattice conditions (C1)–(C2) and covers B′ → B with 5 ∣ e carrying (d)/(e) data — the only way left for this route to reach a nonsplit class ([5], [13], …); reviews of ax1 Theorem F / fibre method and ax2 Lemma 2–Theorem 6.

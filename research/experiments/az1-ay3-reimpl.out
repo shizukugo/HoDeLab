@@ -1,0 +1,513 @@
+== P0: W(E8), its 112 conjugacy classes, parabolic quasi-Coxeter classification ==
+P0 roots: 240 (positive 120) in simple-root coordinates, Cartan matrix of E8 (Bourbaki labels)
+P0 |W(E8)| = 696729600 (GAP); number of conjugacy classes = 112; sum of class sizes = |W|
+P0 (charpoly, |Phi_x|) separates the 112 classes: True; (charpoly, cycle type on roots) also: True
+P0 per class: l = codim V^w, |Phi_w| = roots of W_w, size, |C_W(w)|, pqC, charpoly
+P0 class   1: l=0 |Phi|=  0 size=        1 |C|=696729600 pqC=1 charpoly=x^8 + (-8)*x^7 + 28*x^6 + (-56)*x^5 + 70*x^4 + (-56)*x^3 + 28*x^2 + (-8)*x + 1
+P0 class   2: l=1 |Phi|=  2 size=      120 |C|=  5806080 pqC=1 charpoly=x^8 + (-6)*x^7 + 14*x^6 + (-14)*x^5 + 14*x^3 + (-14)*x^2 + 6*x + (-1)
+P0 class   3: l=2 |Phi|=  6 size=     2240 |C|=   311040 pqC=1 charpoly=x^8 + (-5)*x^7 + 10*x^6 + (-11)*x^5 + 10*x^4 + (-11)*x^3 + 10*x^2 + (-5)*x + 1
+P0 class   4: l=2 |Phi|=  4 size=     3780 |C|=   184320 pqC=1 charpoly=x^8 + (-4)*x^7 + 4*x^6 + 4*x^5 + (-10)*x^4 + 4*x^3 + 4*x^2 + (-4)*x + 1
+P0 class   5: l=3 |Phi|= 12 size=    45360 |C|=    15360 pqC=1 charpoly=x^8 + (-4)*x^7 + 6*x^6 + (-4)*x^5 + 4*x^3 + (-6)*x^2 + 4*x + (-1)
+P0 class   6: l=3 |Phi|=  8 size=    80640 |C|=     8640 pqC=1 charpoly=x^8 + (-3)*x^7 + 2*x^6 + x^5 + (-1)*x^3 + (-2)*x^2 + 3*x + (-1)
+P0 class   7: l=3 |Phi|=  6 size=    37800 |C|=    18432 pqC=1 charpoly=x^8 + (-2)*x^7 + (-2)*x^6 + 6*x^5 + (-6)*x^3 + 2*x^2 + 2*x + (-1)
+P0 class   8: l=4 |Phi|= 24 size=    37800 |C|=    18432 pqC=1 charpoly=x^8 + (-4)*x^7 + 8*x^6 + (-12)*x^5 + 14*x^4 + (-12)*x^3 + 8*x^2 + (-4)*x + 1
+P0 class   9: l=4 |Phi|= 24 size=   100800 |C|=     6912 pqC=1 charpoly=x^8 + (-3)*x^7 + 2*x^6 + 3*x^5 + (-6)*x^4 + 3*x^3 + 2*x^2 + (-3)*x + 1
+P0 class  10: l=4 |Phi|= 20 size=   580608 |C|=     1200 pqC=1 charpoly=x^8 + (-3)*x^7 + 3*x^6 + (-1)*x^5 + (-1)*x^3 + 3*x^2 + (-3)*x + 1
+P0 class  11: l=4 |Phi|= 14 size=   907200 |C|=      768 pqC=1 charpoly=x^8 + (-2)*x^7 + 2*x^5 + (-2)*x^4 + 2*x^3 + (-2)*x + 1
+P0 class  12: l=4 |Phi|= 12 size=   268800 |C|=     2592 pqC=1 charpoly=x^8 + (-2)*x^7 + x^6 + (-2)*x^5 + 4*x^4 + (-2)*x^3 + x^2 + (-2)*x + 1
+P0 class  13: l=4 |Phi|= 10 size=   604800 |C|=     1152 pqC=1 charpoly=x^8 + (-1)*x^7 + (-2)*x^6 + x^5 + 2*x^4 + x^3 + (-2)*x^2 + (-1)*x + 1
+P0 class  14: l=4 |Phi|=  8 size=   113400 |C|=     6144 pqC=1 charpoly=x^8 + (-4)*x^6 + 6*x^4 + (-4)*x^2 + 1
+P0 class  15: l=4 |Phi|= 24 size=     3150 |C|=   221184 pqC=0 charpoly=x^8 + (-4)*x^6 + 6*x^4 + (-4)*x^2 + 1
+P0 class  16: l=5 |Phi|= 40 size=  1209600 |C|=      576 pqC=1 charpoly=x^8 + (-3)*x^7 + 4*x^6 + (-3)*x^5 + 3*x^3 + (-4)*x^2 + 3*x + (-1)
+P0 class  17: l=5 |Phi|= 40 size=  1814400 |C|=      384 pqC=1 charpoly=x^8 + (-2)*x^7 + 2*x^5 + (-2)*x^3 + 2*x + (-1)
+P0 class  18: l=5 |Phi|= 30 size=  4838400 |C|=      144 pqC=1 charpoly=x^8 + (-2)*x^7 + x^6 + (-1)*x^2 + 2*x + (-1)
+P0 class  19: l=5 |Phi|= 26 size=   453600 |C|=     1536 pqC=1 charpoly=x^8 + (-2)*x^7 + 2*x^6 + (-2)*x^5 + 2*x^3 + (-2)*x^2 + 2*x + (-1)
+P0 class  20: l=5 |Phi|= 26 size=  1209600 |C|=      576 pqC=1 charpoly=x^8 + (-1)*x^7 + (-2)*x^6 + 3*x^5 + (-3)*x^3 + 2*x^2 + x + (-1)
+P0 class  21: l=5 |Phi|= 22 size=  5806080 |C|=      120 pqC=1 charpoly=x^8 + (-1)*x^7 + (-1)*x^6 + x^5 + (-1)*x^3 + x^2 + x + (-1)
+P0 class  22: l=5 |Phi|= 18 size=  3628800 |C|=      192 pqC=1 charpoly=x^8 + (-1)*x^7 + (-1)*x^5 + x^3 + x + (-1)
+P0 class  23: l=5 |Phi|= 16 size=  2721600 |C|=      256 pqC=1 charpoly=x^8 + (-2)*x^6 + 2*x^2 + (-1)
+P0 class  24: l=5 |Phi|= 40 size=   151200 |C|=     4608 pqC=0 charpoly=x^8 + (-2)*x^6 + 2*x^2 + (-1)
+P0 class  25: l=5 |Phi|= 14 size=  1612800 |C|=      432 pqC=1 charpoly=x^8 + (-1)*x^6 + (-2)*x^5 + 2*x^3 + x^2 + (-1)
+P0 class  26: l=5 |Phi|= 12 size=  1209600 |C|=      576 pqC=1 charpoly=x^8 + x^7 + (-2)*x^6 + (-3)*x^5 + 3*x^3 + 2*x^2 + (-1)*x + (-1)
+P0 class  27: l=5 |Phi|= 26 size=    37800 |C|=    18432 pqC=0 charpoly=x^8 + 2*x^7 + (-2)*x^6 + (-6)*x^5 + 6*x^3 + 2*x^2 + (-2)*x + (-1)
+P0 class  28: l=6 |Phi|= 72 size=   806400 |C|=      864 pqC=1 charpoly=x^8 + (-3)*x^7 + 5*x^6 + (-6)*x^5 + 6*x^4 + (-6)*x^3 + 5*x^2 + (-3)*x + 1
+P0 class  29: l=6 |Phi|= 72 size=  6451200 |C|=      108 pqC=1 charpoly=x^8 + (-2)*x^7 + x^6 + x^5 + (-2)*x^4 + x^3 + x^2 + (-2)*x + 1
+P0 class  30: l=6 |Phi|= 60 size=  2419200 |C|=      288 pqC=1 charpoly=x^8 + (-2)*x^7 + x^6 + 2*x^5 + (-4)*x^4 + 2*x^3 + x^2 + (-2)*x + 1
+P0 class  31: l=6 |Phi|= 60 size=  5443200 |C|=      128 pqC=1 charpoly=x^8 + (-2)*x^7 + 2*x^6 + (-2)*x^5 + 2*x^4 + (-2)*x^3 + 2*x^2 + (-2)*x + 1
+P0 class  32: l=6 |Phi|= 72 size=  4838400 |C|=      144 pqC=1 charpoly=x^8 + (-1)*x^7 + (-1)*x^6 + 2*x^4 + (-1)*x^2 + (-1)*x + 1
+P0 class  33: l=6 |Phi|= 60 size=  8709120 |C|=       80 pqC=1 charpoly=x^8 + (-1)*x^7 + (-1)*x^6 + x^5 + x^3 + (-1)*x^2 + (-1)*x + 1
+P0 class  34: l=6 |Phi|= 42 size= 24883200 |C|=       28 pqC=1 charpoly=x^8 + (-1)*x^7 + (-1)*x + 1
+P0 class  35: l=6 |Phi|= 42 size=  7257600 |C|=       96 pqC=1 charpoly=x^8 + (-1)*x^7 + x^5 + (-2)*x^4 + x^3 + (-1)*x + 1
+P0 class  36: l=6 |Phi|= 30 size=  1209600 |C|=      576 pqC=1 charpoly=x^8 + (-1)*x^7 + 2*x^6 + (-3)*x^5 + 2*x^4 + (-3)*x^3 + 2*x^2 + (-1)*x + 1
+P0 class  37: l=6 |Phi|= 42 size= 10886400 |C|=       64 pqC=1 charpoly=x^8 + (-2)*x^6 + 2*x^4 + (-2)*x^2 + 1
+P0 class  38: l=6 |Phi|= 30 size=  3225600 |C|=      216 pqC=1 charpoly=x^8 + (-1)*x^6 + (-1)*x^2 + 1
+P0 class  39: l=6 |Phi|= 32 size= 14515200 |C|=       48 pqC=1 charpoly=x^8 + (-1)*x^6 + (-1)*x^2 + 1
+P0 class  40: l=6 |Phi|= 72 size=  1612800 |C|=      432 pqC=0 charpoly=x^8 + (-1)*x^6 + (-1)*x^2 + 1
+P0 class  41: l=6 |Phi|= 26 size= 11612160 |C|=       60 pqC=1 charpoly=x^8 + (-1)*x^5 + (-1)*x^3 + 1
+P0 class  42: l=6 |Phi|= 24 size=  5443200 |C|=      128 pqC=1 charpoly=x^8 + (-2)*x^4 + 1
+P0 class  43: l=6 |Phi|= 60 size=   680400 |C|=     1024 pqC=0 charpoly=x^8 + (-2)*x^4 + 1
+P0 class  44: l=6 |Phi|= 60 size=   604800 |C|=     1152 pqC=0 charpoly=x^8 + x^7 + (-2)*x^6 + (-1)*x^5 + 2*x^4 + (-1)*x^3 + (-2)*x^2 + x + 1
+P0 class  45: l=6 |Phi|= 24 size=  8709120 |C|=       80 pqC=1 charpoly=x^8 + x^7 + (-1)*x^6 + (-1)*x^5 + (-1)*x^3 + (-1)*x^2 + x + 1
+P0 class  46: l=6 |Phi|= 20 size=  7257600 |C|=       96 pqC=1 charpoly=x^8 + x^7 + (-1)*x^5 + (-2)*x^4 + (-1)*x^3 + x + 1
+P0 class  47: l=6 |Phi|= 72 size=    89600 |C|=     7776 pqC=0 charpoly=x^8 + x^7 + x^6 + (-2)*x^5 + (-2)*x^4 + (-2)*x^3 + x^2 + x + 1
+P0 class  48: l=6 |Phi|= 42 size=   907200 |C|=      768 pqC=0 charpoly=x^8 + 2*x^7 + (-2)*x^5 + (-2)*x^4 + (-2)*x^3 + 2*x + 1
+P0 class  49: l=6 |Phi|= 16 size=  2419200 |C|=      288 pqC=1 charpoly=x^8 + 2*x^7 + x^6 + (-2)*x^5 + (-4)*x^4 + (-2)*x^3 + x^2 + 2*x + 1
+P0 class  50: l=6 |Phi|= 30 size=   100800 |C|=     6912 pqC=0 charpoly=x^8 + 3*x^7 + 2*x^6 + (-3)*x^5 + (-6)*x^4 + (-3)*x^3 + 2*x^2 + 3*x + 1
+P0 class  51: l=6 |Phi|= 60 size=     3780 |C|=   184320 pqC=0 charpoly=x^8 + 4*x^7 + 4*x^6 + (-4)*x^5 + (-10)*x^4 + (-4)*x^3 + 4*x^2 + 4*x + 1
+P0 class  52: l=7 |Phi|=126 size=   268800 |C|=     2592 pqC=1 charpoly=x^8 + (-3)*x^7 + 5*x^6 + (-4)*x^5 + 4*x^3 + (-5)*x^2 + 3*x + (-1)
+P0 class  53: l=7 |Phi|=126 size= 11612160 |C|=       60 pqC=1 charpoly=x^8 + (-2)*x^7 + 2*x^6 + (-1)*x^5 + x^3 + (-2)*x^2 + 2*x + (-1)
+P0 class  54: l=7 |Phi|=126 size= 14515200 |C|=       48 pqC=1 charpoly=x^8 + (-1)*x^7 + (-1)*x^6 + 2*x^5 + (-2)*x^3 + x^2 + x + (-1)
+P0 class  55: l=7 |Phi|=126 size= 24883200 |C|=       28 pqC=1 charpoly=x^8 + (-1)*x^7 + x + (-1)
+P0 class  56: l=7 |Phi|= 84 size= 14515200 |C|=       48 pqC=1 charpoly=x^8 + (-1)*x^7 + x^5 + (-1)*x^3 + x + (-1)
+P0 class  57: l=7 |Phi|= 84 size= 17418240 |C|=       40 pqC=1 charpoly=x^8 + (-1)*x^7 + x^6 + (-1)*x^5 + x^3 + (-1)*x^2 + x + (-1)
+P0 class  58: l=7 |Phi|= 74 size=  2419200 |C|=      288 pqC=1 charpoly=x^8 + (-1)*x^7 + x^6 + (-1)*x^2 + x + (-1)
+P0 class  59: l=7 |Phi|=126 size= 19353600 |C|=       36 pqC=1 charpoly=x^8 + (-1)*x^6 + (-1)*x^5 + x^3 + x^2 + (-1)
+P0 class  60: l=7 |Phi|= 84 size= 29030400 |C|=       24 pqC=1 charpoly=x^8 + (-1)*x^6 + x^2 + (-1)
+P0 class  61: l=7 |Phi|= 74 size= 19353600 |C|=       36 pqC=1 charpoly=x^8 + (-1)*x^6 + x^5 + (-1)*x^3 + x^2 + (-1)
+P0 class  62: l=7 |Phi|=126 size=  1612800 |C|=      432 pqC=0 charpoly=x^8 + (-1)*x^6 + 2*x^5 + (-2)*x^3 + x^2 + (-1)
+P0 class  63: l=7 |Phi|= 56 size= 43545600 |C|=       16 pqC=1 charpoly=x^8 + (-1)
+P0 class  64: l=7 |Phi|=126 size= 10886400 |C|=       64 pqC=0 charpoly=x^8 + (-1)
+P0 class  65: l=7 |Phi|= 46 size=  9676800 |C|=       72 pqC=1 charpoly=x^8 + x^6 + (-1)*x^2 + (-1)
+P0 class  66: l=7 |Phi|= 84 size=   907200 |C|=      768 pqC=0 charpoly=x^8 + 2*x^6 + (-2)*x^2 + (-1)
+P0 class  67: l=7 |Phi|= 74 size= 14515200 |C|=       48 pqC=1 charpoly=x^8 + x^7 + (-1)*x^6 + (-2)*x^5 + 2*x^3 + x^2 + (-1)*x + (-1)
+P0 class  68: l=7 |Phi|=126 size=  5806080 |C|=      120 pqC=0 charpoly=x^8 + x^7 + (-1)*x^6 + (-1)*x^5 + x^3 + x^2 + (-1)*x + (-1)
+P0 class  69: l=7 |Phi|= 46 size= 14515200 |C|=       48 pqC=1 charpoly=x^8 + x^7 + (-1)*x^5 + x^3 + (-1)*x + (-1)
+P0 class  70: l=7 |Phi|= 44 size= 24883200 |C|=       28 pqC=1 charpoly=x^8 + x^7 + (-1)*x + (-1)
+P0 class  71: l=7 |Phi|= 84 size=  3628800 |C|=      192 pqC=0 charpoly=x^8 + x^7 + x^5 + (-1)*x^3 + (-1)*x + (-1)
+P0 class  72: l=7 |Phi|=126 size=  2419200 |C|=      288 pqC=0 charpoly=x^8 + x^7 + x^6 + (-1)*x^2 + (-1)*x + (-1)
+P0 class  73: l=7 |Phi|= 32 size= 17418240 |C|=       40 pqC=1 charpoly=x^8 + x^7 + x^6 + x^5 + (-1)*x^3 + (-1)*x^2 + (-1)*x + (-1)
+P0 class  74: l=7 |Phi|= 84 size=  1814400 |C|=      384 pqC=0 charpoly=x^8 + 2*x^7 + (-2)*x^5 + 2*x^3 + (-2)*x + (-1)
+P0 class  75: l=7 |Phi|= 74 size=  4838400 |C|=      144 pqC=0 charpoly=x^8 + 2*x^7 + x^6 + (-1)*x^2 + (-2)*x + (-1)
+P0 class  76: l=7 |Phi|= 28 size= 11612160 |C|=       60 pqC=1 charpoly=x^8 + 2*x^7 + 2*x^6 + x^5 + (-1)*x^3 + (-2)*x^2 + (-2)*x + (-1)
+P0 class  77: l=7 |Phi|=126 size=   453600 |C|=     1536 pqC=0 charpoly=x^8 + 2*x^7 + 2*x^6 + 2*x^5 + (-2)*x^3 + (-2)*x^2 + (-2)*x + (-1)
+P0 class  78: l=7 |Phi|=126 size=    80640 |C|=     8640 pqC=0 charpoly=x^8 + 3*x^7 + 2*x^6 + (-1)*x^5 + x^3 + (-2)*x^2 + (-3)*x + (-1)
+P0 class  79: l=7 |Phi|= 46 size=  1209600 |C|=      576 pqC=0 charpoly=x^8 + 3*x^7 + 4*x^6 + 3*x^5 + (-3)*x^3 + (-4)*x^2 + (-3)*x + (-1)
+P0 class  80: l=7 |Phi|= 74 size=   268800 |C|=     2592 pqC=0 charpoly=x^8 + 3*x^7 + 5*x^6 + 4*x^5 + (-4)*x^3 + (-5)*x^2 + (-3)*x + (-1)
+P0 class  81: l=7 |Phi|= 84 size=    45360 |C|=    15360 pqC=0 charpoly=x^8 + 4*x^7 + 6*x^6 + 4*x^5 + (-4)*x^3 + (-6)*x^2 + (-4)*x + (-1)
+P0 class  82: l=7 |Phi|=126 size=      120 |C|=  5806080 pqC=0 charpoly=x^8 + 6*x^7 + 14*x^6 + 14*x^5 + (-14)*x^3 + (-14)*x^2 + (-6)*x + (-1)
+P0 class  83: l=8 |Phi|=240 size=     4480 |C|=   155520 pqC=1 charpoly=x^8 + (-4)*x^7 + 10*x^6 + (-16)*x^5 + 19*x^4 + (-16)*x^3 + 10*x^2 + (-4)*x + 1
+P0 class  84: l=8 |Phi|=240 size=  2419200 |C|=      288 pqC=1 charpoly=x^8 + (-2)*x^7 + 2*x^6 + (-1)*x^4 + 2*x^2 + (-2)*x + 1
+P0 class  85: l=8 |Phi|=240 size=  1161216 |C|=      600 pqC=1 charpoly=x^8 + (-2)*x^7 + 3*x^6 + (-4)*x^5 + 5*x^4 + (-4)*x^3 + 3*x^2 + (-2)*x + 1
+P0 class  86: l=8 |Phi|=240 size= 23224320 |C|=       30 pqC=1 charpoly=x^8 + (-1)*x^7 + x^5 + (-1)*x^4 + x^3 + (-1)*x + 1
+P0 class  87: l=8 |Phi|=240 size= 12902400 |C|=       54 pqC=1 charpoly=x^8 + (-1)*x^7 + x^6 + (-1)*x^5 + x^4 + (-1)*x^3 + x^2 + (-1)*x + 1
+P0 class  88: l=8 |Phi|=240 size=    89600 |C|=     7776 pqC=0 charpoly=x^8 + (-1)*x^7 + x^6 + 2*x^5 + (-2)*x^4 + 2*x^3 + x^2 + (-1)*x + 1
+P0 class  89: l=8 |Phi|=240 size=  2419200 |C|=      288 pqC=1 charpoly=x^8 + (-2)*x^6 + 3*x^4 + (-2)*x^2 + 1
+P0 class  90: l=8 |Phi|=240 size= 34836480 |C|=       20 pqC=1 charpoly=x^8 + (-1)*x^6 + x^4 + (-1)*x^2 + 1
+P0 class  91: l=8 |Phi|=240 size= 29030400 |C|=       24 pqC=1 charpoly=x^8 + (-1)*x^4 + 1
+P0 class  92: l=8 |Phi|=240 size=  3628800 |C|=      192 pqC=0 charpoly=x^8 + 2*x^4 + 1
+P0 class  93: l=8 |Phi|=240 size= 11612160 |C|=       60 pqC=0 charpoly=x^8 + x^5 + x^3 + 1
+P0 class  94: l=8 |Phi|=240 size=  9676800 |C|=       72 pqC=0 charpoly=x^8 + x^6 + x^2 + 1
+P0 class  95: l=8 |Phi|=240 size=   403200 |C|=     1728 pqC=0 charpoly=x^8 + 2*x^6 + 3*x^4 + 2*x^2 + 1
+P0 class  96: l=8 |Phi|=240 size=    15120 |C|=    46080 pqC=0 charpoly=x^8 + 4*x^6 + 6*x^4 + 4*x^2 + 1
+P0 class  97: l=8 |Phi|=240 size=  4838400 |C|=      144 pqC=0 charpoly=x^8 + x^7 + (-1)*x^6 + 2*x^4 + (-1)*x^2 + x + 1
+P0 class  98: l=8 |Phi|=240 size= 23224320 |C|=       30 pqC=1 charpoly=x^8 + x^7 + (-1)*x^5 + (-1)*x^4 + (-1)*x^3 + x + 1
+P0 class  99: l=8 |Phi|=240 size= 24883200 |C|=       28 pqC=0 charpoly=x^8 + x^7 + x + 1
+P0 class 100: l=8 |Phi|=240 size= 12902400 |C|=       54 pqC=0 charpoly=x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1
+P0 class 101: l=8 |Phi|=240 size=  1209600 |C|=      576 pqC=0 charpoly=x^8 + x^7 + 2*x^6 + 3*x^5 + 2*x^4 + 3*x^3 + 2*x^2 + x + 1
+P0 class 102: l=8 |Phi|=240 size=  6451200 |C|=      108 pqC=0 charpoly=x^8 + 2*x^7 + x^6 + (-1)*x^5 + (-2)*x^4 + (-1)*x^3 + x^2 + 2*x + 1
+P0 class 103: l=8 |Phi|=240 size=   268800 |C|=     2592 pqC=0 charpoly=x^8 + 2*x^7 + x^6 + 2*x^5 + 4*x^4 + 2*x^3 + x^2 + 2*x + 1
+P0 class 104: l=8 |Phi|=240 size=  2419200 |C|=      288 pqC=0 charpoly=x^8 + 2*x^7 + 2*x^6 + (-1)*x^4 + 2*x^2 + 2*x + 1
+P0 class 105: l=8 |Phi|=240 size=  5443200 |C|=      128 pqC=0 charpoly=x^8 + 2*x^7 + 2*x^6 + 2*x^5 + 2*x^4 + 2*x^3 + 2*x^2 + 2*x + 1
+P0 class 106: l=8 |Phi|=240 size=  1161216 |C|=      600 pqC=0 charpoly=x^8 + 2*x^7 + 3*x^6 + 4*x^5 + 5*x^4 + 4*x^3 + 3*x^2 + 2*x + 1
+P0 class 107: l=8 |Phi|=240 size=   580608 |C|=     1200 pqC=0 charpoly=x^8 + 3*x^7 + 3*x^6 + x^5 + x^3 + 3*x^2 + 3*x + 1
+P0 class 108: l=8 |Phi|=240 size=   806400 |C|=      864 pqC=0 charpoly=x^8 + 3*x^7 + 5*x^6 + 6*x^5 + 6*x^4 + 6*x^3 + 5*x^2 + 3*x + 1
+P0 class 109: l=8 |Phi|=240 size=    37800 |C|=    18432 pqC=0 charpoly=x^8 + 4*x^7 + 8*x^6 + 12*x^5 + 14*x^4 + 12*x^3 + 8*x^2 + 4*x + 1
+P0 class 110: l=8 |Phi|=240 size=     4480 |C|=   155520 pqC=0 charpoly=x^8 + 4*x^7 + 10*x^6 + 16*x^5 + 19*x^4 + 16*x^3 + 10*x^2 + 4*x + 1
+P0 class 111: l=8 |Phi|=240 size=     2240 |C|=   311040 pqC=0 charpoly=x^8 + 5*x^7 + 10*x^6 + 11*x^5 + 10*x^4 + 11*x^3 + 10*x^2 + 5*x + 1
+P0 class 112: l=8 |Phi|=240 size=        1 |C|=696729600 pqC=0 charpoly=x^8 + 8*x^7 + 28*x^6 + 56*x^5 + 70*x^4 + 56*x^3 + 28*x^2 + 8*x + 1
+P0 SUMMARY: pqC classes 67 of 112; elliptic classes 30; quasi-Coxeter (elliptic and pqC) 9
+P0 quasi-Coxeter charpolys: x^8 + (-4)*x^7 + 10*x^6 + (-16)*x^5 + 19*x^4 + (-16)*x^3 + 10*x^2 + (-4)*x + 1; x^8 + (-2)*x^7 + 2*x^6 + (-1)*x^4 + 2*x^2 + (-2)*x + 1; x^8 + (-2)*x^7 + 3*x^6 + (-4)*x^5 + 5*x^4 + (-4)*x^3 + 3*x^2 + (-2)*x + 1; x^8 + (-1)*x^7 + x^5 + (-1)*x^4 + x^3 + (-1)*x + 1; x^8 + (-1)*x^7 + x^6 + (-1)*x^5 + x^4 + (-1)*x^3 + x^2 + (-1)*x + 1; x^8 + (-2)*x^6 + 3*x^4 + (-2)*x^2 + 1; x^8 + (-1)*x^6 + x^4 + (-1)*x^2 + 1; x^8 + (-1)*x^4 + 1; x^8 + x^7 + (-1)*x^5 + (-1)*x^4 + (-1)*x^3 + x + 1
+== P1: G'' = W(E8).mu8, reflections, the nine in-scope configurations ==
+P1 W-class C8: charpoly x^8 + 2*x^4 + 1, unique class with this charpoly: yes, size 3628800, |C_W| = 192, l = 8, pqC = 0
+P1 W-class A : charpoly x^8 + (-1), unique class with this charpoly: no (A, B share it), size 10886400, |C_W| = 64, l = 7, pqC = 0
+P1 W-class B : charpoly x^8 + (-1), unique class with this charpoly: no (A, B share it), size 43545600, |C_W| = 16, l = 7, pqC = 1
+P1 W-class C : charpoly x^8 + x^7 + (-1)*x^5 + x^3 + (-1)*x + (-1), unique class with this charpoly: yes, size 14515200, |C_W| = 48, l = 7, pqC = 1
+P1 W-class D : charpoly x^8 + (-1)*x^7 + x^5 + (-1)*x^3 + x + (-1), unique class with this charpoly: yes, size 14515200, |C_W| = 48, l = 7, pqC = 1
+P1 -(C8) = C8
+P1 -(A) = A
+P1 -(B) = B
+P1 -(C) = D
+P1 -(D) = C
+P1 the only G''-class (W-class, s) of rank one is (reflections, 0): the reflections of G'' are the 120 reflections of W
+P1 (e)(I) [L1,L2,R^10]  specials (C8,s=1) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (C8,s=3) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; 10 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L1+A        specials (C8,s=1) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (A,s=3) spec (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L1+B        specials (C8,s=1) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (B,s=3) spec (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L1+C        specials (C8,s=1) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (C,s=3) spec (0,1/24,1/4,3/8,1/2,17/24,3/4,7/8) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L1+D        specials (C8,s=1) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (D,s=3) spec (0,5/24,1/4,3/8,1/2,13/24,3/4,7/8) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L2+A        specials (C8,s=3) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (A,s=1) spec (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L2+B        specials (C8,s=3) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (B,s=1) spec (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L2+C        specials (C8,s=3) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (C,s=1) spec (0,1/8,1/4,11/24,1/2,5/8,3/4,19/24) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 (e)(III) L2+D        specials (C8,s=3) spec (0_2,1/4_2,1/2_2,3/4_2) rank 6 ; (D,s=1) spec (0,1/8,1/4,7/24,1/2,5/8,3/4,23/24) rank 7 ; 9 reflections ; rank sum 22 ; CW Hodge (3,3) for all a in (Z/24)^x
+P1 twin automorphism phi(zeta^s w) = zeta^{3s} w: (C8,1)<->(C8,3), (X,3)->(X,1), (X,1)->(X,3) [3*3=9=1 mod 8], reflections fixed: maps L1+X onto L2+X and (e)(I) onto itself
+P1 parity: det x = (-1)^m and det x = (-1)^{l(x)}, so l(x) = m mod 2 and m - l(x) >= 2 (asserted for every pair class in P2)
+== P2: pair classes, good pairs, moves, escapes ==
+P2 C8 enumerated by BFS under conjugation by simple reflections: 3628800 elements (= |W|/192)
+-- P2 problem I: second special in class C8 (|C_W(u0)| = 192), m = 10 reflections
+P2 I pair classes (C_W(u0)-orbits on C8): 39248 ; sum of orbit sizes = 3628800 = |C8| ; lower bound |C8|/(|C|/2) = 37800
+P2 I l(x) distribution {0: 1, 2: 9, 4: 446, 6: 14477, 8: 24315} ; parity l(x) = m mod 2 and m - l(x) >= 2: all classes
+P2 I x pqC: 28492 ; <w,u0> transitive on reflections: 34064 ; good (x pqC and <w,u0,W_x> transitive): 27008 (of which 1451 need W_x) ; not good: 12240
+P2 I sample check (25 classes): batched Phi_x, l(x), pqC agree with the direct per-element computation
+P2 I move formulas m, p, q (table of note 3.3) checked against the braid words on 30 sampled (class, r)
+P2 I good-good directed edges (good class, r, move in {m,p}) with good target: 5031924 ; good classes reached from one good class along m,p edges: 27008 of 27008 -> the good classes form ONE class
+P2 I escape round 1: uncertified before 12240 ; certified by (A) 0, (B) 9308, (C) 870
+P2 I escape round 2: uncertified before 2062 ; certified by (A) 706, (B) 989, (C) 280
+P2 I escape round 3: uncertified before 87 ; certified by (A) 19, (B) 4, (C) 63
+P2 I escape round 4: uncertified before 1 ; certified by (A) 0, (B) 1, (C) 0
+P2 I escapes total (A/B/C) = 725/10302/1213 ; rounds 4 ; not certified: 0
+P2 I compare-with-note pairs    mine=39248 note=39248 MATCH
+P2 I compare-with-note ell      mine={0: 1, 2: 9, 4: 446, 6: 14477, 8: 24315} note={0: 1, 2: 9, 4: 446, 6: 14477, 8: 24315} MATCH
+P2 I compare-with-note pqc      mine=28492 note=28492 MATCH
+P2 I compare-with-note trans0   mine=34064 note=34064 MATCH
+P2 I compare-with-note good     mine=27008 note=27008 MATCH
+P2 I compare-with-note needWx   mine=1451 note=1451 MATCH
+P2 I compare-with-note edges    mine=5031924 note=5031924 MATCH
+P2 I compare-with-note notgood  mine=12240 note=12240 MATCH
+P2 I compare-with-note A/B/C split mine=(725, 10302, 1213) note=(1465, 10696, 79) (procedure-dependent; not a claim checked here)
+P2 I sequential variant (Gauss-Seidel, increasing class index): rounds [(12240, 1454, 10626, 72), (88, 8, 79, 1)] ; totals (A/B/C) = 1462/10705/73 ; passes 2 ; not certified: 0
+-- P2 problem III-A: second special in class A (|C_W(u0)| = 64), m = 9 reflections
+P2 III-A pair classes (C_W(u0)-orbits on C8): 113688 ; sum of orbit sizes = 3628800 = |C8| ; lower bound |C8|/(|C|/2) = 113400
+P2 III-A l(x) distribution {1: 1, 3: 103, 5: 8747, 7: 104837} ; parity l(x) = m mod 2 and m - l(x) >= 2: all classes
+P2 III-A x pqC: 101630 ; <w,u0> transitive on reflections: 99776 ; good (x pqC and <w,u0,W_x> transitive): 93460 (of which 1316 need W_x) ; not good: 20228
+P2 III-A sample check (25 classes): batched Phi_x, l(x), pqC agree with the direct per-element computation
+P2 III-A move formulas m, p, q (table of note 3.3) checked against the braid words on 30 sampled (class, r)
+P2 III-A good-good directed edges (good class, r, move in {m,p}) with good target: 19703716 ; good classes reached from one good class along m,p edges: 93460 of 93460 -> the good classes form ONE class
+P2 III-A escape round 1: uncertified before 20228 ; certified by (A) 0, (B) 7736, (C) 9227
+P2 III-A escape round 2: uncertified before 3265 ; certified by (A) 988, (B) 2051, (C) 164
+P2 III-A escape round 3: uncertified before 62 ; certified by (A) 7, (B) 53, (C) 2
+P2 III-A escapes total (A/B/C) = 995/9840/9393 ; rounds 3 ; not certified: 0
+P2 III-A compare-with-note pairs    mine=113688 note=113688 MATCH
+P2 III-A compare-with-note ell      mine={1: 1, 3: 103, 5: 8747, 7: 104837} note={1: 1, 3: 103, 5: 8747, 7: 104837} MATCH
+P2 III-A compare-with-note pqc      mine=101630 note=101630 MATCH
+P2 III-A compare-with-note trans0   mine=99776 note=99776 MATCH
+P2 III-A compare-with-note good     mine=93460 note=93460 MATCH
+P2 III-A compare-with-note needWx   mine=1316 note=1316 MATCH
+P2 III-A compare-with-note edges    mine=19703716 note=19703716 MATCH
+P2 III-A compare-with-note notgood  mine=20228 note=20228 MATCH
+P2 III-A compare-with-note A/B/C split mine=(995, 9840, 9393) note=(8126, 12015, 87) (procedure-dependent; not a claim checked here)
+P2 III-A sequential variant (Gauss-Seidel, increasing class index): rounds [(20228, 8107, 11986, 98), (37, 8, 29, 0)] ; totals (A/B/C) = 8115/12015/98 ; passes 2 ; not certified: 0
+-- P2 problem III-B: second special in class B (|C_W(u0)| = 16), m = 9 reflections
+P2 III-B pair classes (C_W(u0)-orbits on C8): 453648 ; sum of orbit sizes = 3628800 = |C8| ; lower bound |C8|/(|C|/2) = 453600
+P2 III-B l(x) distribution {1: 1, 3: 267, 5: 33215, 7: 420165} ; parity l(x) = m mod 2 and m - l(x) >= 2: all classes
+P2 III-B x pqC: 408616 ; <w,u0> transitive on reflections: 440464 ; good (x pqC and <w,u0,W_x> transitive): 402068 (of which 2474 need W_x) ; not good: 51580
+P2 III-B sample check (25 classes): batched Phi_x, l(x), pqC agree with the direct per-element computation
+P2 III-B move formulas m, p, q (table of note 3.3) checked against the braid words on 30 sampled (class, r)
+P2 III-B good-good directed edges (good class, r, move in {m,p}) with good target: 87971624 ; good classes reached from one good class along m,p edges: 402068 of 402068 -> the good classes form ONE class
+P2 III-B escape round 1: uncertified before 51580 ; certified by (A) 0, (B) 41400, (C) 8370
+P2 III-B escape round 2: uncertified before 1810 ; certified by (A) 296, (B) 1482, (C) 31
+P2 III-B escape round 3: uncertified before 1 ; certified by (A) 1, (B) 0, (C) 0
+P2 III-B escapes total (A/B/C) = 297/42882/8401 ; rounds 3 ; not certified: 0
+P2 III-B compare-with-note pairs    mine=453648 note=453648 MATCH
+P2 III-B compare-with-note ell      mine={1: 1, 3: 267, 5: 33215, 7: 420165} note={1: 1, 3: 267, 5: 33215, 7: 420165} MATCH
+P2 III-B compare-with-note pqc      mine=408616 note=408616 MATCH
+P2 III-B compare-with-note trans0   mine=440464 note=440464 MATCH
+P2 III-B compare-with-note good     mine=402068 note=402068 MATCH
+P2 III-B compare-with-note needWx   mine=2474 note=2474 MATCH
+P2 III-B compare-with-note edges    mine=87971624 note=87971624 MATCH
+P2 III-B compare-with-note notgood  mine=51580 note=51580 MATCH
+P2 III-B compare-with-note A/B/C split mine=(297, 42882, 8401) note=(6533, 45026, 21) (procedure-dependent; not a claim checked here)
+P2 III-B sequential variant (Gauss-Seidel, increasing class index): rounds [(51580, 6517, 45012, 33), (18, 7, 11, 0)] ; totals (A/B/C) = 6524/45023/33 ; passes 2 ; not certified: 0
+-- P2 problem III-C: second special in class C (|C_W(u0)| = 48), m = 9 reflections
+P2 III-C pair classes (C_W(u0)-orbits on C8): 151584 ; sum of orbit sizes = 3628800 = |C8| ; lower bound |C8|/(|C|/2) = 151200
+P2 III-C l(x) distribution {1: 1, 3: 105, 5: 11015, 7: 140463} ; parity l(x) = m mod 2 and m - l(x) >= 2: all classes
+P2 III-C x pqC: 136154 ; <w,u0> transitive on reflections: 147456 ; good (x pqC and <w,u0,W_x> transitive): 133990 (of which 528 need W_x) ; not good: 17594
+P2 III-C sample check (25 classes): batched Phi_x, l(x), pqC agree with the direct per-element computation
+P2 III-C move formulas m, p, q (table of note 3.3) checked against the braid words on 30 sampled (class, r)
+P2 III-C good-good directed edges (good class, r, move in {m,p}) with good target: 29272620 ; good classes reached from one good class along m,p edges: 133990 of 133990 -> the good classes form ONE class
+P2 III-C escape round 1: uncertified before 17594 ; certified by (A) 0, (B) 13994, (C) 2889
+P2 III-C escape round 2: uncertified before 711 ; certified by (A) 75, (B) 564, (C) 72
+P2 III-C escapes total (A/B/C) = 75/14558/2961 ; rounds 2 ; not certified: 0
+P2 III-C compare-with-note pairs    mine=151584 note=151584 MATCH
+P2 III-C compare-with-note ell      mine={1: 1, 3: 105, 5: 11015, 7: 140463} note={1: 1, 3: 105, 5: 11015, 7: 140463} MATCH
+P2 III-C compare-with-note pqc      mine=136154 note=136154 MATCH
+P2 III-C compare-with-note trans0   mine=147456 note=147456 MATCH
+P2 III-C compare-with-note good     mine=133990 note=133990 MATCH
+P2 III-C compare-with-note needWx   mine=528 note=528 MATCH
+P2 III-C compare-with-note edges    mine=29272620 note=29272620 MATCH
+P2 III-C compare-with-note notgood  mine=17594 note=17594 MATCH
+P2 III-C compare-with-note A/B/C split mine=(75, 14558, 2961) note=(2156, 15415, 23) (procedure-dependent; not a claim checked here)
+P2 III-C sequential variant (Gauss-Seidel, increasing class index): rounds [(17594, 2141, 15407, 34), (12, 0, 12, 0)] ; totals (A/B/C) = 2141/15419/34 ; passes 2 ; not certified: 0
+-- P2 problem III-D: second special in class D (|C_W(u0)| = 48), m = 9 reflections
+P2 III-D pair classes (C_W(u0)-orbits on C8): 151584 ; sum of orbit sizes = 3628800 = |C8| ; lower bound |C8|/(|C|/2) = 151200
+P2 III-D l(x) distribution {1: 1, 3: 105, 5: 11015, 7: 140463} ; parity l(x) = m mod 2 and m - l(x) >= 2: all classes
+P2 III-D x pqC: 136154 ; <w,u0> transitive on reflections: 147456 ; good (x pqC and <w,u0,W_x> transitive): 133990 (of which 528 need W_x) ; not good: 17594
+P2 III-D sample check (25 classes): batched Phi_x, l(x), pqC agree with the direct per-element computation
+P2 III-D move formulas m, p, q (table of note 3.3) checked against the braid words on 30 sampled (class, r)
+P2 III-D good-good directed edges (good class, r, move in {m,p}) with good target: 29272620 ; good classes reached from one good class along m,p edges: 133990 of 133990 -> the good classes form ONE class
+P2 III-D escape round 1: uncertified before 17594 ; certified by (A) 0, (B) 13994, (C) 2889
+P2 III-D escape round 2: uncertified before 711 ; certified by (A) 75, (B) 564, (C) 72
+P2 III-D escapes total (A/B/C) = 75/14558/2961 ; rounds 2 ; not certified: 0
+P2 III-D compare-with-note pairs    mine=151584 note=151584 MATCH
+P2 III-D compare-with-note ell      mine={1: 1, 3: 105, 5: 11015, 7: 140463} note={1: 1, 3: 105, 5: 11015, 7: 140463} MATCH
+P2 III-D compare-with-note pqc      mine=136154 note=136154 MATCH
+P2 III-D compare-with-note trans0   mine=147456 note=147456 MATCH
+P2 III-D compare-with-note good     mine=133990 note=133990 MATCH
+P2 III-D compare-with-note needWx   mine=528 note=528 MATCH
+P2 III-D compare-with-note edges    mine=29272620 note=29272620 MATCH
+P2 III-D compare-with-note notgood  mine=17594 note=17594 MATCH
+P2 III-D compare-with-note A/B/C split mine=(75, 14558, 2961) note=(2147, 15406, 41) (procedure-dependent; not a claim checked here)
+P2 III-D sequential variant (Gauss-Seidel, increasing class index): rounds [(17594, 2143, 15400, 28), (23, 1, 22, 0)] ; totals (A/B/C) = 2144/15422/28 ; passes 2 ; not certified: 0
+P2 III-C and III-D give identical data, including the per-round escape splits (w -> -w, u0 -> -u0 is an isomorphism of the two pair problems since D = -C, C8 = -C8)
+== P3: independent Burnside count of the pair classes (GAP, class-wise) ==
+P3 I: (1/|C_W(u0)|) sum_{c in C_W(u0)} |C8 cap C_W(c)| = 39248 = number of pair classes of P2
+P3 III-A: (1/|C_W(u0)|) sum_{c in C_W(u0)} |C8 cap C_W(c)| = 113688 = number of pair classes of P2
+P3 III-B: (1/|C_W(u0)|) sum_{c in C_W(u0)} |C8 cap C_W(c)| = 453648 = number of pair classes of P2
+P3 III-C: (1/|C_W(u0)|) sum_{c in C_W(u0)} |C8 cap C_W(c)| = 151584 = number of pair classes of P2
+P3 III-D: (1/|C_W(u0)|) sum_{c in C_W(u0)} |C8 cap C_W(c)| = 151584 = number of pair classes of P2
+== P4: own representative Nielsen tuples and Theorem A certificates ==
+-- P4 (e)(I) [L1,L2,R^10] tuple 1 (pair class drawn from problem I; 1 draw(s)); N = 12
+P4   entry  1: s=1 W-part C8, images of simple roots [(-1, -1, -1, -1, -1, -1, -1, -1), (1, 2, 2, 4, 3, 3, 2, 1), (0, -1, -1, -2, -2, -1, -1, 0), (-1, -1, -1, -2, -1, -1, 0, 0), (2, 2, 3, 4, 3, 2, 1, 0), (-1, 0, -1, -1, -1, -1, -1, 0), (0, -1, -1, -1, 0, 0, 0, 0), (0, 0, 0, 0, -1, -1, 0, 0)]
+P4   entry  2: s=3 W-part C8, images of simple roots [(-2, -3, -4, -6, -5, -4, -2, -1), (0, 1, 0, 1, 1, 1, 1, 0), (1, 1, 1, 2, 2, 2, 1, 1), (0, 0, 1, 0, 0, 0, 0, 0), (0, -1, -1, -1, -1, -1, -1, -1), (0, 1, 1, 2, 1, 1, 1, 1), (0, 0, 0, 0, 1, 0, 0, 0), (1, 1, 1, 1, 0, 0, 0, 0)]
+P4   entry  3: s=0 reflection in root (2, 2, 3, 5, 4, 3, 2, 1)
+P4   entry  4: s=0 reflection in root (1, 1, 2, 3, 2, 1, 1, 0)
+P4   entry  5: s=0 reflection in root (1, 1, 2, 2, 2, 1, 1, 0)
+P4   entry  6: s=0 reflection in root (1, 1, 1, 1, 1, 1, 1, 0)
+P4   entry  7: s=0 reflection in root (0, 1, 0, 1, 1, 1, 0, 0)
+P4   entry  8: s=0 reflection in root (0, 1, 1, 1, 1, 1, 0, 0)
+P4   entry  9: s=0 reflection in root (1, 1, 2, 3, 2, 2, 2, 1)
+P4   entry 10: s=0 reflection in root (1, 2, 2, 4, 3, 2, 1, 1)
+P4   entry 11: s=0 reflection in root (0, 0, 0, 0, 0, 1, 1, 0)
+P4   entry 12: s=0 reflection in root (1, 2, 3, 4, 4, 3, 2, 1)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 715 two-block candidates, then seeded products of conjugated block twists; tested 300
+P4   CERT[B2] gamma = T_[2,7]^20 T_[4,11]^10 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 1160 letters; candidate #24) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + 146*x^6 + 331*x^4 + 146*x^2 + 1)^1 * (x + (-1))^8 [Phi_1] * (x + 1)^8 [Phi_2]
+P4     P0 = [(-1), (5)*z+(-5)*z^2+(5)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(-1), (5)*z+(5)*z^2+(5)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-25), (148), (-25), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-100)*x^15 + 4342*x^14 + (-107000)*x^13 + 1639553*x^12 + (-16053400)*x^11 + 98902694*x^10 + (-358839500)*x^9 + 648906820*x^8 + (-358839500)*x^7 + 98902694*x^6 + (-16053400)*x^5 + 1639553*x^4 + (-107000)*x^3 + 4342*x^2 + (-100)*x + 1 ; irreducible factors: (x^4 + (-25)*x^3 + 148*x^2 + (-25)*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   no B1 certificate among the first 300 candidate braids (B1 not needed: B2 holds)
+-- P4 (e)(I) [L1,L2,R^10] tuple 2 (pair class drawn from problem I; 1 draw(s)); N = 12
+P4   entry  1: s=1 W-part C8, images of simple roots [(-1, -1, -1, -2, -1, 0, 0, 0), (0, 0, 0, 1, 1, 1, 0, 0), (2, 3, 4, 6, 4, 3, 2, 1), (-1, -2, -3, -5, -4, -3, -2, -1), (0, 0, 1, 1, 1, 0, 0, 0), (-1, -1, -2, -2, -2, -1, 0, 0), (1, 2, 2, 3, 3, 2, 1, 0), (1, 0, 1, 1, 1, 1, 1, 1)]
+P4   entry  2: s=3 W-part C8, images of simple roots [(-1, -2, -2, -3, -2, -1, 0, 0), (-1, -1, -1, -2, -2, -2, -1, -1), (-1, -1, -2, -3, -2, -2, -2, -1), (1, 1, 1, 2, 1, 1, 1, 1), (1, 1, 2, 2, 2, 2, 1, 0), (-1, 0, -1, 0, 0, 0, 0, 0), (0, -1, 0, -1, -1, -1, -1, 0), (1, 2, 2, 3, 3, 2, 2, 1)]
+P4   entry  3: s=0 reflection in root (1, 2, 2, 3, 2, 1, 1, 1)
+P4   entry  4: s=0 reflection in root (0, 1, 0, 1, 0, 0, 0, 0)
+P4   entry  5: s=0 reflection in root (0, 0, 0, 0, 0, 0, 1, 1)
+P4   entry  6: s=0 reflection in root (0, 1, 0, 1, 1, 1, 0, 0)
+P4   entry  7: s=0 reflection in root (0, 1, 0, 1, 1, 1, 1, 0)
+P4   entry  8: s=0 reflection in root (1, 1, 2, 3, 2, 2, 1, 1)
+P4   entry  9: s=0 reflection in root (0, 0, 1, 1, 0, 0, 0, 0)
+P4   entry 10: s=0 reflection in root (1, 2, 2, 3, 2, 1, 1, 1)
+P4   entry 11: s=0 reflection in root (2, 2, 3, 4, 3, 2, 2, 1)
+P4   entry 12: s=0 reflection in root (0, 0, 0, 1, 1, 1, 1, 0)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 715 two-block candidates, then seeded products of conjugated block twists; tested 300
+P4   CERT[B2] gamma = T_[2,5]^30 T_[3,11]^10 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 1080 letters; candidate #68) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + (-4)*x^7 + 8*x^6 + 244*x^5 + 3598*x^4 + 244*x^3 + 8*x^2 + (-4)*x + 1)^1 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(1)*z^2, (-1)+(-8)*z+(-1)*z^2, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(-1)*z^2, (-1)+(1)*z^2+(-8)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (62)*z^2, (-130), (-62)*z^2, (1)]
+P4     N = prod_kappa kappa(R) = x^16 + 7168*x^14 + 12863484*x^12 + 66053120*x^10 + 110587910*x^8 + 66053120*x^6 + 12863484*x^4 + 7168*x^2 + 1 ; irreducible factors: (x^8 + 3584*x^6 + 9214*x^4 + 3584*x^2 + 1)^2 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   no B1 certificate among the first 300 candidate braids (B1 not needed: B2 holds)
+-- P4 (e)(III) L1+A tuple 1 (pair class drawn from problem III-A; 1 draw(s)); N = 11
+P4   entry  1: s=0 reflection in root (0, 0, 0, 0, 1, 1, 1, 1)
+P4   entry  2: s=3 W-part A, images of simple roots [(-1, -1, -2, -2, -2, -2, -1, -1), (0, -1, -1, -2, -2, -1, 0, 0), (0, 0, 0, 0, 0, 0, 0, 1), (0, 1, 1, 2, 2, 2, 1, 0), (1, 1, 1, 1, 1, 0, 0, 0), (0, 0, 1, 1, 0, 0, 0, 0), (0, -1, -1, -1, 0, 0, 0, 0), (-2, -2, -3, -5, -4, -3, -2, -1)]
+P4   entry  3: s=0 reflection in root (0, 0, 0, 0, 0, 1, 1, 0)
+P4   entry  4: s=0 reflection in root (2, 2, 3, 5, 4, 3, 2, 1)
+P4   entry  5: s=1 W-part C8, images of simple roots [(-1, -2, -2, -3, -3, -2, -2, -1), (0, 0, 0, 0, 0, -1, -1, 0), (-1, -1, -2, -3, -2, -2, -1, -1), (2, 2, 3, 4, 3, 3, 2, 1), (-1, 0, -1, 0, 0, 0, 0, 0), (0, -1, 0, -1, 0, 0, 0, 0), (-1, -1, -2, -3, -3, -2, -1, 0), (1, 1, 2, 3, 2, 1, 1, 0)]
+P4   entry  6: s=0 reflection in root (1, 1, 2, 2, 2, 1, 1, 0)
+P4   entry  7: s=0 reflection in root (0, 1, 1, 2, 2, 2, 1, 1)
+P4   entry  8: s=0 reflection in root (1, 1, 1, 2, 2, 2, 1, 1)
+P4   entry  9: s=0 reflection in root (1, 0, 0, 0, 0, 0, 0, 0)
+P4   entry 10: s=0 reflection in root (1, 1, 1, 2, 1, 1, 1, 1)
+P4   entry 11: s=0 reflection in root (2, 2, 3, 4, 3, 2, 1, 1)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 229
+P4   CERT[B2] gamma = T_[4,7]^18 T_[5,10]^12 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 576 letters; candidate #22) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + (-4)*x^7 + 8*x^6 + 4*x^5 + (-2)*x^4 + 4*x^3 + 8*x^2 + (-4)*x + 1)^1 * (x + (-1))^8 [Phi_1] * (x + 1)^8 [Phi_2]
+P4     P0 = [(-1)*z^2, (-1)+(1)*z^2+(2)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1)*z^2, (-1)+(2)*z+(-1)*z^2, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-2)*z^2, (-10), (2)*z^2, (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-32)*x^14 + 444*x^12 + (-3040)*x^10 + 9350*x^8 + (-3040)*x^6 + 444*x^4 + (-32)*x^2 + 1 ; irreducible factors: (x^8 + (-16)*x^6 + 94*x^4 + (-16)*x^2 + 1)^2 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   CERT[B1] gamma = T_[3,8]^12 T_[5,10]^12 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 720 letters; candidate #229) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + 12*x^3 + 6*x^2 + 12*x + 1)^2 * (x + (-1))^8 [Phi_1] * (x + 1)^8 [Phi_2]
+P4     P0 = [(1), (6)+(-4)*z+(4)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (6)+(4)*z+(-4)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-4), (134), (-4), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-16)*x^15 + 632*x^14 + (-6704)*x^13 + 133916*x^12 + (-903440)*x^11 + 11402568*x^10 + (-39476400)*x^9 + 326134342*x^8 + (-39476400)*x^7 + 11402568*x^6 + (-903440)*x^5 + 133916*x^4 + (-6704)*x^3 + 632*x^2 + (-16)*x + 1 ; irreducible factors: (x^4 + (-4)*x^3 + 134*x^2 + (-4)*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = -6+4*sqrt2, sigma(tau) = -6-4*sqrt2 ; |tau|>2: False, |sigma(tau)|>2: True -> B1 HOLDS
+-- P4 (e)(III) L1+B tuple 1 (pair class drawn from problem III-B; 1 draw(s)); N = 11
+P4   entry  1: s=0 reflection in root (0, 0, 0, 0, 1, 1, 1, 1)
+P4   entry  2: s=0 reflection in root (1, 2, 2, 4, 3, 2, 1, 0)
+P4   entry  3: s=0 reflection in root (0, 0, 1, 1, 1, 0, 0, 0)
+P4   entry  4: s=0 reflection in root (1, 0, 1, 0, 0, 0, 0, 0)
+P4   entry  5: s=0 reflection in root (0, 0, 0, 0, 0, 0, 1, 0)
+P4   entry  6: s=3 W-part B, images of simple roots [(0, 0, 0, 0, 1, 1, 1, 1), (-1, -1, -1, -2, -2, -1, -1, 0), (1, 2, 3, 4, 3, 2, 1, 0), (1, 0, 0, 0, 0, 0, 0, 0), (-2, -2, -3, -4, -3, -2, -1, -1), (1, 1, 2, 3, 2, 1, 1, 1), (0, 1, 0, 1, 1, 1, 0, 0), (0, 0, 0, -1, -1, -1, 0, 0)]
+P4   entry  7: s=1 W-part C8, images of simple roots [(2, 3, 4, 5, 4, 3, 2, 1), (1, 1, 2, 3, 3, 2, 2, 1), (-1, -2, -2, -3, -2, -1, -1, 0), (-1, -1, -2, -3, -3, -2, -1, -1), (0, 0, 0, 0, 0, -1, -1, 0), (0, 1, 1, 2, 2, 2, 1, 0), (1, 0, 0, 0, 0, 0, 0, 0), (0, 0, 1, 1, 0, 0, 0, 0)]
+P4   entry  8: s=0 reflection in root (0, 0, 0, 0, 1, 1, 0, 0)
+P4   entry  9: s=0 reflection in root (1, 2, 2, 3, 3, 2, 1, 0)
+P4   entry 10: s=0 reflection in root (0, 0, 0, 1, 1, 1, 1, 0)
+P4   entry 11: s=0 reflection in root (2, 2, 3, 4, 3, 3, 2, 1)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 300
+P4   CERT[B2] gamma = T_[6,7]^8 T_[7,10]^14 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 184 letters; candidate #142) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + 28*x^7 + 392*x^6 + (-1260)*x^5 + 1934*x^4 + (-1260)*x^3 + 392*x^2 + 28*x + 1)^1 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(-1)*z^2, (7)+(-7)*z^2+(-12)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1)*z^2, (7)+(-12)*z+(7)*z^2, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-46)*z^2, (-482), (46)*z^2, (1)]
+P4     N = prod_kappa kappa(R) = x^16 + 2304*x^14 + 1783292*x^12 + 525530880*x^10 + 52029527046*x^8 + 525530880*x^6 + 1783292*x^4 + 2304*x^2 + 1 ; irreducible factors: (x^4 + 254*x^2 + 1)^2, (x^4 + 898*x^2 + 1)^2 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   no B1 certificate among the first 300 candidate braids (B1 not needed: B2 holds)
+-- P4 (e)(III) L1+C tuple 1 (pair class drawn from problem III-C; 1 draw(s)); N = 11
+P4   entry  1: s=1 W-part C8, images of simple roots [(1, 3, 3, 5, 4, 3, 2, 1), (-1, -1, -1, -2, -1, -1, -1, 0), (0, -1, -1, -2, -2, -1, -1, 0), (0, 0, 0, 0, 0, 0, 1, 0), (-1, -1, -2, -2, -2, -2, -2, -1), (1, 1, 2, 3, 3, 3, 2, 1), (1, 1, 2, 2, 1, 0, 0, 0), (0, 0, -1, -1, 0, 0, 0, 0)]
+P4   entry  2: s=0 reflection in root (1, 0, 1, 1, 1, 1, 0, 0)
+P4   entry  3: s=0 reflection in root (0, 0, 0, 0, 0, 1, 1, 0)
+P4   entry  4: s=0 reflection in root (0, 1, 1, 2, 2, 1, 1, 0)
+P4   entry  5: s=0 reflection in root (0, 1, 1, 2, 2, 1, 1, 1)
+P4   entry  6: s=0 reflection in root (1, 2, 2, 4, 4, 3, 2, 1)
+P4   entry  7: s=3 W-part C, images of simple roots [(0, 1, 1, 2, 1, 0, 0, 0), (-1, -1, -1, -2, -1, -1, -1, -1), (-1, -1, -2, -3, -2, -1, 0, 0), (1, 1, 1, 2, 1, 1, 0, 0), (0, 0, 1, 1, 1, 1, 1, 1), (0, -1, -1, -2, -2, -2, -1, -1), (1, 2, 2, 4, 4, 3, 2, 1), (-2, -3, -4, -6, -5, -4, -3, -1)]
+P4   entry  8: s=0 reflection in root (1, 2, 2, 3, 3, 2, 1, 0)
+P4   entry  9: s=0 reflection in root (2, 3, 4, 6, 5, 4, 3, 1)
+P4   entry 10: s=0 reflection in root (0, 1, 1, 2, 2, 1, 0, 0)
+P4   entry 11: s=0 reflection in root (0, 1, 1, 1, 1, 1, 0, 0)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 180
+P4   CERT[B2] gamma = T_[4,10]^18 T_[5,11]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 1092 letters; candidate #5) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + 4*x^7 + 8*x^6 + (-4)*x^5 + (-2)*x^4 + (-4)*x^3 + 8*x^2 + 4*x + 1)^1 * (x^2 + 1)^8 [Phi_4]
+P4     P0 = [(-1)*z^2, (1)+(-1)*z^2+(-2)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1)*z^2, (1)+(-2)*z+(1)*z^2, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-2)*z^2, (-10), (2)*z^2, (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-32)*x^14 + 444*x^12 + (-3040)*x^10 + 9350*x^8 + (-3040)*x^6 + 444*x^4 + (-32)*x^2 + 1 ; irreducible factors: (x^8 + (-16)*x^6 + 94*x^4 + (-16)*x^2 + 1)^2 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   CERT[B1] gamma = T_[2,7]^10 T_[4,9]^10 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 600 letters; candidate #180) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + (-12)*x^3 + 6*x^2 + (-12)*x + 1)^2 * (x^2 + 1)^4 [Phi_4] * (x + (-1))^8 [Phi_1]
+P4     P0 = [(1), (-6)+(4)*z+(-4)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (-6)+(-4)*z+(4)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-4), (134), (-4), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-16)*x^15 + 632*x^14 + (-6704)*x^13 + 133916*x^12 + (-903440)*x^11 + 11402568*x^10 + (-39476400)*x^9 + 326134342*x^8 + (-39476400)*x^7 + 11402568*x^6 + (-903440)*x^5 + 133916*x^4 + (-6704)*x^3 + 632*x^2 + (-16)*x + 1 ; irreducible factors: (x^4 + (-4)*x^3 + 134*x^2 + (-4)*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = 6-4*sqrt2, sigma(tau) = 6+4*sqrt2 ; |tau|>2: False, |sigma(tau)|>2: True -> B1 HOLDS
+-- P4 (e)(III) L1+D tuple 1 (pair class drawn from problem III-D; 1 draw(s)); N = 11
+P4   entry  1: s=0 reflection in root (1, 1, 2, 3, 2, 2, 1, 0)
+P4   entry  2: s=1 W-part C8, images of simple roots [(0, -1, -1, -2, -1, -1, -1, 0), (1, 1, 2, 3, 2, 1, 0, 0), (-1, 0, -1, -1, -1, -1, -1, -1), (-1, -2, -2, -3, -2, -1, 0, 0), (1, 2, 2, 3, 2, 1, 1, 1), (1, 1, 2, 2, 2, 2, 1, 0), (0, 0, -1, 0, 0, 0, 0, 0), (-1, -2, -2, -4, -4, -3, -2, -1)]
+P4   entry  3: s=3 W-part D, images of simple roots [(2, 2, 3, 4, 3, 2, 1, 1), (-2, -3, -4, -6, -5, -4, -3, -1), (-1, -1, -2, -2, -2, -1, -1, -1), (1, 1, 2, 3, 3, 2, 2, 1), (0, 1, 1, 1, 0, 0, 0, 0), (0, 0, 0, 0, 1, 1, 0, 0), (0, -1, -1, -2, -2, -1, 0, 0), (0, 1, 0, 1, 1, 0, 0, 0)]
+P4   entry  4: s=0 reflection in root (1, 2, 3, 4, 3, 3, 2, 1)
+P4   entry  5: s=0 reflection in root (0, 1, 0, 1, 0, 0, 0, 0)
+P4   entry  6: s=0 reflection in root (0, 1, 0, 1, 1, 0, 0, 0)
+P4   entry  7: s=0 reflection in root (1, 0, 1, 0, 0, 0, 0, 0)
+P4   entry  8: s=0 reflection in root (1, 1, 2, 3, 2, 1, 1, 1)
+P4   entry  9: s=0 reflection in root (1, 2, 3, 4, 3, 2, 1, 0)
+P4   entry 10: s=0 reflection in root (2, 2, 3, 4, 3, 2, 1, 0)
+P4   entry 11: s=0 reflection in root (1, 2, 3, 4, 3, 2, 1, 1)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 183
+P4   CERT[B2] gamma = T_[2,5]^6 T_[3,6]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 168 letters; candidate #34) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + 24*x^3 + 48*x^2 + 24*x + 1)^2 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(1), (12)+(7)*z+(-7)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (12)+(-7)*z+(7)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-46), (482), (-46), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-184)*x^15 + 14624*x^14 + (-655592)*x^13 + 18135740*x^12 + (-317341304)*x^11 + 3439937760*x^10 + (-21297675240)*x^9 + 59927793286*x^8 + (-21297675240)*x^7 + 3439937760*x^6 + (-317341304)*x^5 + 18135740*x^4 + (-655592)*x^3 + 14624*x^2 + (-184)*x + 1 ; irreducible factors: (x^2 + (-16)*x + 1)^4, (x^2 + (-30)*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = -12-7*sqrt2, sigma(tau) = -12+7*sqrt2 ; |tau|>2: True, |sigma(tau)|>2: True -> B1 n/a
+P4   CERT[B1] gamma = T_[2,3]^8 T_[3,8]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 256 letters; candidate #183) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + 12*x^3 + 6*x^2 + 12*x + 1)^2 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(1), (6)+(-4)*z+(4)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (6)+(4)*z+(-4)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-4), (134), (-4), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-16)*x^15 + 632*x^14 + (-6704)*x^13 + 133916*x^12 + (-903440)*x^11 + 11402568*x^10 + (-39476400)*x^9 + 326134342*x^8 + (-39476400)*x^7 + 11402568*x^6 + (-903440)*x^5 + 133916*x^4 + (-6704)*x^3 + 632*x^2 + (-16)*x + 1 ; irreducible factors: (x^4 + (-4)*x^3 + 134*x^2 + (-4)*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = -6+4*sqrt2, sigma(tau) = -6-4*sqrt2 ; |tau|>2: False, |sigma(tau)|>2: True -> B1 HOLDS
+-- P4 (e)(III) L2+A tuple 1 (pair class drawn from problem III-A; 1 draw(s)); N = 11
+P4   entry  1: s=3 W-part C8, images of simple roots [(0, -1, -1, -2, -1, 0, 0, 0), (-1, -1, -1, -2, -2, -1, -1, 0), (0, 1, 1, 2, 1, 1, 1, 0), (-1, -2, -3, -4, -3, -3, -2, -1), (2, 3, 4, 6, 5, 4, 3, 2), (0, 0, 0, -1, -1, -1, -1, -1), (-1, -1, -1, -1, 0, 0, 0, 0), (1, 1, 1, 2, 1, 1, 0, 0)]
+P4   entry  2: s=0 reflection in root (0, 0, 0, 0, 0, 0, 1, 0)
+P4   entry  3: s=1 W-part A, images of simple roots [(2, 3, 4, 5, 4, 3, 2, 1), (0, 0, 1, 1, 1, 1, 1, 1), (0, -1, -1, -1, -1, -1, -1, 0), (-1, 0, -1, -1, -1, -1, -1, -1), (1, 1, 1, 2, 2, 2, 2, 1), (0, -1, 0, -1, -1, -1, -1, -1), (-1, -1, -2, -3, -2, -2, -1, 0), (0, 0, 0, 0, 0, 1, 0, 0)]
+P4   entry  4: s=0 reflection in root (1, 3, 3, 5, 4, 3, 2, 1)
+P4   entry  5: s=0 reflection in root (1, 1, 1, 2, 2, 1, 0, 0)
+P4   entry  6: s=0 reflection in root (1, 1, 2, 3, 3, 2, 1, 1)
+P4   entry  7: s=0 reflection in root (0, 0, 0, 1, 0, 0, 0, 0)
+P4   entry  8: s=0 reflection in root (0, 1, 1, 1, 1, 1, 1, 1)
+P4   entry  9: s=0 reflection in root (0, 0, 0, 0, 0, 1, 1, 0)
+P4   entry 10: s=0 reflection in root (1, 2, 2, 4, 3, 3, 2, 1)
+P4   entry 11: s=0 reflection in root (2, 3, 4, 6, 5, 4, 3, 2)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 17
+P4   CERT[B2] gamma = T_[1,4]^6 T_[2,8]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 408 letters; candidate #17) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + 8*x^3 + 8*x + 1)^2 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(1), (4)+(-3)*z+(3)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (4)+(3)*z+(-3)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (2), (66), (2), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + 8*x^15 + 288*x^14 + 1624*x^13 + 29372*x^12 + 108360*x^11 + 1261792*x^10 + 2414168*x^9 + 19242630*x^8 + 2414168*x^7 + 1261792*x^6 + 108360*x^5 + 29372*x^4 + 1624*x^3 + 288*x^2 + 8*x + 1 ; irreducible factors: (x^4 + 2*x^3 + 66*x^2 + 2*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = -4+3*sqrt2, sigma(tau) = -4-3*sqrt2 ; |tau|>2: False, |sigma(tau)|>2: True -> B1 HOLDS
+-- P4 (e)(III) L2+B tuple 1 (pair class drawn from problem III-B; 1 draw(s)); N = 11
+P4   entry  1: s=1 W-part B, images of simple roots [(1, 1, 2, 2, 1, 1, 0, 0), (1, 2, 2, 4, 3, 3, 2, 1), (-1, -1, -2, -2, -1, -1, -1, 0), (-1, -1, -1, -2, -2, -2, -1, -1), (0, -1, -1, -2, -1, 0, 0, 0), (1, 1, 2, 3, 2, 1, 1, 1), (1, 2, 2, 3, 3, 2, 1, 0), (-1, -1, -2, -3, -3, -2, -1, 0)]
+P4   entry  2: s=0 reflection in root (0, 0, 0, 0, 0, 1, 0, 0)
+P4   entry  3: s=0 reflection in root (1, 1, 1, 2, 2, 2, 1, 0)
+P4   entry  4: s=0 reflection in root (2, 2, 3, 4, 3, 2, 1, 0)
+P4   entry  5: s=0 reflection in root (2, 2, 3, 4, 3, 3, 2, 1)
+P4   entry  6: s=3 W-part C8, images of simple roots [(0, 0, 0, 0, 0, 1, 1, 1), (-2, -3, -4, -6, -5, -4, -3, -1), (-1, -1, -2, -2, -1, -1, -1, -1), (1, 1, 2, 2, 1, 1, 1, 0), (1, 2, 2, 3, 3, 2, 1, 1), (0, 0, 0, 1, 0, 0, 0, 0), (-1, -1, -1, -2, -1, -1, 0, 0), (1, 0, 1, 1, 1, 1, 0, 0)]
+P4   entry  7: s=0 reflection in root (0, 0, 0, 0, 1, 1, 1, 1)
+P4   entry  8: s=0 reflection in root (1, 2, 2, 3, 3, 2, 2, 1)
+P4   entry  9: s=0 reflection in root (0, 1, 1, 2, 2, 2, 1, 0)
+P4   entry 10: s=0 reflection in root (1, 1, 2, 3, 3, 2, 2, 1)
+P4   entry 11: s=0 reflection in root (0, 0, 0, 1, 1, 1, 0, 0)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 21
+P4   CERT[B2] gamma = T_[3,8]^12 T_[6,10]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 520 letters; candidate #13) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + 132*x^6 + (-250)*x^4 + 132*x^2 + 1)^1 * (x + (-1))^8 [Phi_1] * (x + 1)^8 [Phi_2]
+P4     P0 = [(-1), (4)*z+(-6)*z^2+(4)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(-1), (4)*z+(6)*z^2+(4)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (4), (134), (4), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + 16*x^15 + 632*x^14 + 6704*x^13 + 133916*x^12 + 903440*x^11 + 11402568*x^10 + 39476400*x^9 + 326134342*x^8 + 39476400*x^7 + 11402568*x^6 + 903440*x^5 + 133916*x^4 + 6704*x^3 + 632*x^2 + 16*x + 1 ; irreducible factors: (x^4 + 4*x^3 + 134*x^2 + 4*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   CERT[B1] gamma = T_[2,7]^8 T_[4,11]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 688 letters; candidate #21) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + 4*x^3 + (-2)*x^2 + 4*x + 1)^2 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(1), (2)+(2)*z+(-2)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (2)+(-2)*z+(2)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (4), (22), (4), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + 16*x^15 + 184*x^14 + 1328*x^13 + 7580*x^12 + 30736*x^11 + 99080*x^10 + 213680*x^9 + 343366*x^8 + 213680*x^7 + 99080*x^6 + 30736*x^5 + 7580*x^4 + 1328*x^3 + 184*x^2 + 16*x + 1 ; irreducible factors: (x^4 + 4*x^3 + 22*x^2 + 4*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = -2-2*sqrt2, sigma(tau) = -2+2*sqrt2 ; |tau|>2: True, |sigma(tau)|>2: False -> B1 HOLDS
+-- P4 (e)(III) L2+C tuple 1 (pair class drawn from problem III-C; 1 draw(s)); N = 11
+P4   entry  1: s=1 W-part C, images of simple roots [(-2, -3, -3, -5, -4, -3, -2, -1), (-1, -1, -2, -2, -2, -1, -1, 0), (1, 2, 2, 3, 2, 1, 1, 1), (1, 1, 2, 2, 2, 2, 1, 0), (-1, -2, -3, -4, -3, -3, -2, -1), (0, 1, 1, 2, 2, 2, 2, 1), (1, 0, 1, 1, 0, 0, 0, 0), (-1, 0, -1, -1, -1, -1, -1, -1)]
+P4   entry  2: s=3 W-part C8, images of simple roots [(1, 1, 2, 3, 2, 2, 1, 0), (-1, -1, -2, -3, -3, -2, -2, -1), (1, 2, 2, 3, 3, 2, 1, 1), (-1, -2, -2, -3, -2, -1, 0, 0), (0, 1, 1, 2, 1, 0, 0, 0), (0, -1, -1, -2, -1, -1, -1, -1), (1, 1, 2, 2, 1, 1, 1, 1), (0, 1, 0, 1, 1, 1, 1, 0)]
+P4   entry  3: s=0 reflection in root (1, 1, 2, 2, 1, 1, 1, 1)
+P4   entry  4: s=0 reflection in root (1, 1, 2, 2, 2, 2, 1, 1)
+P4   entry  5: s=0 reflection in root (0, 0, 0, 0, 0, 1, 1, 1)
+P4   entry  6: s=0 reflection in root (2, 3, 4, 5, 4, 3, 2, 1)
+P4   entry  7: s=0 reflection in root (1, 1, 2, 2, 1, 0, 0, 0)
+P4   entry  8: s=0 reflection in root (1, 2, 2, 3, 2, 1, 1, 1)
+P4   entry  9: s=0 reflection in root (0, 1, 1, 2, 1, 0, 0, 0)
+P4   entry 10: s=0 reflection in root (2, 2, 3, 5, 4, 3, 2, 1)
+P4   entry 11: s=0 reflection in root (0, 0, 0, 1, 1, 1, 0, 0)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 607
+P4   CERT[B2] gamma = (s1^-1.s3^-1.s3.s1.s8.s9^-1.s3.s10^-1.s6.s7^-1.s10.s5^-1.s8.s9^-1.s7^-1)*T_[2,9]^18*(s1^-1.s3^-1.s3.s1.s8.s9^-1.s3.s10^-1.s6.s7^-1.s10.s5^-1.s8.s9^-1.s7^-1)^-1 (s9.s4^-1.s3.s9.s4^-1.s7.s9^-1.s8.s1^-1.s10.s3.s2^-1.s10.s8.s3^-1.s2.s5.s2^-1)*T_[10,11]^1*(s9.s4^-1.s3.s9.s4^-1.s7.s9^-1.s8.s1^-1.s10.s3.s2^-1.s10.s8.s3^-1.s2.s5.s2^-1)^-1 (s3^-1.s3^-1.s2.s4^-1.s9^-1.s10^-1.s2.s10.s1.s10^-1.s6.s8.s10^-1.s5^-1.s10^-1.s4^-1.s10.s9.s4^-1.s2^-1)*T_[6,11]^5*(s3^-1.s3^-1.s2.s4^-1.s9^-1.s10^-1.s2.s10.s1.s10^-1.s6.s8.s10^-1.s5^-1.s10^-1.s4^-1.s10.s9.s4^-1.s2^-1)^-1 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 1266 letters; candidate #507) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^8 + 20*x^7 + 200*x^6 + 300*x^5 + 254*x^4 + 300*x^3 + 200*x^2 + 20*x + 1)^1 * (x^2 + 1)^8 [Phi_4]
+P4     P0 = [(-1)*z^2, (5)+(-5)*z^2+(-6)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1)*z^2, (5)+(-6)*z+(5)*z^2, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (14)*z^2, (-170), (-14)*z^2, (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-288)*x^14 + 77756*x^12 + (-8211168)*x^10 + 812861574*x^8 + (-8211168)*x^6 + 77756*x^4 + (-288)*x^2 + 1 ; irreducible factors: (x^8 + (-144)*x^6 + 28510*x^4 + (-144)*x^2 + 1)^2 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 is not of the form x^2 - tau x + 1 with tau in Q(sqrt2): B1 not applicable
+P4   no B1 certificate among the first 607 candidate braids (B1 not needed: B2 holds)
+-- P4 (e)(III) L2+D tuple 1 (pair class drawn from problem III-D; 1 draw(s)); N = 11
+P4   entry  1: s=0 reflection in root (0, 0, 1, 1, 1, 1, 1, 0)
+P4   entry  2: s=0 reflection in root (0, 0, 0, 1, 1, 0, 0, 0)
+P4   entry  3: s=1 W-part D, images of simple roots [(2, 3, 4, 6, 5, 4, 3, 2), (1, 2, 2, 3, 2, 1, 1, 0), (-1, -1, -1, -2, -2, -1, -1, -1), (-1, -2, -3, -4, -3, -2, -1, 0), (1, 1, 2, 2, 2, 1, 0, 0), (0, 0, 0, 1, 0, 0, 0, 0), (-1, -1, -1, -2, -1, -1, 0, 0), (1, 1, 1, 2, 2, 2, 1, 0)]
+P4   entry  4: s=3 W-part C8, images of simple roots [(0, 0, 0, 0, 0, -1, -1, -1), (0, 0, -1, -1, 0, 0, 0, 0), (0, 0, 0, 0, 0, 0, 0, 1), (0, 1, 1, 2, 1, 1, 1, 0), (-1, -3, -3, -5, -4, -3, -2, -1), (1, 2, 3, 4, 4, 3, 2, 1), (-1, -1, -2, -3, -3, -2, -2, -1), (2, 2, 3, 4, 3, 2, 2, 1)]
+P4   entry  5: s=0 reflection in root (0, 1, 1, 2, 2, 2, 1, 0)
+P4   entry  6: s=0 reflection in root (0, 0, 0, 1, 1, 0, 0, 0)
+P4   entry  7: s=0 reflection in root (1, 2, 2, 3, 2, 1, 1, 0)
+P4   entry  8: s=0 reflection in root (1, 1, 1, 2, 1, 0, 0, 0)
+P4   entry  9: s=0 reflection in root (1, 2, 2, 3, 3, 2, 1, 1)
+P4   entry 10: s=0 reflection in root (1, 2, 2, 4, 3, 2, 2, 1)
+P4   entry 11: s=0 reflection in root (1, 1, 2, 3, 3, 2, 1, 0)
+P4   product 1: yes ; class multiset = configuration: yes ; generates G'' (line closure + odd s): yes
+P4   Z^1_par / B^1 / H^1_par = 14 / 8 / 6 ; Chevalley-Weil (h10,h01) = (3,3) for all a in (Z/24)^x
+P4   gamma search: 495 two-block candidates, then seeded products of conjugated block twists; tested 316
+P4   CERT[B2] gamma = T_[3,5]^10 T_[4,9]^8 (T_[i,j]^o: full twist of the points i..j raised to the order of the block product; s_i = sigma_i, words read left to right; 300 letters; candidate #316) fixes the tuple: yes
+P4     charpoly(M) norm-factors over Q: (x^4 + 16*x^3 + 16*x^2 + 16*x + 1)^2 * (x + (-1))^16 [Phi_1]
+P4     P0 = [(1), (8)+(5)*z+(-5)*z^3, (1)] (low-first, z = zeta8)
+P4     sigma(P0) = [(1), (8)+(-5)*z+(5)*z^3, (1)] ; sigma(P0) != P0: True
+P4     R = charpoly(C(sigma P0) (x) C(P0)^-1) = [(1), (-14), (226), (-14), (1)]
+P4     N = prod_kappa kappa(R) = x^16 + (-56)*x^15 + 2080*x^14 + (-49000)*x^13 + 878780*x^12 + (-11132408)*x^11 + 107461088*x^10 + (-662560360)*x^9 + 2730799750*x^8 + (-662560360)*x^7 + 107461088*x^6 + (-11132408)*x^5 + 878780*x^4 + (-49000)*x^3 + 2080*x^2 + (-56)*x + 1 ; irreducible factors: (x^4 + (-14)*x^3 + 226*x^2 + (-14)*x + 1)^4 ; cyclotomic factors: 0 -> B2 HOLDS
+P4     P0 = x^2 - tau x + 1, tau = -8-5*sqrt2, sigma(tau) = -8+5*sqrt2 ; |tau|>2: True, |sigma(tau)|>2: False -> B1 HOLDS
+P4 SUMMARY: 10 tuples (2 for (e)(I), 1 for each of the eight (e)(III) configurations), all certified by B2
+P4 note section 5 (in-scope rows): the B1 labels holds/n-a agree with the printed tau, sigma(tau) in all 10 rows
+ALL ASSERTIONS PASSED
