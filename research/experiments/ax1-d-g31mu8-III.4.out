@@ -1,0 +1,102 @@
+AX-1 (d): Hurwitz components of the Q(sqrt-2) descent classes (d) of rStation 115 Thm 3, G'' = G31.mu8, run III.4.
+Component = B_N-orbit on Ni(C) (no quotient by Inn or Aut).  All statements exact (COMPUTED); the reductions are
+PROVED in research/notes/ax1-q2-descent-components.md.
+  |G''| = 92160 ; K = O_2(G'') of order 128 ; Gbar = G''/K of order 720 isomorphic to S6: true (permutation degree 6) ; G''^ab = [ 2, 2 ]
+  the 60 reflections fall into 15 fibres of 4 over the 15 transposition-type involutions of Gbar = S6.
+
+==============================================================================================================
+(d)(III) L, L'(720; 0,3/8,1/2,5/8) + 9 refl  (N' = 11)
+==============================================================================================================
+  G''-labels 1020 (classes [240, 720, 60]); Inn(G'') on labels: 11520; conjugation by K = O_2(G'') on labels: 16 permutations
+  base level: Gbar = G''/K acting faithfully on the 15 fibres rK of the reflections (|Gbar| = 720); marked base
+  classes (images of the classes of the configuration): sizes [15, 90, 15]
+  base pair-free sets PF_k of the reflection images (k, classes mod Inn(Gbar), tuples): [(1, 1, 15), (2, 2, 210), (3, 8, 2610), (4, 44, 25920), (5, 216, 155520), (6, 0, 0)] ; PF_6 = 0
+  base cores with 5 reflection images (specials first, product 1) modulo Inn(Gbar): 4661 canonical forms in 7 classes under the restricted moves; generated orders [(8, 1), (16, 2), (48, 2), (72, 1), (720, 1)] ; generating classes: 1
+  base exchange lemma: verified in all 62 cases (non-generating class, reflection image outside it)
+  base representative 1: generating core class 2, gbar = [0, 15, 105, 108, 111, 112, 112, 105, 105, 105, 105] (base labels; pairs of the image 105)
+    fibre over gbar: lift counts per position [16, 8, 4, 4, 4, 4, 4, 4, 4, 4, 4] ; product-one tuples modulo K-conjugation: 32768
+    Gamma' generator  1: braid word length  68, merges   8192, orbits  24576
+    Gamma' generator  2: braid word length  64, merges      0, orbits  24576
+    Gamma' generator  3: braid word length  72, merges   9216, orbits  15360
+    Gamma' generator  4: braid word length  78, merges      0, orbits  15360
+    Gamma' generator  5: braid word length 140, merges   6144, orbits   9216
+    Gamma' generator  6: braid word length 106, merges   4352, orbits   4864
+    Gamma' generator  7: braid word length  46, merges   3824, orbits   1040
+    Gamma' generator  8: braid word length  90, merges    744, orbits    296
+    Gamma' generator  9: braid word length 106, merges      0, orbits    296
+    Gamma' generator 10: braid word length 174, merges    130, orbits    166
+    Gamma' generator 11: braid word length 106, merges      0, orbits    166
+    Gamma' generator 12: braid word length  82, merges     47, orbits    119
+    Gamma' generator 13: braid word length 144, merges      0, orbits    119
+    Gamma' generator 14: braid word length 176, merges      0, orbits    119
+    Gamma' generator 15: braid word length  74, merges     81, orbits     38
+    Gamma' generator 16: braid word length  98, merges      0, orbits     38
+    Gamma' generator 17: braid word length 136, merges     30, orbits      8
+    Gamma' generator 18: braid word length  62, merges      2, orbits      6
+    Gamma' generator 19: braid word length 126, merges      0, orbits      6
+    Gamma' generator 20: braid word length  68, merges      0, orbits      6
+    Gamma' generator 21: braid word length  84, merges      0, orbits      6
+    Gamma' generator 22: braid word length  88, merges      0, orbits      6
+    Gamma' generator 23: braid word length  86, merges      0, orbits      6
+    Gamma' generator 24: braid word length 102, merges      2, orbits      4
+    Gamma' generator 25: braid word length  74, merges      0, orbits      4
+    Gamma' generator 26: braid word length  32, merges      0, orbits      4
+    Gamma' generator 27: braid word length  84, merges      0, orbits      4
+    Gamma' generator 28: braid word length  74, merges      0, orbits      4
+    Gamma' generator 29: braid word length  66, merges      0, orbits      4
+    Gamma' generator 30: braid word length 140, merges      0, orbits      4
+    Gamma' generator 31: braid word length  52, merges      0, orbits      4
+    Gamma' generator 32: braid word length  74, merges      0, orbits      4
+    Gamma' generator 33: braid word length  90, merges      0, orbits      4
+    Gamma' generator 34: braid word length  92, merges      0, orbits      4
+    Gamma' generator 35: braid word length  68, merges      0, orbits      4
+    Gamma' generator 36: braid word length  58, merges      0, orbits      4
+    Gamma' generator 37: braid word length  80, merges      0, orbits      4
+    Gamma' generator 38: braid word length 124, merges      0, orbits      4
+    Gamma' generator 39: braid word length  82, merges      0, orbits      4
+    Gamma' generator 40: braid word length 138, merges      0, orbits      4
+    Gamma' generator 41: braid word length  76, merges      0, orbits      4
+    Gamma' generator 42: braid word length  96, merges      0, orbits      4
+    Gamma' generator 43: braid word length  62, merges      0, orbits      4
+    Gamma' generator 44: braid word length 116, merges      0, orbits      4
+    Gamma'-orbits on the fibre: 4 ; generating G'' (Inn-image of order 11520): 4, non-generating: 0 ; sizes of the generating ones: [8192, 8192, 8192, 8192]
+  => upper bound for the number of components: 4 (one representative per generating Gamma'-orbit; the representatives meet every component)
+
+==============================================================================================================
+C. Theorem A certificates on the representatives (GAP)
+==============================================================================================================
+  REP dIII-c4-rep1.1 classes (size, spectrum): [ [ 240, [ [ 0, 2 ], [ 1/2, 2 ] ] ], [ 720, [ [ 0, 1 ], [ 3/8, 1 ], [ 1/2, 1 ], [ 5/8, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ] ]
+  H1PAR dIII-c4-rep1.1 tuple 40001 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/120)^x: [ [ 3, 3 ] ]
+  MON dIII-c4-rep1.1 tuple 40001 braid-move 0 gamma = T_[ 1, 2 ]^4 T_[ 2, 5 ]^2 (braid word length 32, fixes the tuple: true) ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(14+8*E(8)-8*E(8)^3)*x_1+1 ; sigma(P0) = x_1^2+(14-8*E(8)+8*E(8)^3)*x_1+1 ; P0 = sigma(P0): false
+  MONSUM dIII-c4-rep1.1 tuple 40001 braid-move 0 candidate intervals 40 overlapping pairs 267 tried 3 ; certificates found: 1
+  REP dIII-c4-rep1.2 classes (size, spectrum): [ [ 240, [ [ 0, 2 ], [ 1/2, 2 ] ] ], [ 720, [ [ 0, 1 ], [ 3/8, 1 ], [ 1/2, 1 ], [ 5/8, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ] ]
+  H1PAR dIII-c4-rep1.2 tuple 40002 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/120)^x: [ [ 3, 3 ] ]
+  MON dIII-c4-rep1.2 tuple 40002 braid-move 0 gamma = T_[ 1, 2 ]^4 T_[ 2, 3 ]^2 (braid word length 12, fixes the tuple: true) ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(2+2*E(8)-2*E(8)^3)*x_1+1 ; sigma(P0) = x_1^2+(2-2*E(8)+2*E(8)^3)*x_1+1 ; P0 = sigma(P0): false
+  MONSUM dIII-c4-rep1.2 tuple 40002 braid-move 0 candidate intervals 46 overlapping pairs 385 tried 1 ; certificates found: 1
+  REP dIII-c4-rep1.3 classes (size, spectrum): [ [ 240, [ [ 0, 2 ], [ 1/2, 2 ] ] ], [ 720, [ [ 0, 1 ], [ 3/8, 1 ], [ 1/2, 1 ], [ 5/8, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ] ]
+  H1PAR dIII-c4-rep1.3 tuple 40003 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/120)^x: [ [ 3, 3 ] ]
+  MON dIII-c4-rep1.3 tuple 40003 braid-move 0 gamma = T_[ 1, 2 ]^4 T_[ 2, 3 ]^2 (braid word length 12, fixes the tuple: true) ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(6+4*E(8)-4*E(8)^3)*x_1+1 ; sigma(P0) = x_1^2+(6-4*E(8)+4*E(8)^3)*x_1+1 ; P0 = sigma(P0): false
+  MONSUM dIII-c4-rep1.3 tuple 40003 braid-move 0 candidate intervals 42 overlapping pairs 313 tried 1 ; certificates found: 1
+  REP dIII-c4-rep1.4 classes (size, spectrum): [ [ 240, [ [ 0, 2 ], [ 1/2, 2 ] ] ], [ 720, [ [ 0, 1 ], [ 3/8, 1 ], [ 1/2, 1 ], [ 5/8, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ], [ 60, [ [ 0, 3 ], [ 1/2, 1 ] ] ] ]
+  H1PAR dIII-c4-rep1.4 tuple 40004 braid-move 0 dim Z^1_par = 10 dim B^1 = 4 dim H^1_par = 6 ; CW Hodge numbers (h10,h01) of U^a over all a in (Z/120)^x: [ [ 3, 3 ] ]
+  MON dIII-c4-rep1.4 tuple 40004 braid-move 0 gamma = T_[ 1, 2 ]^4 T_[ 2, 3 ]^2 (braid word length 12, fixes the tuple: true) ; root-of-unity eigenvalues 4 ; deg P0 = 2 ; P0 = x_1^2+(2+2*E(8)-2*E(8)^3)*x_1+1 ; sigma(P0) = x_1^2+(2-2*E(8)+2*E(8)^3)*x_1+1 ; P0 = sigma(P0): false
+  MONSUM dIII-c4-rep1.4 tuple 40004 braid-move 0 candidate intervals 43 overlapping pairs 328 tried 1 ; certificates found: 1
+
+  B2 (and B1) on every representative:
+    dIII-c4-rep1.1         (tuple  40001): deg N = 16, irreducible factors (degree, multiplicity) [(4, 4)], cyclotomic 0 -> B2 HOLDS ; B1: tau = -14 + (-8)*sqrt2: not applicable
+    dIII-c4-rep1.2         (tuple  40002): deg N = 16, irreducible factors (degree, multiplicity) [(4, 4)], cyclotomic 0 -> B2 HOLDS ; B1: tau = -2 + (-2)*sqrt2: holds
+    dIII-c4-rep1.3         (tuple  40003): deg N = 16, irreducible factors (degree, multiplicity) [(4, 4)], cyclotomic 0 -> B2 HOLDS ; B1: tau = -6 + (-4)*sqrt2: holds
+    dIII-c4-rep1.4         (tuple  40004): deg N = 16, irreducible factors (degree, multiplicity) [(4, 4)], cyclotomic 0 -> B2 HOLDS ; B1: tau = -2 + (-2)*sqrt2: holds
+
+  Certified tuples (exact, exportable; the tuple printed is the one the certificate was computed on):
+  TUPLE dIII-c4-rep1.1 40001 matrices over Q(zeta8): [ [ [ 0, 0, E(8), 0 ], [ 0, 0, 0, E(8) ], [ -E(8)^3, 0, 0, 0 ], [ 0, -E(8)^3, 0, 0 ] ], [ [ 1/2*E(8)-1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3, 0, 0 ], [ 1/2*E(8)+1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3, 0, 0 ], [ 0, 0, -1/2*E(8)+1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3 ], [ 0, 0, -1/2*E(8)-1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1/2, -1/2, -1/2*E(4), 1/2*E(4) ], [ -1/2, 1/2, -1/2*E(4), 1/2*E(4) ], [ 1/2*E(4), 1/2*E(4), 1/2, 1/2 ], [ -1/2*E(4), -1/2*E(4), 1/2, 1/2 ] ], [ [ 1/2, 1/2, -1/2, -1/2 ], [ 1/2, 1/2, 1/2, 1/2 ], [ -1/2, 1/2, 1/2, -1/2 ], [ -1/2, 1/2, -1/2, 1/2 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, -1 ] ], [ [ 1, 0, 0, 0 ], [ 0, -1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ], [ [ -1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ] ]
+  TUPLE dIII-c4-rep1.2 40002 matrices over Q(zeta8): [ [ [ 0, 0, E(8), 0 ], [ 0, 0, 0, -E(8) ], [ -E(8)^3, 0, 0, 0 ], [ 0, E(8)^3, 0, 0 ] ], [ [ 1/2*E(8)-1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3, 0, 0 ], [ 1/2*E(8)+1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3, 0, 0 ], [ 0, 0, -1/2*E(8)+1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3 ], [ 0, 0, -1/2*E(8)-1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1/2, -1/2, -1/2*E(4), 1/2*E(4) ], [ -1/2, 1/2, -1/2*E(4), 1/2*E(4) ], [ 1/2*E(4), 1/2*E(4), 1/2, 1/2 ], [ -1/2*E(4), -1/2*E(4), 1/2, 1/2 ] ], [ [ 1/2, 1/2, -1/2, -1/2 ], [ 1/2, 1/2, 1/2, 1/2 ], [ -1/2, 1/2, 1/2, -1/2 ], [ -1/2, 1/2, -1/2, 1/2 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ -1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ] ]
+  TUPLE dIII-c4-rep1.3 40003 matrices over Q(zeta8): [ [ [ 0, 0, 0, E(8) ], [ 0, 0, E(8), 0 ], [ 0, -E(8)^3, 0, 0 ], [ -E(8)^3, 0, 0, 0 ] ], [ [ 1/2*E(8)-1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3, 0, 0 ], [ 1/2*E(8)+1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3, 0, 0 ], [ 0, 0, -1/2*E(8)+1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3 ], [ 0, 0, -1/2*E(8)-1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1/2, -1/2, -1/2*E(4), 1/2*E(4) ], [ -1/2, 1/2, -1/2*E(4), 1/2*E(4) ], [ 1/2*E(4), 1/2*E(4), 1/2, 1/2 ], [ -1/2*E(4), -1/2*E(4), 1/2, 1/2 ] ], [ [ 1/2, 1/2, 1/2, 1/2 ], [ 1/2, 1/2, -1/2, -1/2 ], [ 1/2, -1/2, 1/2, -1/2 ], [ 1/2, -1/2, -1/2, 1/2 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, -1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ], [ [ -1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ] ]
+  TUPLE dIII-c4-rep1.4 40004 matrices over Q(zeta8): [ [ [ 0, 0, 0, E(8) ], [ 0, 0, -E(8), 0 ], [ 0, E(8)^3, 0, 0 ], [ -E(8)^3, 0, 0, 0 ] ], [ [ 1/2*E(8)-1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3, 0, 0 ], [ 1/2*E(8)+1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3, 0, 0 ], [ 0, 0, -1/2*E(8)+1/2*E(8)^3, -1/2*E(8)-1/2*E(8)^3 ], [ 0, 0, -1/2*E(8)-1/2*E(8)^3, -1/2*E(8)+1/2*E(8)^3 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1/2, -1/2, -1/2*E(4), 1/2*E(4) ], [ -1/2, 1/2, -1/2*E(4), 1/2*E(4) ], [ 1/2*E(4), 1/2*E(4), 1/2, 1/2 ], [ -1/2*E(4), -1/2*E(4), 1/2, 1/2 ] ], [ [ 1/2, 1/2, 1/2, 1/2 ], [ 1/2, 1/2, -1/2, -1/2 ], [ 1/2, -1/2, 1/2, -1/2 ], [ 1/2, -1/2, -1/2, 1/2 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 0, 0, 1 ], [ 0, 0, 1, 0 ], [ 0, 1, 0, 0 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ 1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, -1, 0 ], [ 0, 0, 0, 1 ] ], [ [ -1, 0, 0, 0 ], [ 0, 1, 0, 0 ], [ 0, 0, 1, 0 ], [ 0, 0, 0, 1 ] ] ]
+
+==============================================================================================================
+RESULT (d) run III.4
+==============================================================================================================
+Every representative is certified (B2), so every Hurwitz component of every configuration of this run carries a
+Theorem A certificate.  4 representatives in total; B1 also holds on 3 of them.
+ALL ASSERTIONS PASSED

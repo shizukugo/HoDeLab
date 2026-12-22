@@ -1,5 +1,7 @@
 # Unresolved statements
 
+**324 (Phase AX).** Q(√−2) descent: (e) W(E8)·μ8 component counts (all 11 configurations); exact (d) counts (upper bounds only); N′ = 12 divisor cases (d)(I), (e)(I); q = 5: lattice conditions (C1)–(C2) and covers B′ → B with 5 ∣ e carrying (d)/(e) data — the only way left for this route to reach a nonsplit class ([5], [13], …); reviews of ax1 Theorem F / fibre method and ax2 Lemma 2–Theorem 6.
+
 **323 (Phase AW).** Divisor case (a) OPEN (arc closed). New: Q(√−2) descent classes (G31·μ8, W(E8)·μ8, ⟨W(F4),φ/√2⟩·μ4) untreated; their discriminant; rStation 66 at M = 6 for E3; dim ρ ≥ 14 eightfold data; Q(√−7), −11 nonsplit wholly unclaimed.
 
 **322 (Phase AV).** Divisor case (a) OPEN. Remaining handles: H2 for 24 types (8-point S4 period data); H1 for 72 r=1 types (piece monodromy irreducibility); 15 365 two-node residual types (middle-piece data); evaluation of Prop. 3′ (Gauss–Manin data of genus-4321 cover); emptiness of σ-graph atypical components (no known theorem).

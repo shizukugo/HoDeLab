@@ -1,5 +1,7 @@
 # Result register · not a certificate of the conjecture
 
+**324 (Phase AX).** VERIFIED (working level: blind review VALID 0.95 with independent reimplementation + exact script): AW-3 E3 datum W(E8)×μ3 over Q(√−3), period rank 15 (ax3 review). Blind-reviewed, CONDITIONAL: Weil classes algebraic on every Q(√−3)-Weil sixfold via rStation 66 Thm B at M = 6/12 + rStation 67 Thm B (VALID as conditional deduction 0.75; two trivial repairs appended as aw3 errata, not re-reviewed; already claimed by rStation 56 and Severn). COMPUTED (verified reruns, two independent implementations): rStation 115 Table 1 (d)–(f). PROVED + COMPUTED, unreviewed: (f) one component; (d) all components certified; Proposition AX (CONDITIONAL); discriminant Theorem 6 (S(δ_K) ⊂ {2} ∪ {q ≡ 5 mod 8, q ∣ |G|}) and the integral inert-prime screen (ax2 Prop. 3/5). See [324](research/checkpoints/324-phase-ax.md).
+
 **323 (Phase AW).** COMPUTED (verified reruns): AW-2 bounded descent-free cover search (no new field); AW-3 E3 datum W(E8)×μ3 over Q(√−3) with period rank 15. PROVED (unreviewed): elliptic-base dimension bound; eightfold cover-datum structure theorem (modulo unfetched classification). Nothing newly VERIFIED. See [323](research/checkpoints/323-phase-aw.md).
 
 **322 (Phase AV).** COMPUTED (verified rerun): explicit symmetric points of 𝓗 with IVHS rank drops (av2); 21 777 two-node types, 6 412 excluded by certified outer pieces (av3, R5 caveat). PROVED: H1 for 24 X-types; Prop. 3′. Nothing newly VERIFIED. See [322](research/checkpoints/322-phase-av.md).

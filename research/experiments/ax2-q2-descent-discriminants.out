@@ -1,0 +1,933 @@
+
+==============================================================================================================
+PART 0. Fields: F = Q(zeta8), F+ = Q(sqrt2), K = Q(sqrt-2); the restriction res: Q^x/N(K^x) -> F+^x/N(F^x)
+==============================================================================================================
+sqrt2 = z - z^3, i = z^2, sqrt-2 = z + z^3 (z = zeta8); complex conjugation z -> z^7 fixes sqrt2; sigma: z -> z^3 fixes sqrt-2 and negates sqrt2, i.  F = F+(i) = F+(sqrt-2), since -2/-1 = 2 = sqrt2^2.
+Places of F+ and the local symbols (x,-1)_v of F/F+: real places iota1 (sqrt2 > 0), iota2 (sqrt2 < 0) by sign; odd primes by (-1)^(v(x)(Np-1)/2) (nontrivial only above p = 7 mod 8, where Np = p = 3 mod 4); the dyadic place (sqrt2) by (N_{F+/Q} x, -1)_{Q_2} and by the product formula.
+
+res(q) for primes q < 120 and for -1 (K-class S(q) = {p : (q,-2)_p = -1}; res(q) by its F+-symbols):
+  q =   -1  q mod 8 = -  S_K(q) = [0, 2]       res(q) NONTRIVIAL at inf1,inf2
+  q =    2  q mod 8 = 2  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(1+z^2))
+  q =    3  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(1+z+z^3))
+  q =    5  q mod 8 = 5  S_K(q) = [2, 5]       res(q) TRIVIAL  (q = N_{F/F+}(1+2*z^2))
+  q =    7  q mod 8 = 7  S_K(q) = [2, 7]       res(q) NONTRIVIAL at p7[sqrt2=3],p7[sqrt2=4]
+  q =   11  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(3+z+z^3))
+  q =   13  q mod 8 = 5  S_K(q) = [2, 13]      res(q) TRIVIAL  (q = N_{F/F+}(2+3*z^2))
+  q =   17  q mod 8 = 1  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(1+4*z^2))
+  q =   19  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(1+3*z+3*z^3))
+  q =   23  q mod 8 = 7  S_K(q) = [2, 23]      res(q) NONTRIVIAL at p23[sqrt2=5],p23[sqrt2=18]
+  q =   29  q mod 8 = 5  S_K(q) = [2, 29]      res(q) TRIVIAL  (q = N_{F/F+}(2+5*z^2))
+  q =   31  q mod 8 = 7  S_K(q) = [2, 31]      res(q) NONTRIVIAL at p31[sqrt2=8],p31[sqrt2=23]
+  q =   37  q mod 8 = 5  S_K(q) = [2, 37]      res(q) TRIVIAL  (q = N_{F/F+}(1+6*z^2))
+  q =   41  q mod 8 = 1  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(4+5*z^2))
+  q =   43  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(5+3*z+3*z^3))
+  q =   47  q mod 8 = 7  S_K(q) = [2, 47]      res(q) NONTRIVIAL at p47[sqrt2=7],p47[sqrt2=40]
+  q =   53  q mod 8 = 5  S_K(q) = [2, 53]      res(q) TRIVIAL  (q = N_{F/F+}(2+7*z^2))
+  q =   59  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(3+5*z+5*z^3))
+  q =   61  q mod 8 = 5  S_K(q) = [2, 61]      res(q) TRIVIAL  (q = N_{F/F+}(5+6*z^2))
+  q =   67  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(7+3*z+3*z^3))
+  q =   71  q mod 8 = 7  S_K(q) = [2, 71]      res(q) NONTRIVIAL at p71[sqrt2=12],p71[sqrt2=59]
+  q =   73  q mod 8 = 1  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(3+8*z^2))
+  q =   79  q mod 8 = 7  S_K(q) = [2, 79]      res(q) NONTRIVIAL at p79[sqrt2=9],p79[sqrt2=70]
+  q =   83  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(9+z+z^3))
+  q =   89  q mod 8 = 1  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(5+8*z^2))
+  q =   97  q mod 8 = 1  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(4+9*z^2))
+  q =  101  q mod 8 = 5  S_K(q) = [2, 101]     res(q) TRIVIAL  (q = N_{F/F+}(1+10*z^2))
+  q =  103  q mod 8 = 7  S_K(q) = [2, 103]     res(q) NONTRIVIAL at p103[sqrt2=38],p103[sqrt2=65]
+  q =  107  q mod 8 = 3  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(3+7*z+7*z^3))
+  q =  109  q mod 8 = 5  S_K(q) = [2, 109]     res(q) TRIVIAL  (q = N_{F/F+}(3+10*z^2))
+  q =  113  q mod 8 = 1  S_K(q) = []           res(q) TRIVIAL  (q = N_{F/F+}(7+8*z^2))
+=> res(q) is trivial exactly for q > 0, q != 7 mod 8 (norm certificates from Q(i) or K printed), and for q = 7 mod 8 it is nontrivial at both primes of F+ above q, which sigma interchanges.
+   Kernel of res on Q^x_{>0}/N(K^x): the classes with v_p even for every p = 7 mod 8, i.e. S(delta) inside {2} u {q = 5 mod 8}.  The image is the group of sigma-invariant classes.
+  delta_K =    5: S_K = [2, 5]         res trivial: True
+  delta_K =   13: S_K = [2, 13]        res trivial: True
+  delta_K =    7: S_K = [2, 7]         res trivial: False
+  delta_K =   23: S_K = [2, 23]        res trivial: False
+  delta_K =   35: S_K = [5, 7]         res trivial: False
+  delta_K =   65: S_K = [5, 13]        res trivial: True
+  delta_K =  455: S_K = [2, 5, 7, 13]  res trivial: False
+  delta_K =  161: S_K = [7, 23]        res trivial: False
+
+==============================================================================================================
+PART 1. GAP census of the groups (classes identified by spectrum, coset and centralizer order)
+==============================================================================================================
+|G31.mu8| = 92160 (orbit 480, 118 classes); |W(E8)| = 696729600 (orbit 240, 112 classes); |M.mu4| = 4608 (58 classes); |G_F| = 2304 (29 classes)
+reflections: G31.mu8 one class of 60; M.mu4 one class of 24 (phi/sqrt2 fuses the long and the short reflections of W(F4)); G_F one class of 24; W(E8).mu8 one class (the 120 reflections, coset 0).
+Q(i) validation: i-type order-12 classes of rank 8 balanced against (i-type involution, 10 reflections): 10 ; balanced i-type rank-8 classes whose order has no prime factor = 3 mod 4: 4 [[4], [4], [4, 8], [8]]
+
+Target classes (Table 1 of rStation 115, identified by coset and spectrum; |C| = centralizer order in G''):
+  d   coset z8.G31  spectrum (0_2,1/2_2)                                  rank 2  |C| = 384       class size 240
+  d   coset G31     spectrum (0_2,1/2_2)                                  rank 2  |C| = 256       class size 360
+  d   coset G31     spectrum (0_2,1/2_2)                                  rank 2  |C| = 3072      class size 30
+  d   coset G31     spectrum (0_2,1/3,2/3)                                rank 2  |C| = 144       class size 640
+  d   coset G31     spectrum (0_2,1/4,3/4)                                rank 2  |C| = 512       class size 180
+  d   coset z8.G31  spectrum (0,1/4,1/2,3/4)                              rank 3  |C| = 32        class size 2880
+  d   coset z8.G31  spectrum (0,1/4,1/2,3/4)                              rank 3  |C| = 64        class size 1440
+  d   coset z8.G31  spectrum (0,1/8,1/2,7/8)                              rank 3  |C| = 128       class size 720
+  d   coset z8.G31  spectrum (0,3/8,1/2,5/8)                              rank 3  |C| = 128       class size 720
+  e   coset 1       spectrum (0_2,1/4_2,1/2_2,3/4_2)                      rank 6  |C| = 768       class size 3628800
+  e   coset 3       spectrum (0_2,1/4_2,1/2_2,3/4_2)                      rank 6  |C| = 768       class size 3628800
+  e   coset 0       spectrum (0_6,1/2_2)                                  rank 2  |C| = 737280    class size 3780
+  e   coset 0       spectrum (0_6,1/3,2/3)                                rank 2  |C| = 1244160   class size 2240
+  e   coset 3       spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)              rank 7  |C| = 64        class size 43545600
+  e   coset 3       spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)              rank 7  |C| = 256       class size 10886400
+  e   coset 3       spectrum (0,1/24,1/4,3/8,1/2,17/24,3/4,7/8)           rank 7  |C| = 192       class size 14515200
+  e   coset 3       spectrum (0,5/24,1/4,3/8,1/2,13/24,3/4,7/8)           rank 7  |C| = 192       class size 14515200
+  e   coset 1       spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)              rank 7  |C| = 64        class size 43545600
+  e   coset 1       spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)              rank 7  |C| = 256       class size 10886400
+  e   coset 1       spectrum (0,1/8,1/4,11/24,1/2,5/8,3/4,19/24)          rank 7  |C| = 192       class size 14515200
+  e   coset 1       spectrum (0,1/8,1/4,7/24,1/2,5/8,3/4,23/24)           rank 7  |C| = 192       class size 14515200
+  f   coset iW      spectrum (0_2,1/2_2)                                  rank 2  |C| = 384       class size 12
+  f   coset itauW   spectrum (0_2,1/2_2)                                  rank 2  |C| = 192       class size 24
+  f   coset tauW    spectrum (0_2,1/2_2)                                  rank 2  |C| = 64        class size 72
+  GF  coset itauW   spectrum (0_2,1/2_2)                                  rank 2  |C| = 96        class size 24
+  qi  coset 2       spectrum (0_4,1/2_4)                                  rank 4  |C| = 92160     class size 15120
+  qi  coset 2       spectrum (1/4_4,7/12_2,11/12_2)                       rank 8  |C| = 5184      class size 268800
+  qi  coset 2       spectrum (1/4_4,7/12,3/4_2,11/12)                     rank 8  |C| = 2304      class size 604800
+  qi  coset 2       spectrum (1/6,1/4_2,1/3,7/12,2/3,5/6,11/12)           rank 8  |C| = 288       class size 4838400
+  qi  coset 2       spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)           rank 8  |C| = 96        class size 14515200
+  qi  coset 2       spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)           rank 8  |C| = 432       class size 3225600
+  qi  coset 2       spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)           rank 8  |C| = 864       class size 1612800
+  qi  coset 2       spectrum (1/12_2,5/12_2,7/12_2,11/12_2)               rank 8  |C| = 3456      class size 403200
+  qi  coset 2       spectrum (1/12,1/4_2,5/12,3/4_4)                      rank 8  |C| = 2304      class size 604800
+  qi  coset 2       spectrum (1/12,1/6,1/3,5/12,2/3,3/4_2,5/6)            rank 8  |C| = 288       class size 4838400
+  qi  coset 2       spectrum (1/12_2,5/12_2,3/4_4)                        rank 8  |C| = 5184      class size 268800
+  qi  coset 2       spectrum (1/4_4,3/4_4)                                rank 8  |C| = 12288     class size 113400
+  qi  coset 2       spectrum (1/4_4,3/4_4)                                rank 8  |C| = 442368    class size 3150
+  qi  coset 2       spectrum (1/8,1/4_2,3/8,5/8,3/4_2,7/8)                rank 8  |C| = 128       class size 10886400
+  qi  coset 2       spectrum (1/8_2,3/8_2,5/8_2,7/8_2)                    rank 8  |C| = 384       class size 3628800
+Same-spectrum pairs are separated by the centralizer order: d-II (0_2,1/2_2) in G31: [256, 3072] ; d-III (0,1/4,1/2,3/4): [32, 64] ; e-III (0,1/8,...,7/8) in W(E8): [16, 64] [16, 64]
+Every special point of every configuration of (d), (e), (f) has order dividing 24 (reflections: order 2).
+Integrality: all generators of G31.mu8, M.mu4, G_F have entries in Z[zeta8, 1/2]; W(E8).mu8 is integral in root coordinates.  Unimodular spanning roots: e_1..e_4 are roots of G31 and of F4 (Gram I); the simple roots of E8 have Gram C with det C = 1.
+Absolute irreducibility: the commutants of G31 (60 reflections), W(F4) (4 simple reflections) and W(E8) (8 simple reflections) have dimension (1, 1, 1); so invariant Hermitian forms on U are unique up to F+ scalars.
+W(E8) representatives: 21 candidate (charpoly, signature) pairs from a seeded walk of 400000 steps and three explicit elements; every needed (charpoly, centralizer) class is represented.
+Configurations: 9 for (d), 11 for (e), 1 for (f); validation data: 15
+
+==============================================================================================================
+PART 2/3. Witnesses, H^1_par, cup forms, discriminant classes over F+ (h = i S; h = sqrt-2 S gives 8x it)
+==============================================================================================================
+Hurwitz convention: sigma_i (a, b) -> (a b a^-1, a); tuples (g_1, ..., g_r), g_1 ... g_r = 1.
+Export format: (d), (f), G_F: 4x4 matrices over Q(z), z = zeta8, rows separated by ";" (unitary for the standard Hermitian form); (e), Q(i): z8^s*w[j1 j2 ...] = zeta8^s s_j1 s_j2 ... in the simple reflections of E8 (Bourbaki labels; Cartan matrix C, invariant form C in root coordinates).
+
+[d-I#0.1] d-I, 12 points (10 reflections); special points:
+    position  2: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  7: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1,0,0,0;0,0,0,1;0,0,1,0;0,1,0,0] [0,-1/2*z-1/2*z^3,-1/2*z+1/2*z^3,0;1/2*z+1/2*z^3,0,0,1/2*z-1/2*z^3;-1/2*z+1/2*z^3,0,0,-1/2*z-1/2*z^3;0,1/2*z-1/2*z^3,1/2*z+1/2*z^3,0] [1/2,-1/2*z^2,1/2*z^2,-1/2;1/2*z^2,1/2,1/2,1/2*z^2;-1/2*z^2,1/2,1/2,-1/2*z^2;-1/2,-1/2*z^2,1/2*z^2,1/2] [1/2,-1/2,1/2*z^2,1/2*z^2;-1/2,1/2,1/2*z^2,1/2*z^2;-1/2*z^2,-1/2*z^2,1/2,-1/2;-1/2*z^2,-1/2*z^2,-1/2,1/2] [1,0,0,0;0,0,-1,0;0,-1,0,0;0,0,0,1] [0,1,0,0;1,0,0,0;0,0,1,0;0,0,0,1] [0,z,0,0;-z^3,0,0,0;0,0,0,-z;0,0,z^3,0] [-1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,1] [1/2,1/2*z^2,-1/2,-1/2*z^2;-1/2*z^2,1/2,-1/2*z^2,1/2;-1/2,1/2*z^2,1/2,-1/2*z^2;1/2*z^2,1/2,1/2*z^2,1/2] [1/2,-1/2*z^2,1/2*z^2,1/2;1/2*z^2,1/2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2,1/2*z^2;1/2,1/2*z^2,-1/2*z^2,1/2] [1/2,-1/2*z^2,1/2*z^2,1/2;1/2*z^2,1/2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2,1/2*z^2;1/2,1/2*z^2,-1/2*z^2,1/2] [1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2;1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 5+7/2*sqrt2 = (1+sqrt2)^3 * (sqrt2)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 11/32+15/64*sqrt2; same class: True
+
+[d-I#0.2] d-I, 12 points (10 reflections); special points:
+    position  1: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,-1/2*z+1/2*z^3,1/2*z+1/2*z^3,0;-1/2*z+1/2*z^3,0,0,1/2*z+1/2*z^3;-1/2*z-1/2*z^3,0,0,1/2*z-1/2*z^3;0,-1/2*z-1/2*z^3,1/2*z-1/2*z^3,0] [1/2,-1/2,-1/2,1/2;-1/2,1/2,-1/2,1/2;-1/2,-1/2,1/2,1/2;1/2,1/2,1/2,1/2] [0,0,0,-z^3;0,0,-z,0;0,z^3,0,0;z,0,0,0] [0,1,0,0;1,0,0,0;0,0,1,0;0,0,0,1] [1/2,1/2,-1/2,-1/2;1/2,1/2,1/2,1/2;-1/2,1/2,1/2,-1/2;-1/2,1/2,-1/2,1/2] [1/2,1/2,-1/2*z^2,1/2*z^2;1/2,1/2,1/2*z^2,-1/2*z^2;1/2*z^2,-1/2*z^2,1/2,1/2;-1/2*z^2,1/2*z^2,1/2,1/2] [0,-1,0,0;-1,0,0,0;0,0,1,0;0,0,0,1] [0,1,0,0;1,0,0,0;0,0,1,0;0,0,0,1] [1,0,0,0;0,1,0,0;0,0,0,-z^2;0,0,z^2,0] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2] [1/2,1/2,1/2*z^2,1/2*z^2;1/2,1/2,-1/2*z^2,-1/2*z^2;-1/2*z^2,1/2*z^2,1/2,-1/2;-1/2*z^2,1/2*z^2,-1/2,1/2] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 3/2+1*sqrt2 = (1+sqrt2)^2 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-II#1.1] d-II, 11 points (8 reflections); special points:
+    position  1: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  2: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  4: coset G31    spectrum (0_2,1/2_2)                              |C| = 256
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [-1/2*z+1/2*z^3,-1/2*z+1/2*z^3,0,0;-1/2*z+1/2*z^3,1/2*z-1/2*z^3,0,0;0,0,-1/2*z+1/2*z^3,-1/2*z+1/2*z^3;0,0,-1/2*z+1/2*z^3,1/2*z-1/2*z^3] [0,0,0,z^3;0,0,-z^3,0;0,z,0,0;-z,0,0,0] [1/2,1/2*z^2,1/2*z^2,1/2;-1/2*z^2,1/2,-1/2,1/2*z^2;-1/2*z^2,-1/2,1/2,1/2*z^2;1/2,-1/2*z^2,-1/2*z^2,1/2] [1/2,-1/2*z^2,-1/2*z^2,-1/2;1/2*z^2,-1/2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2,1/2*z^2;-1/2,-1/2*z^2,-1/2*z^2,1/2] [1,0,0,0;0,-1,0,0;0,0,1,0;0,0,0,1] [0,-1,0,0;-1,0,0,0;0,0,1,0;0,0,0,1] [0,0,0,1;0,1,0,0;0,0,1,0;1,0,0,0] [1/2,1/2,1/2*z^2,1/2*z^2;1/2,1/2,-1/2*z^2,-1/2*z^2;-1/2*z^2,1/2*z^2,1/2,-1/2;-1/2*z^2,1/2*z^2,-1/2,1/2] [1/2,-1/2*z^2,-1/2,1/2*z^2;1/2*z^2,1/2,1/2*z^2,1/2;-1/2,-1/2*z^2,1/2,1/2*z^2;-1/2*z^2,1/2,-1/2*z^2,1/2] [1,0,0,0;0,1,0,0;0,0,0,1;0,0,1,0] [0,0,0,1;0,1,0,0;0,0,1,0;1,0,0,0]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2 = 1 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1; same class: True
+
+[d-II#1.2] d-II, 11 points (8 reflections); special points:
+    position  2: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  6: coset G31    spectrum (0_2,1/2_2)                              |C| = 256
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2,-1/2,-1/2*z^2,-1/2*z^2;-1/2,1/2,-1/2*z^2,-1/2*z^2;1/2*z^2,1/2*z^2,1/2,-1/2;1/2*z^2,1/2*z^2,-1/2,1/2] [0,0,0,-z;0,0,z^3,0;0,-z,0,0;z^3,0,0,0] [1/2*z-1/2*z^3,1/2*z-1/2*z^3,0,0;1/2*z-1/2*z^3,-1/2*z+1/2*z^3,0,0;0,0,-1/2*z+1/2*z^3,-1/2*z+1/2*z^3;0,0,-1/2*z+1/2*z^3,1/2*z-1/2*z^3] [1/2,-1/2,1/2,-1/2;-1/2,1/2,1/2,-1/2;1/2,1/2,1/2,1/2;-1/2,-1/2,1/2,1/2] [1/2,1/2*z^2,-1/2*z^2,1/2;-1/2*z^2,1/2,1/2,1/2*z^2;1/2*z^2,1/2,1/2,-1/2*z^2;1/2,-1/2*z^2,1/2*z^2,1/2] [0,-1/2+1/2*z^2,1/2-1/2*z^2,0;-1/2-1/2*z^2,0,0,-1/2-1/2*z^2;1/2+1/2*z^2,0,0,-1/2-1/2*z^2;0,-1/2+1/2*z^2,-1/2+1/2*z^2,0] [1/2,-1/2*z^2,-1/2,-1/2*z^2;1/2*z^2,1/2,1/2*z^2,-1/2;-1/2,-1/2*z^2,1/2,-1/2*z^2;1/2*z^2,-1/2,1/2*z^2,1/2] [0,0,-z^2,0;0,1,0,0;z^2,0,0,0;0,0,0,1] [1,0,0,0;0,1,0,0;0,0,0,-z^2;0,0,z^2,0] [0,0,-z^2,0;0,1,0,0;z^2,0,0,0;0,0,0,1] [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/8 = 1 * (sqrt2)^-6
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-II#2.1] d-II, 11 points (8 reflections); special points:
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  6: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  7: coset G31    spectrum (0_2,1/2_2)                              |C| = 3072
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,0,0,1;0,1,0,0;0,0,1,0;1,0,0,0] [0,-z^2,0,0;z^2,0,0,0;0,0,1,0;0,0,0,1] [-1/2*z+1/2*z^3,0,0,-1/2*z+1/2*z^3;0,-1/2*z+1/2*z^3,-1/2*z+1/2*z^3,0;0,-1/2*z+1/2*z^3,1/2*z-1/2*z^3,0;-1/2*z+1/2*z^3,0,0,1/2*z-1/2*z^3] [1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2;1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2] [1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2;1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2] [-1/2*z+1/2*z^3,0,-1/2*z-1/2*z^3,0;0,1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3;1/2*z+1/2*z^3,0,1/2*z-1/2*z^3,0;0,1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3] [0,1,0,0;1,0,0,0;0,0,0,1;0,0,1,0] [1,0,0,0;0,1,0,0;0,0,0,1;0,0,1,0] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2] [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0] [1/2,1/2,-1/2*z^2,1/2*z^2;1/2,1/2,1/2*z^2,-1/2*z^2;1/2*z^2,-1/2*z^2,1/2,1/2;-1/2*z^2,1/2*z^2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/4+1/8*sqrt2 = (1+sqrt2)^1 * (sqrt2)^-5
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1+1/2*sqrt2; same class: True
+
+[d-II#2.2] d-II, 11 points (8 reflections); special points:
+    position  1: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  2: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  9: coset G31    spectrum (0_2,1/2_2)                              |C| = 3072
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,0,0,-z;0,0,-z,0;0,z^3,0,0;z^3,0,0,0] [-1/2*z+1/2*z^3,0,0,1/2*z+1/2*z^3;0,-1/2*z+1/2*z^3,1/2*z+1/2*z^3,0;0,-1/2*z-1/2*z^3,1/2*z-1/2*z^3,0;-1/2*z-1/2*z^3,0,0,1/2*z-1/2*z^3] [1/2,-1/2*z^2,1/2*z^2,-1/2;1/2*z^2,1/2,1/2,1/2*z^2;-1/2*z^2,1/2,1/2,-1/2*z^2;-1/2,-1/2*z^2,1/2*z^2,1/2] [1,0,0,0;0,0,0,z^2;0,0,1,0;0,-z^2,0,0] [1/2,-1/2,-1/2*z^2,-1/2*z^2;-1/2,1/2,-1/2*z^2,-1/2*z^2;1/2*z^2,1/2*z^2,1/2,-1/2;1/2*z^2,1/2*z^2,-1/2,1/2] [1,0,0,0;0,0,-1,0;0,-1,0,0;0,0,0,1] [1/2,1/2*z^2,-1/2*z^2,1/2;-1/2*z^2,1/2,1/2,1/2*z^2;1/2*z^2,1/2,1/2,-1/2*z^2;1/2,-1/2*z^2,1/2*z^2,1/2] [1/2,-1/2,-1/2*z^2,-1/2*z^2;-1/2,1/2,-1/2*z^2,-1/2*z^2;1/2*z^2,1/2*z^2,1/2,-1/2;1/2*z^2,1/2*z^2,-1/2,1/2] [1,0,0,0;0,-1,0,0;0,0,-1,0;0,0,0,1] [1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2;1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/18 = 1 * (sqrt2)^-2 * (3)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-II#3.1] d-II, 11 points (8 reflections); special points:
+    position  2: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  5: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  4: coset G31    spectrum (0_2,1/3,2/3)                            |C| = 144
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2,1/2,1/2*z^2,1/2*z^2;1/2,1/2,-1/2*z^2,-1/2*z^2;-1/2*z^2,1/2*z^2,1/2,-1/2;-1/2*z^2,1/2*z^2,-1/2,1/2] [-1/2*z+1/2*z^3,0,0,1/2*z+1/2*z^3;0,-1/2*z+1/2*z^3,-1/2*z-1/2*z^3,0;0,1/2*z+1/2*z^3,1/2*z-1/2*z^3,0;-1/2*z-1/2*z^3,0,0,1/2*z-1/2*z^3] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;1/2*z^2,-1/2*z^2,1/2*z^2,1/2*z^2;1/2*z^2,-1/2*z^2,-1/2*z^2,-1/2*z^2] [-1/2*z+1/2*z^3,0,-1/2*z-1/2*z^3,0;0,-1/2*z+1/2*z^3,0,1/2*z+1/2*z^3;1/2*z+1/2*z^3,0,1/2*z-1/2*z^3,0;0,-1/2*z-1/2*z^3,0,1/2*z-1/2*z^3] [1/2,-1/2,-1/2,1/2;-1/2,1/2,-1/2,1/2;-1/2,-1/2,1/2,1/2;1/2,1/2,1/2,1/2] [1,0,0,0;0,1,0,0;0,0,-1,0;0,0,0,1] [1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2;1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2] [1,0,0,0;0,1,0,0;0,0,-1,0;0,0,0,1] [1/2,1/2,1/2*z^2,1/2*z^2;1/2,1/2,-1/2*z^2,-1/2*z^2;-1/2*z^2,1/2*z^2,1/2,-1/2;-1/2*z^2,1/2*z^2,-1/2,1/2] [1/2,1/2,1/2*z^2,1/2*z^2;1/2,1/2,-1/2*z^2,-1/2*z^2;-1/2*z^2,1/2*z^2,1/2,-1/2;-1/2*z^2,1/2*z^2,-1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 7/8+1/2*sqrt2 = (1+sqrt2)^2 * (sqrt2)^-6 * p17[sqrt2=11]^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 5/32-1/16*sqrt2; same class: True
+
+[d-II#3.2] d-II, 11 points (8 reflections); special points:
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  6: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  4: coset G31    spectrum (0_2,1/3,2/3)                            |C| = 144
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1,0,0,0;0,0,1,0;0,1,0,0;0,0,0,1] [1/2,1/2*z^2,-1/2*z^2,1/2;-1/2*z^2,1/2,1/2,1/2*z^2;1/2*z^2,1/2,1/2,-1/2*z^2;1/2,-1/2*z^2,1/2*z^2,1/2] [1/2*z-1/2*z^3,0,1/2*z+1/2*z^3,0;0,1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3;-1/2*z-1/2*z^3,0,-1/2*z+1/2*z^3,0;0,1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3] [-1/2*z^2,-1/2*z^2,1/2,-1/2;-1/2,1/2,1/2*z^2,1/2*z^2;1/2,-1/2,1/2*z^2,1/2*z^2;-1/2*z^2,-1/2*z^2,-1/2,1/2] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [-1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3,0;0,1/2*z-1/2*z^3,0,-1/2*z+1/2*z^3;-1/2*z+1/2*z^3,0,1/2*z-1/2*z^3,0;0,-1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3] [1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2;1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2] [1/2,1/2,-1/2*z^2,1/2*z^2;1/2,1/2,1/2*z^2,-1/2*z^2;1/2*z^2,-1/2*z^2,1/2,1/2;-1/2*z^2,1/2*z^2,1/2,1/2] [1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2;1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2] [1/2,1/2,1/2*z^2,-1/2*z^2;1/2,1/2,-1/2*z^2,1/2*z^2;-1/2*z^2,1/2*z^2,1/2,1/2;1/2*z^2,-1/2*z^2,1/2,1/2] [1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2;1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/32 = 1 * (sqrt2)^-10
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-II#4.1] d-II, 11 points (8 reflections); special points:
+    position  4: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  5: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  1: coset G31    spectrum (0_2,1/4,3/4)                            |C| = 512
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1,0,0,0;0,1,0,0;0,0,z^2,0;0,0,0,-z^2] [1,0,0,0;0,0,z^2,0;0,-z^2,0,0;0,0,0,1] [1,0,0,0;0,0,-z^2,0;0,z^2,0,0;0,0,0,1] [0,1/2*z+1/2*z^3,0,1/2*z+1/2*z^3;-1/2*z-1/2*z^3,0,1/2*z+1/2*z^3,0;0,-1/2*z-1/2*z^3,0,1/2*z+1/2*z^3;-1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3,0] [-1/2*z+1/2*z^3,0,1/2*z+1/2*z^3,0;0,1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3;-1/2*z-1/2*z^3,0,1/2*z-1/2*z^3,0;0,1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3] [1/2,1/2,1/2*z^2,-1/2*z^2;1/2,1/2,-1/2*z^2,1/2*z^2;-1/2*z^2,1/2*z^2,1/2,1/2;1/2*z^2,-1/2*z^2,1/2,1/2] [1,0,0,0;0,-1,0,0;0,0,1,0;0,0,0,1] [1/2,1/2*z^2,1/2*z^2,-1/2;-1/2*z^2,1/2,-1/2,-1/2*z^2;-1/2*z^2,-1/2,1/2,-1/2*z^2;-1/2,1/2*z^2,1/2*z^2,1/2] [1/2,-1/2,-1/2*z^2,-1/2*z^2;-1/2,1/2,-1/2*z^2,-1/2*z^2;1/2*z^2,1/2*z^2,1/2,-1/2;1/2*z^2,1/2*z^2,-1/2,1/2] [1/2,1/2,-1/2*z^2,-1/2*z^2;1/2,1/2,1/2*z^2,1/2*z^2;1/2*z^2,-1/2*z^2,1/2,-1/2;1/2*z^2,-1/2*z^2,-1/2,1/2] [1/2,1/2,1/2*z^2,-1/2*z^2;1/2,1/2,-1/2*z^2,1/2*z^2;-1/2*z^2,1/2*z^2,1/2,1/2;1/2*z^2,-1/2*z^2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/4 = 1 * (sqrt2)^-4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1/2-1/4*sqrt2; same class: True
+
+[d-II#4.2] d-II, 11 points (8 reflections); special points:
+    position  4: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  6: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  1: coset G31    spectrum (0_2,1/4,3/4)                            |C| = 512
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2,1/2*z^2,-1/2,-1/2*z^2;1/2*z^2,1/2,1/2*z^2,1/2;-1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,-1/2*z^2,1/2] [1/2,1/2*z^2,1/2*z^2,1/2;-1/2*z^2,1/2,-1/2,1/2*z^2;-1/2*z^2,-1/2,1/2,1/2*z^2;1/2,-1/2*z^2,-1/2*z^2,1/2] [1/2,1/2,-1/2*z^2,1/2*z^2;1/2,1/2,1/2*z^2,-1/2*z^2;1/2*z^2,-1/2*z^2,1/2,1/2;-1/2*z^2,1/2*z^2,1/2,1/2] [0,0,-1/2*z-1/2*z^3,-1/2*z+1/2*z^3;0,0,1/2*z-1/2*z^3,1/2*z+1/2*z^3;1/2*z+1/2*z^3,1/2*z-1/2*z^3,0,0;-1/2*z+1/2*z^3,-1/2*z-1/2*z^3,0,0] [1/2,1/2*z^2,1/2,1/2*z^2;-1/2*z^2,1/2,1/2*z^2,-1/2;1/2,-1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,-1/2,1/2*z^2,1/2] [0,0,-z^3,0;0,0,0,z^3;z,0,0,0;0,-z,0,0] [1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2;1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2] [0,1,0,0;1,0,0,0;0,0,1,0;0,0,0,1] [1,0,0,0;0,0,-z^2,0;0,z^2,0,0;0,0,0,1] [-1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,1] [0,0,-z^2,0;0,1,0,0;z^2,0,0,0;0,0,0,1]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2 = 1 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-III#5.1] d-III, 11 points (9 reflections); special points:
+    position  1: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  7: coset z8.G31 spectrum (0,1/4,1/2,3/4)                          |C| = 32
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2*z-1/2*z^3,0,0,-1/2*z+1/2*z^3;0,1/2*z-1/2*z^3,1/2*z-1/2*z^3,0;0,1/2*z-1/2*z^3,-1/2*z+1/2*z^3,0;-1/2*z+1/2*z^3,0,0,-1/2*z+1/2*z^3] [1,0,0,0;0,-1,0,0;0,0,1,0;0,0,0,1] [1/2,-1/2*z^2,-1/2,1/2*z^2;1/2*z^2,1/2,1/2*z^2,1/2;-1/2,-1/2*z^2,1/2,1/2*z^2;-1/2*z^2,1/2,-1/2*z^2,1/2] [0,0,z^2,0;0,1,0,0;-z^2,0,0,0;0,0,0,1] [1/2,-1/2,1/2,-1/2;-1/2,1/2,1/2,-1/2;1/2,1/2,1/2,1/2;-1/2,-1/2,1/2,1/2] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [0,0,0,-z;-z^3,0,0,0;0,-z^3,0,0;0,0,-z,0] [1/2,1/2*z^2,1/2,1/2*z^2;-1/2*z^2,1/2,1/2*z^2,-1/2;1/2,-1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,-1/2,1/2*z^2,1/2] [1/2,1/2*z^2,-1/2,-1/2*z^2;-1/2*z^2,1/2,-1/2*z^2,1/2;-1/2,1/2*z^2,1/2,-1/2*z^2;1/2*z^2,1/2,1/2*z^2,1/2] [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0] [1/2,1/2,1/2*z^2,1/2*z^2;1/2,1/2,-1/2*z^2,-1/2*z^2;-1/2*z^2,1/2*z^2,1/2,-1/2;-1/2*z^2,1/2*z^2,-1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1-1/2*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1/8-1/16*sqrt2; same class: True
+
+[d-III#5.2] d-III, 11 points (9 reflections); special points:
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  4: coset z8.G31 spectrum (0,1/4,1/2,3/4)                          |C| = 32
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2,1/2*z^2,-1/2,-1/2*z^2;-1/2*z^2,1/2,-1/2*z^2,1/2;-1/2,1/2*z^2,1/2,-1/2*z^2;1/2*z^2,1/2,1/2*z^2,1/2] [1,0,0,0;0,1,0,0;0,0,0,-z^2;0,0,z^2,0] [-1/2*z+1/2*z^3,-1/2*z-1/2*z^3,0,0;1/2*z+1/2*z^3,1/2*z-1/2*z^3,0,0;0,0,1/2*z-1/2*z^3,1/2*z+1/2*z^3;0,0,-1/2*z-1/2*z^3,-1/2*z+1/2*z^3] [-1/2*z^3,-1/2*z,-1/2*z^3,1/2*z;-1/2*z^3,-1/2*z,1/2*z^3,-1/2*z;1/2*z^3,-1/2*z,1/2*z^3,1/2*z;-1/2*z^3,1/2*z,1/2*z^3,1/2*z] [1/2,-1/2*z^2,-1/2*z^2,-1/2;1/2*z^2,1/2,-1/2,1/2*z^2;1/2*z^2,-1/2,1/2,1/2*z^2;-1/2,-1/2*z^2,-1/2*z^2,1/2] [0,1,0,0;1,0,0,0;0,0,1,0;0,0,0,1] [1/2,-1/2,1/2*z^2,-1/2*z^2;-1/2,1/2,1/2*z^2,-1/2*z^2;-1/2*z^2,-1/2*z^2,1/2,1/2;1/2*z^2,1/2*z^2,1/2,1/2] [1/2,-1/2,1/2*z^2,1/2*z^2;-1/2,1/2,1/2*z^2,1/2*z^2;-1/2*z^2,-1/2*z^2,1/2,-1/2;-1/2*z^2,-1/2*z^2,-1/2,1/2] [1,0,0,0;0,0,0,1;0,0,1,0;0,1,0,0] [1/2,1/2,-1/2,-1/2;1/2,1/2,1/2,1/2;-1/2,1/2,1/2,-1/2;-1/2,1/2,-1/2,1/2] [1/2,1/2*z^2,1/2*z^2,-1/2;-1/2*z^2,1/2,-1/2,-1/2*z^2;-1/2*z^2,-1/2,1/2,-1/2*z^2;-1/2,1/2*z^2,1/2*z^2,1/2]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/4-1/8*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^-5
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-III#6.1] d-III, 11 points (9 reflections); special points:
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  2: coset z8.G31 spectrum (0,1/4,1/2,3/4)                          |C| = 64
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1,0,0,0;0,0,1,0;0,1,0,0;0,0,0,1] [1/2*z^3,-1/2*z,1/2*z,1/2*z^3;1/2*z,-1/2*z^3,1/2*z^3,1/2*z;1/2*z,-1/2*z^3,-1/2*z^3,-1/2*z;-1/2*z^3,1/2*z,1/2*z,1/2*z^3] [-1/2*z+1/2*z^3,1/2*z-1/2*z^3,0,0;1/2*z-1/2*z^3,1/2*z-1/2*z^3,0,0;0,0,1/2*z-1/2*z^3,1/2*z-1/2*z^3;0,0,1/2*z-1/2*z^3,-1/2*z+1/2*z^3] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2] [1/2,1/2*z^2,1/2,1/2*z^2;-1/2*z^2,1/2,1/2*z^2,-1/2;1/2,-1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,-1/2,1/2*z^2,1/2] [1,0,0,0;0,1,0,0;0,0,-1,0;0,0,0,1] [1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,-1] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [1/2,1/2,-1/2,-1/2;1/2,1/2,1/2,1/2;-1/2,1/2,1/2,-1/2;-1/2,1/2,-1/2,1/2] [1,0,0,0;0,0,0,1;0,0,1,0;0,1,0,0] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2-1*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1/2+1/4*sqrt2; same class: True
+
+[d-III#6.2] d-III, 11 points (9 reflections); special points:
+    position  4: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  2: coset z8.G31 spectrum (0,1/4,1/2,3/4)                          |C| = 64
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1,0,0,0;0,0,0,1;0,0,1,0;0,1,0,0] [1/2*z^3,-1/2*z^3,-1/2*z,1/2*z;-1/2*z^3,-1/2*z^3,-1/2*z,-1/2*z;-1/2*z,-1/2*z,-1/2*z^3,-1/2*z^3;1/2*z,-1/2*z,-1/2*z^3,1/2*z^3] [0,0,0,1;0,1,0,0;0,0,1,0;1,0,0,0] [0,-z^3,0,0;z,0,0,0;0,0,0,-z;0,0,z^3,0] [1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,-1] [1/2,-1/2*z^2,1/2,-1/2*z^2;1/2*z^2,1/2,-1/2*z^2,-1/2;1/2,1/2*z^2,1/2,1/2*z^2;1/2*z^2,-1/2,-1/2*z^2,1/2] [0,-1,0,0;-1,0,0,0;0,0,1,0;0,0,0,1] [1,0,0,0;0,0,-z^2,0;0,z^2,0,0;0,0,0,1] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1] [0,0,0,-z^2;0,1,0,0;0,0,1,0;z^2,0,0,0] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2-1*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-III#7.1] d-III, 11 points (9 reflections); special points:
+    position  2: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  6: coset z8.G31 spectrum (0,1/8,1/2,7/8)                          |C| = 128
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,0,0,-z^2;0,1,0,0;0,0,1,0;z^2,0,0,0] [-1/2*z+1/2*z^3,0,0,1/2*z+1/2*z^3;0,1/2*z-1/2*z^3,-1/2*z-1/2*z^3,0;0,1/2*z+1/2*z^3,-1/2*z+1/2*z^3,0;-1/2*z-1/2*z^3,0,0,1/2*z-1/2*z^3] [1,0,0,0;0,0,0,-1;0,0,1,0;0,-1,0,0] [-1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,1] [0,0,0,z^2;0,1,0,0;0,0,1,0;-z^2,0,0,0] [0,-1/2*z-1/2*z^3,1/2*z-1/2*z^3,0;1/2*z+1/2*z^3,0,0,1/2*z-1/2*z^3;0,1/2*z+1/2*z^3,1/2*z-1/2*z^3,0;-1/2*z-1/2*z^3,0,0,1/2*z-1/2*z^3] [1/2,1/2,1/2*z^2,-1/2*z^2;1/2,1/2,-1/2*z^2,1/2*z^2;-1/2*z^2,1/2*z^2,1/2,1/2;1/2*z^2,-1/2*z^2,1/2,1/2] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1] [1/2,1/2*z^2,-1/2*z^2,1/2;-1/2*z^2,1/2,1/2,1/2*z^2;1/2*z^2,1/2,1/2,-1/2*z^2;1/2,-1/2*z^2,1/2*z^2,1/2] [0,0,0,z^2;0,1,0,0;0,0,1,0;-z^2,0,0,0] [1,0,0,0;0,1,0,0;0,0,0,-z^2;0,0,z^2,0]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 3-2*sqrt2 = (1+sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 3/2-1*sqrt2; same class: True
+
+[d-III#7.2] d-III, 11 points (9 reflections); special points:
+    position  4: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  3: coset z8.G31 spectrum (0,1/8,1/2,7/8)                          |C| = 128
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2,1/2*z^2,-1/2*z^2,-1/2;-1/2*z^2,1/2,1/2,-1/2*z^2;1/2*z^2,1/2,1/2,1/2*z^2;-1/2,1/2*z^2,-1/2*z^2,1/2] [1,0,0,0;0,0,-z^2,0;0,z^2,0,0;0,0,0,1] [-1/2*z^3,1/2*z^3,-1/2*z^3,1/2*z^3;-1/2*z,1/2*z,1/2*z,-1/2*z;-1/2*z^3,-1/2*z^3,-1/2*z^3,-1/2*z^3;-1/2*z,-1/2*z,1/2*z,1/2*z] [1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3,0;0,-1/2*z+1/2*z^3,0,-1/2*z-1/2*z^3;1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3,0;0,1/2*z+1/2*z^3,0,1/2*z-1/2*z^3] [1,0,0,0;0,1,0,0;0,0,0,-1;0,0,-1,0] [1/2,1/2*z^2,1/2*z^2,-1/2;-1/2*z^2,1/2,-1/2,-1/2*z^2;-1/2*z^2,-1/2,1/2,-1/2*z^2;-1/2,1/2*z^2,1/2*z^2,1/2] [0,0,z^2,0;0,1,0,0;-z^2,0,0,0;0,0,0,1] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1] [1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2;1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1] [1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2;1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2-1/4*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^-3
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[d-III#8.1] d-III, 11 points (9 reflections); special points:
+    position  3: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  1: coset z8.G31 spectrum (0,3/8,1/2,5/8)                          |C| = 128
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,-1/2*z+1/2*z^3,1/2*z-1/2*z^3,0;-1/2*z+1/2*z^3,0,0,-1/2*z+1/2*z^3;0,-1/2*z+1/2*z^3,-1/2*z+1/2*z^3,0;1/2*z-1/2*z^3,0,0,-1/2*z+1/2*z^3] [1/2,-1/2,-1/2,-1/2;-1/2,1/2,-1/2,-1/2;-1/2,-1/2,1/2,-1/2;-1/2,-1/2,-1/2,1/2] [-1/2*z+1/2*z^3,-1/2*z+1/2*z^3,0,0;-1/2*z+1/2*z^3,1/2*z-1/2*z^3,0,0;0,0,1/2*z-1/2*z^3,-1/2*z+1/2*z^3;0,0,-1/2*z+1/2*z^3,-1/2*z+1/2*z^3] [1/2,-1/2,-1/2,-1/2;-1/2,1/2,-1/2,-1/2;-1/2,-1/2,1/2,-1/2;-1/2,-1/2,-1/2,1/2] [1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2;1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2] [1/2,-1/2,1/2,-1/2;-1/2,1/2,1/2,-1/2;1/2,1/2,1/2,1/2;-1/2,-1/2,1/2,1/2] [1/2,-1/2,-1/2*z^2,1/2*z^2;-1/2,1/2,-1/2*z^2,1/2*z^2;1/2*z^2,1/2*z^2,1/2,1/2;-1/2*z^2,-1/2*z^2,1/2,1/2] [1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2;1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2;1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2] [1/2,1/2,-1/2*z^2,1/2*z^2;1/2,1/2,1/2*z^2,-1/2*z^2;1/2*z^2,-1/2*z^2,1/2,1/2;-1/2*z^2,1/2*z^2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/16 = 1 * (sqrt2)^-8
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2; same class: True
+
+[d-III#8.2] d-III, 11 points (9 reflections); special points:
+    position  5: coset z8.G31 spectrum (0_2,1/2_2)                              |C| = 384
+    position  2: coset z8.G31 spectrum (0,3/8,1/2,5/8)                          |C| = 128
+  generation of G'' (order 92160) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [1/2,1/2,-1/2*z^2,-1/2*z^2;1/2,1/2,1/2*z^2,1/2*z^2;1/2*z^2,-1/2*z^2,1/2,-1/2;1/2*z^2,-1/2*z^2,-1/2,1/2] [-1/2*z+1/2*z^3,0,1/2*z-1/2*z^3,0;-1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3,0;0,1/2*z+1/2*z^3,0,-1/2*z-1/2*z^3;0,-1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3] [1/2,1/2*z^2,1/2*z^2,1/2;-1/2*z^2,1/2,-1/2,1/2*z^2;-1/2*z^2,-1/2,1/2,1/2*z^2;1/2,-1/2*z^2,-1/2*z^2,1/2] [1/2,-1/2,-1/2,1/2;-1/2,1/2,-1/2,1/2;-1/2,-1/2,1/2,1/2;1/2,1/2,1/2,1/2] [-1/2*z+1/2*z^3,0,0,-1/2*z+1/2*z^3;0,1/2*z-1/2*z^3,1/2*z-1/2*z^3,0;0,1/2*z-1/2*z^3,-1/2*z+1/2*z^3,0;-1/2*z+1/2*z^3,0,0,1/2*z-1/2*z^3] [1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2;1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2] [1/2,1/2*z^2,1/2*z^2,1/2;-1/2*z^2,1/2,-1/2,1/2*z^2;-1/2*z^2,-1/2,1/2,1/2*z^2;1/2,-1/2*z^2,-1/2*z^2,1/2] [1/2,-1/2,1/2*z^2,1/2*z^2;-1/2,1/2,1/2*z^2,1/2*z^2;-1/2*z^2,-1/2*z^2,1/2,-1/2;-1/2*z^2,-1/2*z^2,-1/2,1/2] [1/2,-1/2*z^2,1/2,1/2*z^2;1/2*z^2,1/2,-1/2*z^2,1/2;1/2,1/2*z^2,1/2,-1/2*z^2;-1/2*z^2,1/2,1/2*z^2,1/2] [1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,-1] [1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,-1]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 3/8-1/4*sqrt2 = (1+sqrt2)^-2 * (sqrt2)^-6
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-I#9.1] e-I, 12 points (10 reflections); special points:
+    position  3: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  4: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[34543] z8^0*w[65432456713456245341324567876543245671345624534132456] z8^1*w[6534132456787654324567134562453413245678341324567245654132454321] z8^3*w[1324567843245671345624534132456786713456245341324567654324562453413245432421] z8^0*w[13431] z8^0*w[76245341324567876543245671342] z8^0*w[676] z8^0*w[343] z8^0*w[67456245341324567876543245671345624] z8^0*w[6245341324567654324561342] z8^0*w[4562453413245678765432456134524] z8^0*w[67456245341324567876543245671345624]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 9 = 1 * (3)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2-1*sqrt2; same class: True
+
+[e-I#9.2] e-I, 12 points (10 reflections); special points:
+    position  3: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  1: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^3*w[567134562453413245678765432456713456245341324567867324565242] z8^0*w[562453413245676543245613452] z8^1*w[1324567876543245671345624534132456787645341324567653413245613454324132] z8^0*w[67876] z8^0*w[134565431] z8^0*w[7654324567134562453413245678765432456713456245341324567] z8^0*w[456787654] z8^0*w[65432456713456245341324567876543245671345624534132456] z8^0*w[34132456765432413] z8^0*w[75645341324567876543245671345] z8^0*w[4562453413245678765432456134524] z8^0*w[345671345624534132456787654324567134562453413]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1 = 1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-II#10.1] e-II, 11 points (8 reflections); special points:
+    position  1: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  2: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 0      spectrum (0_6,1/2_2)                              |C| = 737280
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^1*w[345678245671345624534132456786453413245673413245613245132431] z8^3*w[8654324567134562453413245678541324567453413245643245324131] z8^0*w[13456787654131] z8^0*w[341324565432413] z8^0*w[675624534132456787654324567134562] z8^0*w[432454324] z8^0*w[432454324] z8^0*w[456787654] z8^0*w[132454321] z8^0*w[1324321] z8^0*w[432454324]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1-2/3*sqrt2 = (1+sqrt2)^-2 * (3)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 12+8*sqrt2; same class: True
+
+[e-II#10.2] e-II, 11 points (8 reflections); special points:
+    position  3: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  5: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  9: coset 0      spectrum (0_6,1/2_2)                              |C| = 737280
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[345671345624534132456787654324567134562453413] z8^0*w[34567876543] z8^1*w[41324567876543245671345624534132456787624534132456754132456534132454324132] z8^0*w[3413245678765432413] z8^3*w[5341324567867562453413245675413245643245] z8^0*w[24542] z8^0*w[413245676543241] z8^0*w[2456734562453413245678765432456713456245342] z8^0*w[432456784324567134562453413245678134567245634132454324] z8^0*w[453413245676543245134] z8^0*w[32456713456245341324567876543245671345624534132]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 3-3/2*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^-1 * (3)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-II#11.1] e-II, 11 points (8 reflections); special points:
+    position  2: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  4: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  7: coset 0      spectrum (0_6,1/3,2/3)                            |C| = 1244160
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[5413245678765432451] z8^1*w[678543245671345624534132456784324567534132456324513432] z8^0*w[32456765432] z8^3*w[83456713456245341324567876534132456713456453413245413243] z8^0*w[45654] z8^0*w[6543245678765432456] z8^0*w[4567876542] z8^0*w[242] z8^0*w[132454321] z8^0*w[64534132456765432456134] z8^0*w[132454321]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1 = 1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 5/3+7/6*sqrt2; same class: True
+
+[e-II#11.2] e-II, 11 points (8 reflections); special points:
+    position  2: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  1: coset 0      spectrum (0_6,1/3,2/3)                            |C| = 1244160
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[1345624534132456787654324561345431] z8^1*w[56783456713456245341324567843245675641324541324131] z8^3*w[6783245671345624534132456783456754132456541324513421] z8^0*w[432456787654324] z8^0*w[432456787654324] z8^0*w[131] z8^0*w[54132456765432451] z8^0*w[432456787654324] z8^0*w[131] z8^0*w[6245341324567654324561342] z8^0*w[45673456245341324567876543245671345624534]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 6-4*sqrt2 = (1+sqrt2)^-2 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#12.1] e-III, 11 points (9 reflections); special points:
+    position  2: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 3      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 64
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[1] z8^1*w[54132456785432456713456245341324567867456245341324567564534132456345341321] z8^3*w[6534132456787654324567134562453413245678567456245341324567564132421] z8^0*w[4562453413245678765432456134524] z8^0*w[764534132456787654324567134] z8^0*w[7653413245678765432456713] z8^0*w[534132456787654324513] z8^0*w[562453413245676543245613452] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[13456765431] z8^0*w[56245341324567876543245613452]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1+1/2*sqrt2 = (1+sqrt2)^1 * (sqrt2)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 3+2*sqrt2; same class: True
+
+[e-III#12.2] e-III, 11 points (9 reflections); special points:
+    position  1: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  6: coset 3      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 64
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^1*w[87654132456786756453413245675341324513] z8^0*w[765432456787654324567] z8^0*w[6453413245678765432456134] z8^0*w[65432456765432456] z8^0*w[34543] z8^3*w[534132456787624534132456764534132456534132454] z8^0*w[6245341324567654324561342] z8^0*w[1324567654321] z8^0*w[3245678765432] z8^0*w[65432456765432456] z8^0*w[345676543]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 23/2-7*sqrt2 = (1+sqrt2)^-2 * (sqrt2)^-2 * p137[sqrt2=31]^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#13.1] e-III, 11 points (9 reflections); special points:
+    position  3: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  8: coset 3      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 256
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[564534132456787654324561345] z8^0*w[54132456765432451] z8^1*w[34562453413245678456734562453413245672456134513413] z8^0*w[567345624534132456787654324567134562453] z8^0*w[562453413245676543245613452] z8^0*w[32456713456245341324567876543245671345624534132] z8^0*w[6543245678765432456] z8^3*w[64534132456786543245671345624534132456784567134562453413245654324513413] z8^0*w[671345624534132456787654324567134562431] z8^0*w[4562453413245678765432456134524] z8^0*w[1]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 12+8*sqrt2 = (1+sqrt2)^2 * (sqrt2)^4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2-1*sqrt2; same class: True
+
+[e-III#13.2] e-III, 11 points (9 reflections); special points:
+    position  5: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  2: coset 3      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 256
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[5674562453413245678765432456713456245] z8^3*w[34132456787345624534132456432453242] z8^0*w[7654324567134562453413245678765432456713456245341324567] z8^0*w[543245676543245] z8^1*w[7134562453413245678534132456413245413243] z8^0*w[541324565432451] z8^0*w[245341324565432451342] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[34132456765432413] z8^0*w[34132456765432413]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1+1/2*sqrt2 = (1+sqrt2)^1 * (sqrt2)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#14.1] e-III, 11 points (9 reflections); special points:
+    position  1: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  4: coset 3      spectrum (0,1/24,1/4,3/8,1/2,17/24,3/4,7/8)       |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^1*w[56787654324567134562453413245678765341324567134562453413245632453243] z8^0*w[2456734562453413245678765432456713456245342] z8^0*w[7653413245678765432456713] z8^3*w[34567865341324567541324563413] z8^0*w[345676543] z8^0*w[3245678765432] z8^0*w[345671345624534132456787654324567134562453413] z8^0*w[624534132456787654324561342] z8^0*w[13456245341324567876543245613452431] z8^0*w[6541324567654324561] z8^0*w[13456245341324567876543245613452431]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 9/17-3/34*sqrt2; same class: True
+
+[e-III#14.2] e-III, 11 points (9 reflections); special points:
+    position  2: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  8: coset 3      spectrum (0,1/24,1/4,3/8,1/2,17/24,3/4,7/8)       |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[1324321] z8^1*w[653413245678654324567134562453413245678624534132456724534132456432451324] z8^0*w[8] z8^0*w[13456245341324567876543245613452431] z8^0*w[4562453413245678765432456134524] z8^0*w[567345624534132456787654324567134562453] z8^0*w[7] z8^3*w[83245674324561324513432] z8^0*w[76541324567876543245671] z8^0*w[6453413245678765432456134] z8^0*w[245341324565432451342]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 5-7/2*sqrt2 = (1+sqrt2)^-3 * (sqrt2)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#15.1] e-III, 11 points (9 reflections); special points:
+    position  2: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 3      spectrum (0,5/24,1/4,3/8,1/2,13/24,3/4,7/8)       |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[2] z8^1*w[87645341324567841324567562453413245653413241] z8^3*w[34567854324567134562453413245678567654324562453413245134131] z8^0*w[6] z8^0*w[34543] z8^0*w[671345624534132456787654324567134562431] z8^0*w[34132456765432413] z8^0*w[53413245654324513] z8^0*w[541324565432451] z8^0*w[671345624534132456787654324567134562431] z8^0*w[7654324567134562453413245678765432456713456245341324567]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1+1/2*sqrt2 = (1+sqrt2)^1 * (sqrt2)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2-1*sqrt2; same class: True
+
+[e-III#15.2] e-III, 11 points (9 reflections); special points:
+    position  1: coset 1      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  4: coset 3      spectrum (0,5/24,1/4,3/8,1/2,13/24,3/4,7/8)       |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^1*w[453413245678654324567134562453413245678764534132456734132456432453241321] z8^0*w[876543245671345624534132456787654324567134562453413245678] z8^0*w[3456543] z8^3*w[834567134562453413245678675624534132456132453413241] z8^0*w[453413245676543245134] z8^0*w[6543245678765432456] z8^0*w[13456765431] z8^0*w[543245676543245] z8^0*w[65341324567876543245613] z8^0*w[65341324567876543245613] z8^0*w[2453413245678765432451342]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/4 = 1 * (sqrt2)^-4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#16.1] e-III, 11 points (9 reflections); special points:
+    position  4: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  7: coset 1      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 64
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[675624534132456787654324567134562] z8^0*w[764534132456787654324567134] z8^0*w[541324565432451] z8^3*w[654132456786543245671345624534132456782453413245675634532421] z8^0*w[765432456787654324567] z8^0*w[1324321] z8^1*w[6543245678765432456713456245341324567845624534132456753413245653413245241] z8^0*w[6541324567654324561] z8^0*w[345671345624534132456787654324567134562453413] z8^0*w[13245654321] z8^0*w[13245654321]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 34-24*sqrt2 = (1+sqrt2)^-4 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 10-7*sqrt2; same class: True
+
+[e-III#16.2] e-III, 11 points (9 reflections); special points:
+    position  1: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  4: coset 1      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 64
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^3*w[65432456713456245341324567834132456754324562454131] z8^0*w[54324567876543245] z8^0*w[65341324567876543245613] z8^1*w[843245671345624534132456785673456245341324567341324565341324513241321] z8^0*w[4534132456543245134] z8^0*w[654132456787654324561] z8^0*w[5678765] z8^0*w[3413245678765432413] z8^0*w[343] z8^0*w[3245678765432] z8^0*w[787]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#17.1] e-III, 11 points (9 reflections); special points:
+    position  1: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  4: coset 1      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 256
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^3*w[65432456785674562453413245672456453413245421] z8^0*w[4] z8^0*w[64534132456765432456134] z8^1*w[6534132456787654324567134562453413245678674324565413245341324] z8^0*w[6245341324567654324561342] z8^0*w[3245432] z8^0*w[6] z8^0*w[65432456713456245341324567876543245671345624534132456] z8^0*w[245676542] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[65432456713456245341324567876543245671345624534132456]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 12+8*sqrt2 = (1+sqrt2)^2 * (sqrt2)^4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 12+8*sqrt2; same class: True
+
+[e-III#17.2] e-III, 11 points (9 reflections); special points:
+    position  4: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  1: coset 1      spectrum (0,1/8,1/4,3/8,1/2,5/8,3/4,7/8)          |C| = 256
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^1*w[5432456734564132453413241] z8^0*w[6453413245678765432456134] z8^0*w[6541324567654324561] z8^3*w[876543245678324567345653413245432431] z8^0*w[564534132456787654324561345] z8^0*w[75645341324567876543245671345] z8^0*w[7] z8^0*w[564534132456787654324561345] z8^0*w[41324567876543241] z8^0*w[7653413245678765432456713] z8^0*w[67456245341324567876543245671345624]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 3+1/2*sqrt2 = (1+sqrt2)^1 * (sqrt2)^-1 * p17[sqrt2=11]^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#18.1] e-III, 11 points (9 reflections); special points:
+    position  5: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 1      spectrum (0,1/8,1/4,11/24,1/2,5/8,3/4,19/24)      |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[6453413245678765432456134] z8^0*w[76541324567876543245671] z8^1*w[567834567134562453413245678765341324567624534132454132432] z8^0*w[4324567654324] z8^3*w[5432456785432456713456245341324567843245671345624534132456761324513243] z8^0*w[41324543241] z8^0*w[2456542] z8^0*w[3456245341324567654324561345243] z8^0*w[4534132456543245134] z8^0*w[32456765432] z8^0*w[56765]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 6/5+4/5*sqrt2 = (1+sqrt2)^2 * (sqrt2)^2 * (5)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2+1*sqrt2; same class: True
+
+[e-III#18.2] e-III, 11 points (9 reflections); special points:
+    position  2: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 1      spectrum (0,1/8,1/4,11/24,1/2,5/8,3/4,19/24)      |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[6543245678765432456] z8^3*w[78675645341324567856245341324567245341324561324513] z8^1*w[6784534132456732456453241] z8^0*w[4324567134562453413245678765432456713456245341324] z8^0*w[34543] z8^0*w[13245654321] z8^0*w[676] z8^0*w[3245432] z8^0*w[7134562453413245678765432456713452431] z8^0*w[13245654321] z8^0*w[13245654321]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 13-13/2*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^-1 * (13)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[e-III#19.1] e-III, 11 points (9 reflections); special points:
+    position  5: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  1: coset 1      spectrum (0,1/8,1/4,7/24,1/2,5/8,3/4,23/24)       |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^1*w[56783456713456245341324567824534132456754132456341324513243] z8^0*w[345671345624534132456787654324567134562453413] z8^0*w[413245676543241] z8^0*w[453413245676543245134] z8^3*w[134562453413245678654324567134562453413245678675624534132456724563413242] z8^0*w[5413245678765432451] z8^0*w[4132456543241] z8^0*w[4132456543241] z8^0*w[4132456543241] z8^0*w[45624534132456765432456134524] z8^0*w[3413245432413]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 7+4*sqrt2; same class: True
+
+[e-III#19.2] e-III, 11 points (9 reflections); special points:
+    position  1: coset 3      spectrum (0_2,1/4_2,1/2_2,3/4_2)                  |C| = 768
+    position  3: coset 1      spectrum (0,1/8,1/4,7/24,1/2,5/8,3/4,23/24)       |C| = 192
+  generation of G'' (order 2786918400) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^3*w[4567843245671345624534132456783245676541324563245342] z8^0*w[745624534132456787654324567134524] z8^1*w[245341324567876541324567654132456543245324132] z8^0*w[13456765431] z8^0*w[3] z8^0*w[543245671345624534132456787654324567134562453413245] z8^0*w[65432456765432456] z8^0*w[453413245676543245134] z8^0*w[67876] z8^0*w[764534132456787654324567134] z8^0*w[341324565432413]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 27-18*sqrt2 = (1+sqrt2)^-2 * (3)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[f#20.1] f, 11 points (8 reflections); special points:
+    position  1: coset iW     spectrum (0_2,1/2_2)                              |C| = 384
+    position  2: coset itauW  spectrum (0_2,1/2_2)                              |C| = 192
+    position  3: coset tauW   spectrum (0_2,1/2_2)                              |C| = 64
+  generation of G'' (order 4608) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,0,z^2,0;0,0,0,z^2;-z^2,0,0,0;0,-z^2,0,0] [0,0,1/2*z+1/2*z^3,-1/2*z-1/2*z^3;0,0,-1/2*z-1/2*z^3,-1/2*z-1/2*z^3;-1/2*z-1/2*z^3,1/2*z+1/2*z^3,0,0;1/2*z+1/2*z^3,1/2*z+1/2*z^3,0,0] [1/2*z-1/2*z^3,0,-1/2*z+1/2*z^3,0;0,1/2*z-1/2*z^3,0,-1/2*z+1/2*z^3;-1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3,0;0,-1/2*z+1/2*z^3,0,-1/2*z+1/2*z^3] [1,0,0,0;0,1,0,0;0,0,0,-1;0,0,-1,0] [1,0,0,0;0,0,0,-1;0,0,1,0;0,-1,0,0] [1,0,0,0;0,1,0,0;0,0,0,-1;0,0,-1,0] [1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2;1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2] [0,0,0,1;0,1,0,0;0,0,1,0;1,0,0,0] [1,0,0,0;0,-1,0,0;0,0,1,0;0,0,0,1] [1,0,0,0;0,0,-1,0;0,-1,0,0;0,0,0,1] [1/2,1/2,-1/2,1/2;1/2,1/2,1/2,-1/2;-1/2,1/2,1/2,1/2;1/2,-1/2,1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2-1/4*sqrt2 = (1+sqrt2)^-1 * (sqrt2)^-3
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  braid-moved copy (30 random Hurwitz moves): delta_F = 3/4-1/2*sqrt2; same class: True
+
+[f#20.2] f, 11 points (8 reflections); special points:
+    position  3: coset iW     spectrum (0_2,1/2_2)                              |C| = 384
+    position  1: coset itauW  spectrum (0_2,1/2_2)                              |C| = 192
+    position  4: coset tauW   spectrum (0_2,1/2_2)                              |C| = 64
+  generation of G'' (order 4608) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,1/2*z+1/2*z^3,-1/2*z-1/2*z^3,0;-1/2*z-1/2*z^3,0,0,-1/2*z-1/2*z^3;1/2*z+1/2*z^3,0,0,-1/2*z-1/2*z^3;0,1/2*z+1/2*z^3,1/2*z+1/2*z^3,0] [1/2,-1/2,-1/2,1/2;-1/2,1/2,-1/2,1/2;-1/2,-1/2,1/2,1/2;1/2,1/2,1/2,1/2] [0,0,0,z^2;0,0,-z^2,0;0,z^2,0,0;-z^2,0,0,0] [-1/2*z+1/2*z^3,0,0,1/2*z-1/2*z^3;0,-1/2*z+1/2*z^3,-1/2*z+1/2*z^3,0;0,-1/2*z+1/2*z^3,1/2*z-1/2*z^3,0;1/2*z-1/2*z^3,0,0,1/2*z-1/2*z^3] [1,0,0,0;0,0,-1,0;0,-1,0,0;0,0,0,1] [1,0,0,0;0,0,1,0;0,1,0,0;0,0,0,1] [0,0,-1,0;0,1,0,0;-1,0,0,0;0,0,0,1] [1,0,0,0;0,0,-1,0;0,-1,0,0;0,0,0,1] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [0,0,-1,0;0,1,0,0;-1,0,0,0;0,0,0,1]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 5/2+7/4*sqrt2 = (1+sqrt2)^3 * (sqrt2)^-3
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+
+[V1#21.1] V1 G_F, 12 points (10 reflections); special points:
+    position  1: coset itauW  spectrum (0_2,1/2_2)                              |C| = 96
+    position  6: coset itauW  spectrum (0_2,1/2_2)                              |C| = 96
+  generation of G'' (order 2304) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,-1/2*z-1/2*z^3,1/2*z+1/2*z^3,0;1/2*z+1/2*z^3,0,0,-1/2*z-1/2*z^3;-1/2*z-1/2*z^3,0,0,-1/2*z-1/2*z^3;0,1/2*z+1/2*z^3,1/2*z+1/2*z^3,0] [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0] [1,0,0,0;0,0,0,-1;0,0,1,0;0,-1,0,0] [-1,0,0,0;0,1,0,0;0,0,1,0;0,0,0,1] [1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2;1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2] [0,0,1/2*z+1/2*z^3,-1/2*z-1/2*z^3;0,0,-1/2*z-1/2*z^3,-1/2*z-1/2*z^3;-1/2*z-1/2*z^3,1/2*z+1/2*z^3,0,0;1/2*z+1/2*z^3,1/2*z+1/2*z^3,0,0] [1/2,-1/2,-1/2,-1/2;-1/2,1/2,-1/2,-1/2;-1/2,-1/2,1/2,-1/2;-1/2,-1/2,-1/2,1/2] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [1,0,0,0;0,-1,0,0;0,0,1,0;0,0,0,1] [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0] [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/3 = 1 * (3)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over K: delta_K = -det(sqrt-2 S) = 8/3, S_K = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1/6; same class: True
+
+[V1#21.2] V1 G_F, 12 points (10 reflections); special points:
+    position  2: coset itauW  spectrum (0_2,1/2_2)                              |C| = 96
+    position  6: coset itauW  spectrum (0_2,1/2_2)                              |C| = 96
+  generation of G'' (order 2304) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: [0,0,0,-1;0,1,0,0;0,0,1,0;-1,0,0,0] [0,1/2*z+1/2*z^3,0,1/2*z+1/2*z^3;-1/2*z-1/2*z^3,0,1/2*z+1/2*z^3,0;0,-1/2*z-1/2*z^3,0,1/2*z+1/2*z^3;-1/2*z-1/2*z^3,0,-1/2*z-1/2*z^3,0] [0,-1,0,0;-1,0,0,0;0,0,1,0;0,0,0,1] [1,0,0,0;0,1,0,0;0,0,0,-1;0,0,-1,0] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1] [0,0,-1/2*z-1/2*z^3,-1/2*z-1/2*z^3;0,0,1/2*z+1/2*z^3,-1/2*z-1/2*z^3;1/2*z+1/2*z^3,-1/2*z-1/2*z^3,0,0;1/2*z+1/2*z^3,1/2*z+1/2*z^3,0,0] [1/2,-1/2,1/2,1/2;-1/2,1/2,1/2,1/2;1/2,1/2,1/2,-1/2;1/2,1/2,-1/2,1/2] [0,0,1,0;0,1,0,0;1,0,0,0;0,0,0,1] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [1/2,1/2,1/2,1/2;1/2,1/2,-1/2,-1/2;1/2,-1/2,1/2,-1/2;1/2,-1/2,-1/2,1/2] [1,0,0,0;0,0,0,1;0,0,1,0;0,1,0,0] [1,0,0,0;0,1,0,0;0,0,-1,0;0,0,0,1]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/3 = 1 * (3)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over K: delta_K = -det(sqrt-2 S) = 8/3, S_K = [] (SPLIT)
+
+[V2#22.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  6: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/4_4,7/12_2,11/12_2)                   |C| = 5184
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[2] z8^0*w[1324567654321] z8^2*w[67562453413245678764534132456724534132456413245413241321] z8^0*w[624534132456787654324561342] z8^0*w[562453413245676543245613452] z8^2*w[678567456245341324567874562453413245673245645341324534132413] z8^0*w[45624534132456765432456134524] z8^0*w[245676542] z8^0*w[1345431] z8^0*w[7] z8^0*w[1345431] z8^0*w[76541324567876543245671]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2 = 1 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/2, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 4; same class: True
+
+[V2#22.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  3: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  4: coset 2      spectrum (1/4_4,7/12_2,11/12_2)                   |C| = 5184
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[562453413245676543245613452] z8^0*w[324565432] z8^2*w[867345624534132456787134562453413245675341324562453413245341] z8^2*w[645341324567854132456732456432451343] z8^0*w[13456245341324567876543245613452431] z8^0*w[13456765431] z8^0*w[53413245654324513] z8^0*w[3] z8^0*w[6245341324567654324561342] z8^0*w[4324567134562453413245678765432456713456245341324] z8^0*w[45341324567876543245134] z8^0*w[3]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+
+[V2#23.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/4_4,7/12,3/4_2,11/12)                 |C| = 2304
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[678567456245341324567865341324567453413245624534132454324131] z8^0*w[7562453413245678765432456713452] z8^2*w[87345624534132456783413245676245134131] z8^0*w[54324567876543245] z8^0*w[4562453413245678765432456134524] z8^0*w[7653413245678765432456713] z8^0*w[67456245341324567876543245671345624] z8^0*w[53413245654324513] z8^0*w[54132456765432451] z8^0*w[7562453413245678765432456713452] z8^0*w[5413245678765432451] z8^0*w[24542]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 4/9; same class: True
+
+[V2#23.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/4_4,7/12,3/4_2,11/12)                 |C| = 2304
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[413245678432456713456245341324567867562453413245673413245632] z8^0*w[73456245341324567876543245671345243] z8^2*w[856453] z8^0*w[6] z8^0*w[67876] z8^0*w[7653413245678765432456713] z8^0*w[1324567654321] z8^0*w[13456765431] z8^0*w[671345624534132456787654324567134562431] z8^0*w[5413245678765432451] z8^0*w[64534132456765432456134] z8^0*w[64534132456765432456134]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2/5 = 1 * (sqrt2)^2 * (5)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2/5, S_Q(i) = [] (SPLIT)
+
+[V2#24.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  3: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  2: coset 2      spectrum (1/6,1/4_2,1/3,7/12,2/3,5/6,11/12)       |C| = 288
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[4132456543241] z8^2*w[65341324567862453413245634524321] z8^2*w[345678245671345624534132456787562453413245673413245632453241] z8^0*w[3413245432413] z8^0*w[5645341324567654324561345] z8^0*w[764534132456787654324567134] z8^0*w[76541324567876543245671] z8^0*w[6541324567654324561] z8^0*w[76245341324567876543245671342] z8^0*w[765432456787654324567] z8^0*w[56245341324567876543245613452] z8^0*w[65432456713456245341324567876543245671345624534132456]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 6 = 1 * (sqrt2)^2 * (3)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 6, S_Q(i) = [2, 3] (NONSPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 6; same class: True
+
+[V2#24.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  2: coset 2      spectrum (1/6,1/4_2,1/3,7/12,2/3,5/6,11/12)       |C| = 288
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[456782456713456245341324567874562453413245672456543245432413] z8^2*w[4324567843245671345624534132456787564534132456762453413245645341324541324321] z8^0*w[343] z8^0*w[676] z8^0*w[5] z8^0*w[132456787654321] z8^0*w[13456245341324567876543245613452431] z8^0*w[34567876543] z8^0*w[132456787654321] z8^0*w[671345624534132456787654324567134562431] z8^0*w[5674562453413245678765432456713456245] z8^0*w[671345624534132456787654324567134562431]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 3 = 1 * (3)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 3, S_Q(i) = [2, 3] (NONSPLIT)
+
+[V2#25.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  2: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  8: coset 2      spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)       |C| = 96
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[45654] z8^2*w[456784324567134562453413245678624534132456734132456245324132] z8^0*w[24567876542] z8^0*w[3245678765432] z8^0*w[5] z8^0*w[341324565432413] z8^0*w[876543245671345624534132456787654324567134562453413245678] z8^2*w[7832456713453243] z8^0*w[134565431] z8^0*w[32432] z8^0*w[45341324567876543245134] z8^0*w[341324565432413]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2; same class: True
+
+[V2#25.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  8: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  2: coset 2      spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)       |C| = 96
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[24542] z8^2*w[453413245678543245671345624534132456783413245672453413245645432432] z8^0*w[45654] z8^0*w[65341324567876543245613] z8^0*w[671345624534132456787654324567134562431] z8^0*w[41324567876543241] z8^0*w[76245341324567876543245671342] z8^2*w[567845671345624534132456786756245341324567341324563245132432] z8^0*w[75645341324567876543245671345] z8^0*w[24542] z8^0*w[134565431] z8^0*w[134565431]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+
+[V2#26.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  2: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  5: coset 2      spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)       |C| = 432
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[67876] z8^2*w[678654324567134562453413245678345675413245624534132453413242] z8^0*w[41324543241] z8^0*w[453413245676543245134] z8^2*w[654132456787654324567134562453413245678345671345624534132456453413245324] z8^0*w[45624534132456765432456134524] z8^0*w[8] z8^0*w[5] z8^0*w[134565431] z8^0*w[6543245678765432456] z8^0*w[6543245678765432456] z8^0*w[8]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 2; same class: True
+
+[V2#26.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  2: coset 2      spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)       |C| = 432
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[341324567843245671345624534132456786534132456764534132456521] z8^2*w[832456713456245341324567864534132456764534132456134532] z8^0*w[6541324567654324561] z8^0*w[53413245654324513] z8^0*w[1324567654321] z8^0*w[7654324567134562453413245678765432456713456245341324567] z8^0*w[3245432] z8^0*w[745624534132456787654324567134524] z8^0*w[7] z8^0*w[1] z8^0*w[4562453413245678765432456134524] z8^0*w[242]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1 = 1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1, S_Q(i) = [] (SPLIT)
+
+[V2#27.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  4: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  6: coset 2      spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)       |C| = 864
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[134562453413245676543245613452431] z8^0*w[41324567876543241] z8^0*w[564534132456787654324561345] z8^2*w[786713456245341324567865341324567134562453413245654324543242] z8^0*w[543245676543245] z8^2*w[134567865432456754324565341324] z8^0*w[245671345624534132456787654324567134562453421] z8^0*w[56245341324567876543245613452] z8^0*w[653413245676543245613] z8^0*w[13456765431] z8^0*w[5413245678765432451] z8^0*w[56713456245341324567876543245671345624531]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1; same class: True
+
+[V2#27.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/12,1/4_2,5/12,7/12,3/4_2,11/12)       |C| = 864
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[876245341324567871345624534132456713456245341324561324513413] z8^0*w[3456543] z8^2*w[6245341324567865432456713456245341324567876543245671345624534132456765432456345243] z8^0*w[245341324565432451342] z8^0*w[76245341324567876543245671342] z8^0*w[4324567134562453413245678765432456713456245341324] z8^0*w[32432] z8^0*w[75645341324567876543245671345] z8^0*w[73456245341324567876543245671345243] z8^0*w[3245432] z8^0*w[3413245432413] z8^0*w[32432]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 2 = 1 * (sqrt2)^2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 2, S_Q(i) = [] (SPLIT)
+
+[V2#28.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  8: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  4: coset 2      spectrum (1/12_2,5/12_2,7/12_2,11/12_2)           |C| = 3456
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[132454321] z8^0*w[4562453413245678765432456134524] z8^0*w[131] z8^2*w[843245671345624534132456782453413245674132456132454131] z8^0*w[53413245654324513] z8^0*w[13456765431] z8^0*w[345624534132456787654324561345243] z8^2*w[567832456713456245341324567834132456764534132456543245413241] z8^0*w[765432456787654324567] z8^0*w[34132456765432413] z8^0*w[1324567654321] z8^0*w[6543245678765432456]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2 = 1 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/2, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 4/17; same class: True
+
+[V2#28.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/12_2,5/12_2,7/12_2,11/12_2)           |C| = 3456
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[543245678543245671345624534132456786453413245671345613241321] z8^0*w[7134562453413245678765432456713452431] z8^2*w[245678432456713456245341324567875624534132456731] z8^0*w[543245676543245] z8^0*w[541324565432451] z8^0*w[3413245432413] z8^0*w[5432456543245] z8^0*w[543245676543245] z8^0*w[3456543] z8^0*w[765432456787654324567] z8^0*w[56765] z8^0*w[4534132456543245134]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2 = 1 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/2, S_Q(i) = [] (SPLIT)
+
+[V2#29.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/12,1/4_2,5/12,3/4_4)                  |C| = 2304
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[134567832456713456245341324567876453413245676541324564132452] z8^0*w[787] z8^2*w[56783456713456245341324567845341324567645341324561324513] z8^0*w[67456245341324567876543245671345624] z8^0*w[73456245341324567876543245671345243] z8^0*w[2] z8^0*w[2] z8^0*w[32432] z8^0*w[134565431] z8^0*w[343] z8^0*w[6734562453413245678765432456713456243] z8^0*w[134565431]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 64/5 = 1 * (sqrt2)^12 * (5)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 64/5, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 16; same class: True
+
+[V2#29.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  7: coset 2      spectrum (1/12,1/4_2,5/12,3/4_4)                  |C| = 2304
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[324567843245671345624534132456783413245676453413245654132431] z8^0*w[13245654321] z8^0*w[45673456245341324567876543245671345624534] z8^0*w[8] z8^0*w[76541324567876543245671] z8^0*w[134565431] z8^2*w[567824567134562453413245678245341324567534132456324521] z8^0*w[73456245341324567876543245671345243] z8^0*w[43245654324] z8^0*w[43245654324] z8^0*w[3] z8^0*w[43245654324]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 4 = 1 * (sqrt2)^4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 4, S_Q(i) = [] (SPLIT)
+
+[V2#30.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  1: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/12,1/6,1/3,5/12,2/3,3/4_2,5/6)        |C| = 288
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[541324567865432456713456245341324567854324567413245613452413] z8^0*w[6756453413245678765432456713456] z8^2*w[5674562453413245678713456245341324567432456243] z8^0*w[75645341324567876543245671345] z8^0*w[65432456713456245341324567876543245671345624534132456] z8^0*w[413245676543241] z8^0*w[41324567876543241] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[3245432] z8^0*w[745624534132456787654324567134524] z8^0*w[53413245654324513] z8^0*w[4567654]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 6 = 1 * (sqrt2)^2 * (3)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 6, S_Q(i) = [2, 3] (NONSPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 3; same class: True
+
+[V2#30.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  3: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  6: coset 2      spectrum (1/12,1/6,1/3,5/12,2/3,3/4_2,5/6)        |C| = 288
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[34543] z8^0*w[24567876542] z8^2*w[876453413245678543245671345624534132456765341324561345341321] z8^0*w[1324567654321] z8^0*w[24542] z8^2*w[5678345671345624534132456734562453413245654132453432] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[41324543241] z8^0*w[4567134562453413245678765432456713456245341] z8^0*w[73456245341324567876543245671345243] z8^0*w[54324567876543245] z8^0*w[3245678765432]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 12 = 1 * (sqrt2)^4 * (3)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 12, S_Q(i) = [2, 3] (NONSPLIT)
+
+[V2#31.1] V2 Q(i), 12 points (10 reflections); special points:
+    position  2: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  1: coset 2      spectrum (1/12_2,5/12_2,3/4_4)                    |C| = 5184
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[5432456785432456713456245341324567876245341324567134562453413245613451324321] z8^2*w[678456734562453413245678674562453413245672456534132451324321] z8^0*w[34132456765432413] z8^0*w[2456734562453413245678765432456713456245342] z8^0*w[3245678765432] z8^0*w[56245341324567876543245613452] z8^0*w[67876] z8^0*w[3245678765432] z8^0*w[76541324567876543245671] z8^0*w[5432456543245] z8^0*w[5432456543245] z8^0*w[76541324567876543245671]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/4 = 1 * (sqrt2)^-4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/4, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 1/4; same class: True
+
+[V2#31.2] V2 Q(i), 12 points (10 reflections); special points:
+    position  5: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  1: coset 2      spectrum (1/12_2,5/12_2,3/4_4)                    |C| = 5184
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[24534132456787654324567134562453413245678734562453413245673456453413245341324131] z8^0*w[134565431] z8^0*w[34132456765432413] z8^0*w[245676542] z8^2*w[875624534132456784324567134562453413245676245341324564541324] z8^0*w[343] z8^0*w[245671345624534132456787654324567134562453421] z8^0*w[7654324567134562453413245678765432456713456245341324567] z8^0*w[34567876543] z8^0*w[7654324567134562453413245678765432456713456245341324567] z8^0*w[65432456713456245341324567876543245671345624534132456] z8^0*w[65432456713456245341324567876543245671345624534132456]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/2 = 1 * (sqrt2)^-2
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/2, S_Q(i) = [] (SPLIT)
+
+[V3#32.1] V3 Q(i), 12 points (10 reflections); special points:
+    position  3: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  1: coset 2      spectrum (1/4_4,3/4_4)                            |C| = 12288
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[765341324567876534132456761321] z8^0*w[456787654] z8^2*w[856734562453413245678245671345624534132456753413245645432421] z8^0*w[345624534132456787654324561345243] z8^0*w[764534132456787654324567134] z8^0*w[543245676543245] z8^0*w[32456713456245341324567876543245671345624534132] z8^0*w[53413245654324513] z8^0*w[454] z8^0*w[745624534132456787654324567134524] z8^0*w[1345431] z8^0*w[324565432]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/8 = 1 * (sqrt2)^-6
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/8, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 4; same class: True
+
+[V3#32.2] V3 Q(i), 12 points (10 reflections); special points:
+    position  2: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  1: coset 2      spectrum (1/4_4,3/4_4)                            |C| = 12288
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^2*w[45678345671345624534132456787653413245671324563245134131] z8^2*w[867564534132456782456713456245341324567132456453413245413242] z8^0*w[787] z8^0*w[453413245676543245134] z8^0*w[534132456787654324513] z8^0*w[876543245671345624534132456787654324567134562453413245678] z8^0*w[567345624534132456787654324567134562453] z8^0*w[432454324] z8^0*w[7] z8^0*w[432456787654324] z8^0*w[45624534132456765432456134524] z8^0*w[432456787654324]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/16 = 1 * (sqrt2)^-8
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/16, S_Q(i) = [] (SPLIT)
+
+[V3#33.1] V3 Q(i), 12 points (10 reflections); special points:
+    position  4: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/4_4,3/4_4)                            |C| = 442368
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[13245654321] z8^0*w[24567876542] z8^2*w[875645341324567876543245675413245134] z8^2*w[678567345624534132456784534132456754324562453413245341324321] z8^0*w[245341324565432451342] z8^0*w[75645341324567876543245671345] z8^0*w[67456245341324567876543245671345624] z8^0*w[4567134562453413245678765432456713456245341] z8^0*w[1324567654321] z8^0*w[1] z8^0*w[7654324567134562453413245678765432456713456245341324567] z8^0*w[34543]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1 = 1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 16; same class: True
+
+[V3#33.2] V3 Q(i), 12 points (10 reflections); special points:
+    position  3: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  2: coset 2      spectrum (1/4_4,3/4_4)                            |C| = 442368
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[65432456713456245341324567876543245671345624534132456] z8^2*w[67832456713456245341324567874562453413245674534132456245324132] z8^2*w[324567854324567134562453413245678534132456745653413245132431] z8^0*w[787] z8^0*w[341324565432413] z8^0*w[24542] z8^0*w[345676543] z8^0*w[32432] z8^0*w[76245341324567876543245671342] z8^0*w[32432] z8^0*w[67456245341324567876543245671345624] z8^0*w[54324567876543245]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1/4 = 1 * (sqrt2)^-4
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1/4, S_Q(i) = [] (SPLIT)
+
+[V3#34.1] V3 Q(i), 12 points (10 reflections); special points:
+    position  2: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/8,1/4_2,3/8,5/8,3/4_2,7/8)            |C| = 128
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[3456245341324567654324561345243] z8^2*w[324567865432456713456245341324567824567562453413245632453241] z8^2*w[3245671345624534132456787654324567134562453413245678562453413245674132456534132451324321] z8^0*w[6543245678765432456] z8^0*w[3456543] z8^0*w[75645341324567876543245671345] z8^0*w[131] z8^0*w[5413245678765432451] z8^0*w[4324567654324] z8^0*w[4324567654324] z8^0*w[3245678765432] z8^0*w[1]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 4/45 = 1 * (sqrt2)^4 * (3)^-2 * (5)^-1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 4/45, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 8; same class: True
+
+[V3#34.2] V3 Q(i), 12 points (10 reflections); special points:
+    position  4: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  2: coset 2      spectrum (1/8,1/4_2,3/8,5/8,3/4_2,7/8)            |C| = 128
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[5645341324567654324561345] z8^2*w[678456734562453413245678654324567132456134] z8^0*w[4132456543241] z8^2*w[245341324567865432456713456245341324567856764534132456454131] z8^0*w[131] z8^0*w[343] z8^0*w[65432456765432456] z8^0*w[3245432] z8^0*w[34132456765432413] z8^0*w[1324321] z8^0*w[54132456765432451] z8^0*w[345676543]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 40 = 1 * (sqrt2)^6 * (5)^1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 40, S_Q(i) = [] (SPLIT)
+
+[V3#35.1] V3 Q(i), 12 points (10 reflections); special points:
+    position  6: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  5: coset 2      spectrum (1/8_2,3/8_2,5/8_2,7/8_2)                |C| = 384
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[13456245341324567876543245613452431] z8^0*w[24534132456765432451342] z8^0*w[453413245676543245134] z8^0*w[45341324567876543245134] z8^2*w[543245678245671345624534132456756245341324565413245431] z8^2*w[453413245678543245671345624534132456787456245341324567564542] z8^0*w[5645341324567654324561345] z8^0*w[3245432] z8^0*w[5] z8^0*w[6543245678765432456] z8^0*w[32432] z8^0*w[132456787654321]
+  dim H^1_par = 6; S skew-Hermitian, zero on coboundaries, independent of the preimages; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 8 = 1 * (sqrt2)^6
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 8, S_Q(i) = [] (SPLIT)
+  braid-moved copy (30 random Hurwitz moves): delta_F = 32; same class: True
+
+[V3#35.2] V3 Q(i), 12 points (10 reflections); special points:
+    position  2: coset 2      spectrum (0_4,1/2_4)                              |C| = 92160
+    position  3: coset 2      spectrum (1/8_2,3/8_2,5/8_2,7/8_2)                |C| = 384
+  generation of G'' (order 1393459200) and product one: GAP true; Chevalley-Weil h^{1,0}(U^t), t in (Z/24)^x: [Fraction(3, 1)]
+  tuple: z8^0*w[24542] z8^2*w[341324567843245671345624534132456786245341324567654132456452] z8^2*w[567856453413245673456341324534132432] z8^0*w[453413245676543245134] z8^0*w[671345624534132456787654324567134562431] z8^0*w[73456245341324567876543245671345243] z8^0*w[343] z8^0*w[65432456713456245341324567876543245671345624534132456] z8^0*w[1324321] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[56713456245341324567876543245671345624531] z8^0*w[624534132456787654324561342]
+  dim H^1_par = 6; S skew-Hermitian; signature of iS at iota1, iota2: (3, 3), (3, 3)
+  delta_F = -det(iS) = det S = 1 = 1
+  local symbols (delta_F, -1)_v = -1 at: none; dyadic: product formula 1, direct 1; sigma-invariant: True; trivial: True
+  over Q(i): delta = -det(iS) = 1, S_Q(i) = [] (SPLIT)
+
+==============================================================================================================
+SUMMARY
+==============================================================================================================
+witness      config special points (coset: spectrum, |C|)                  delta_F                      symbols      allowed delta_K
+d-I#0.1      d-I    z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384         5+7/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-I#0.2      d-I    z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384         3/2+1*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#1.1     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/2_2),256 1/2                          trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#1.2     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/2_2),256 1/8                          trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#2.1     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/2_2),3072 1/4+1/8*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#2.2     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/2_2),3072 1/18                         trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#3.1     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/3,2/3),144 7/8+1/2*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#3.2     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/3,2/3),144 1/32                         trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#4.1     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/4,3/4),512 1/4                          trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-II#4.2     d-II   z8.G31:(0_2,1/2_2),384; z8.G31:(0_2,1/2_2),384; G31:(0_2,1/4,3/4),512 1/2                          trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#5.1    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,1/4,1/2,3/4),32      1-1/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#5.2    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,1/4,1/2,3/4),32      1/4-1/8*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#6.1    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,1/4,1/2,3/4),64      2-1*sqrt2                    trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#6.2    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,1/4,1/2,3/4),64      2-1*sqrt2                    trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#7.1    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,1/8,1/2,7/8),128     3-2*sqrt2                    trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#7.2    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,1/8,1/2,7/8),128     1/2-1/4*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#8.1    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,3/8,1/2,5/8),128     1/16                         trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+d-III#8.2    d-III  z8.G31:(0_2,1/2_2),384; z8.G31:(0,3/8,1/2,5/8),128     3/8-1/4*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-I#9.1      e-I    1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0_2,1/4_2,1/2_2,3/4_2),768 9                            trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-I#9.2      e-I    1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0_2,1/4_2,1/2_2,3/4_2),768 1                            trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-II#10.1    e-II   1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0_2,1/4_2,1/2_2,3/4_2),768; 0:(0_6,1/2_2),737280 1-2/3*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-II#10.2    e-II   1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0_2,1/4_2,1/2_2,3/4_2),768; 0:(0_6,1/2_2),737280 3-3/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-II#11.1    e-II   1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0_2,1/4_2,1/2_2,3/4_2),768; 0:(0_6,1/3,2/3),1244160 1                            trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-II#11.2    e-II   1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0_2,1/4_2,1/2_2,3/4_2),768; 0:(0_6,1/3,2/3),1244160 6-4*sqrt2                    trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#12.1   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),64 1+1/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#12.2   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),64 23/2-7*sqrt2                 trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#13.1   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),256 12+8*sqrt2                   trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#13.2   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),256 1+1/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#14.1   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,1/24,1/4,3/8,1/2,17/24,3/4,7/8),192 2                            trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#14.2   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,1/24,1/4,3/8,1/2,17/24,3/4,7/8),192 5-7/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#15.1   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,5/24,1/4,3/8,1/2,13/24,3/4,7/8),192 1+1/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#15.2   e-III  1:(0_2,1/4_2,1/2_2,3/4_2),768; 3:(0,5/24,1/4,3/8,1/2,13/24,3/4,7/8),192 1/4                          trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#16.1   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),64 34-24*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#16.2   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),64 2                            trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#17.1   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),256 12+8*sqrt2                   trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#17.2   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,3/8,1/2,5/8,3/4,7/8),256 3+1/2*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#18.1   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,11/24,1/2,5/8,3/4,19/24),192 6/5+4/5*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#18.2   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,11/24,1/2,5/8,3/4,19/24),192 13-13/2*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#19.1   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,7/24,1/2,5/8,3/4,23/24),192 2                            trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+e-III#19.2   e-III  3:(0_2,1/4_2,1/2_2,3/4_2),768; 1:(0,1/8,1/4,7/24,1/2,5/8,3/4,23/24),192 27-18*sqrt2                  trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+f#20.1       f      iW:(0_2,1/2_2),384; itauW:(0_2,1/2_2),192; tauW:(0_2,1/2_2),64 1/2-1/4*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+f#20.2       f      iW:(0_2,1/2_2),384; itauW:(0_2,1/2_2),192; tauW:(0_2,1/2_2),64 5/2+7/4*sqrt2                trivial      ker(res): split, or S(delta_K) in {2} u {q=5 mod 8}
+V1#21.1      V1     itauW:(0_2,1/2_2),96; itauW:(0_2,1/2_2),96             1/3                          -            delta = SPLIT (K = Q(sqrt-2))
+V1#21.2      V1     itauW:(0_2,1/2_2),96; itauW:(0_2,1/2_2),96             1/3                          -            delta = SPLIT (K = Q(sqrt-2))
+V2#22.1      V2     2:(0_4,1/2_4),92160; 2:(1/4_4,7/12_2,11/12_2),5184     1/2                          -            delta = SPLIT (K = Q(i))
+V2#22.2      V2     2:(0_4,1/2_4),92160; 2:(1/4_4,7/12_2,11/12_2),5184     2                            -            delta = SPLIT (K = Q(i))
+V2#23.1      V2     2:(0_4,1/2_4),92160; 2:(1/4_4,7/12,3/4_2,11/12),2304   2                            -            delta = SPLIT (K = Q(i))
+V2#23.2      V2     2:(0_4,1/2_4),92160; 2:(1/4_4,7/12,3/4_2,11/12),2304   2/5                          -            delta = SPLIT (K = Q(i))
+V2#24.1      V2     2:(0_4,1/2_4),92160; 2:(1/6,1/4_2,1/3,7/12,2/3,5/6,11/12),288 6                            -            delta = NONSPLIT S=[2, 3] (K = Q(i))
+V2#24.2      V2     2:(0_4,1/2_4),92160; 2:(1/6,1/4_2,1/3,7/12,2/3,5/6,11/12),288 3                            -            delta = NONSPLIT S=[2, 3] (K = Q(i))
+V2#25.1      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),96 2                            -            delta = SPLIT (K = Q(i))
+V2#25.2      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),96 2                            -            delta = SPLIT (K = Q(i))
+V2#26.1      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),432 2                            -            delta = SPLIT (K = Q(i))
+V2#26.2      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),432 1                            -            delta = SPLIT (K = Q(i))
+V2#27.1      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),864 2                            -            delta = SPLIT (K = Q(i))
+V2#27.2      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,7/12,3/4_2,11/12),864 2                            -            delta = SPLIT (K = Q(i))
+V2#28.1      V2     2:(0_4,1/2_4),92160; 2:(1/12_2,5/12_2,7/12_2,11/12_2),3456 1/2                          -            delta = SPLIT (K = Q(i))
+V2#28.2      V2     2:(0_4,1/2_4),92160; 2:(1/12_2,5/12_2,7/12_2,11/12_2),3456 1/2                          -            delta = SPLIT (K = Q(i))
+V2#29.1      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,3/4_4),2304    64/5                         -            delta = SPLIT (K = Q(i))
+V2#29.2      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/4_2,5/12,3/4_4),2304    4                            -            delta = SPLIT (K = Q(i))
+V2#30.1      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/6,1/3,5/12,2/3,3/4_2,5/6),288 6                            -            delta = NONSPLIT S=[2, 3] (K = Q(i))
+V2#30.2      V2     2:(0_4,1/2_4),92160; 2:(1/12,1/6,1/3,5/12,2/3,3/4_2,5/6),288 12                           -            delta = NONSPLIT S=[2, 3] (K = Q(i))
+V2#31.1      V2     2:(0_4,1/2_4),92160; 2:(1/12_2,5/12_2,3/4_4),5184      1/4                          -            delta = SPLIT (K = Q(i))
+V2#31.2      V2     2:(0_4,1/2_4),92160; 2:(1/12_2,5/12_2,3/4_4),5184      1/2                          -            delta = SPLIT (K = Q(i))
+V3#32.1      V3     2:(0_4,1/2_4),92160; 2:(1/4_4,3/4_4),12288             1/8                          -            delta = SPLIT (K = Q(i))
+V3#32.2      V3     2:(0_4,1/2_4),92160; 2:(1/4_4,3/4_4),12288             1/16                         -            delta = SPLIT (K = Q(i))
+V3#33.1      V3     2:(0_4,1/2_4),92160; 2:(1/4_4,3/4_4),442368            1                            -            delta = SPLIT (K = Q(i))
+V3#33.2      V3     2:(0_4,1/2_4),92160; 2:(1/4_4,3/4_4),442368            1/4                          -            delta = SPLIT (K = Q(i))
+V3#34.1      V3     2:(0_4,1/2_4),92160; 2:(1/8,1/4_2,3/8,5/8,3/4_2,7/8),128 4/45                         -            delta = SPLIT (K = Q(i))
+V3#34.2      V3     2:(0_4,1/2_4),92160; 2:(1/8,1/4_2,3/8,5/8,3/4_2,7/8),128 40                           -            delta = SPLIT (K = Q(i))
+V3#35.1      V3     2:(0_4,1/2_4),92160; 2:(1/8_2,3/8_2,5/8_2,7/8_2),384   8                            -            delta = SPLIT (K = Q(i))
+V3#35.2      V3     2:(0_4,1/2_4),92160; 2:(1/8_2,3/8_2,5/8_2,7/8_2),384   1                            -            delta = SPLIT (K = Q(i))
+
+Descent witnesses: 42; delta_F trivial in F+^x/N(F^x) for all: True; sigma-invariant for all: True
+G_F (V1): 2 witnesses, all split over K: True
+Q(i) (V2): 20 witnesses, classes: [(), (2, 3)]
+Q(i) (V3, local orders free of primes = 3 mod 4): 8 witnesses, all split: True
+
+==============================================================================================================
+PART 5. Severn screen for descended sources: ramification indices of B' -> B (counting only)
+==============================================================================================================
+V = Ind U': at p in B the cycles of the local monodromy on G/H have lengths e_j (ramification indices of B' -> B), and the V-local monodromy has order lcm_j(e_j o_j), o_j | 24 the U-orders at the points over p.
+Counting constraints used: N_B >= 11 (period dimension N_B - 3 >= 8 on B = P^1), N_B <= b + N'/2 (rStation 75 Lemma 7.1, CLAIMED), Riemann-Hurwitz sum_p (n - #fibre) = 2n - 2 for B' = P^1 -> B = P^1 of degree n.
+  N' = 11: b >= 6; a ramification index divisible by 5 first fits at degree n = 6 (one point (5,1^1) and 5 further simple branch points use 9 <= 2n-2 = 10)
+  N' = 11: b >= 6; a ramification index divisible by 7 first fits at degree n = 7 (one point (7,1^0) and 5 further simple branch points use 11 <= 2n-2 = 12)
+  N' = 12: b >= 5; a ramification index divisible by 5 first fits at degree n = 5 (one point (5,1^0) and 4 further simple branch points use 8 <= 2n-2 = 8)
+  N' = 12: b >= 5; a ramification index divisible by 7 first fits at degree n = 7 (one point (7,1^0) and 4 further simple branch points use 10 <= 2n-2 = 12)
+=> the counts do not exclude V-local orders divisible by 5 or 7 (existence of such covers with the required group data is OPEN).
+
+ALL ASSERTIONS PASSED

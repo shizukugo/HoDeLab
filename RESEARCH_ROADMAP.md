@@ -1,5 +1,7 @@
 # Research roadmap · HC-Q
 
+**324 (Phase AX).** Phase AY (recommended, not started): harden Phase AX — blind reviews with independent reimplementations of ax1 Theorem F + (d) fibre method and of ax2 Lemma 2 / Prop. 3 / Theorem 4 / Prop. 5 / Theorem 6; then (e) W(E8)·μ8 components via the AM-3 node method (fetch DL24, LR16). Secondary: standalone Q(√−3) Weil-class note (repairs folded in).
+
 **323 (Phase AW).** Phase AX: rStation 115 descent classes over Q(√−2) — components, B2/B1 certificates, discriminant; secondary: review rStation 66 at M = 6 (E3).
 
 **322 (Phase AV).** NO-GO; close the divisor arc as OPEN and pivot.

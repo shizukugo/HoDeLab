@@ -1,5 +1,7 @@
 # Failed approaches, implications invalidated and repairs
 
+**324 (Phase AX).** AM-2 pair-free normal form fails for G31 (PF₆ ≠ ∅; replaced by a fibre method over G″/O₂(G″) ≅ S6, which gives certificates on every component but only upper bounds on counts). Core and fibre methods infeasible for W(E8)·μ8 within budget. Discriminant obstruction to descent (σ-invariance / image of Q^× over F = Q(ζ8)) never fires for (d)/(e)/(f): [δ_F] is always trivial. F-level discriminant cannot detect K-classes at q ≡ 5 mod 8 (kernel of res). Repairs recorded: aw3 R1 overstated (false for general M > 2; holds for M ∣ 8 or 12); the at1 transport to Q(√−3) needs λ = 2+√−3 and E′ = 3E + E(√−3·, √−3·) (errata appended to aw3). Orchestrator: first ax1 rerun launched with a 60 s tool deadline (killed, relaunched; no effect on results).
+
 **323 (Phase AW).** Elliptic/higher-genus base covers: too few moduli (PROVED). Descent-free balanced tuples over Q(√−2), −11, −15, −19: none within bounds. Non-cover constructions: no non-circular cycle supply. First AW-2 script did not terminate in 15 min (aborted; rewritten).
 
 **322 (Phase AV).** Zilber–Pink / atypical-intersection theorems (BKU, KO, KOU, BT, BaU, KhU): give finiteness, cannot exclude a single atypical divisor (level 1). AU-3 Prop. 3 has a scope gap at non-étale points (AV-2). Schur route for H1 via distinct Hodge numbers never applies (all constituents (1,1) or (2,2)).
