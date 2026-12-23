@@ -296,3 +296,38 @@ Repository inputs read (not edited): `research/notes/ay3-e-we8mu8-components.md`
 ## Orchestrator note (appended 2026-12-22, Phase AZ; text above unchanged)
 
 R12 and the status paragraph of §5 describe AX-1 and AY-3 as "unreviewed". At the time of this phase's commit, AX-1 had been blind-reviewed in Phase AY (`research/reviews/ay1-ax1-components-blind.md`: Theorem F VALID 0.92, covering argument VALID 0.90, Proposition AX VALID as CONDITIONAL; working-level verified, `research/notes/ay-q2-synthesis.md` §1), and AY-3's results for (e)(I) and (e)(III) had been blind-reviewed with an independent reimplementation in this phase (`research/reviews/az1-e-we8mu8-blind.md`: Theorem 3.5 VALID 0.92, Proposition AY parts 1–2 VALID as CONDITIONAL 0.88; working-level verified, `research/notes/az-q2-closure-synthesis.md` §1). The result of this note for (e)(II) remains **unreviewed** and is a single implementation. Orchestrator rerun of `research/experiments/az2-e2-components.py` with PYTHONHASHSEED=16181: exit 0, 1742 s wall, byte-identical `.out`, `ALL ASSERTIONS PASSED` (`research/state/az-run.md`).
+
+## Orchestrator note (appended 2026-12-23, Phase BA; text above unchanged)
+
+**How the review was done.** This note was reviewed blind in Phase BA, with an independent exact reimplementation, in `research/reviews/ba1-e2-components-blind.md` (BA-1).
+- The packet contained a stripped copy of this note, without the script, its output or any earlier review.
+- The reimplementation is `research/experiments/ba1-az2-reimpl.py` / `.out`. It uses its own anchor u₀, its own canonical forms, its own stuck-subgroup search (cross-checked against a naive search) and its own cocycle code.
+- The referee made three byte-identical runs of about 10.5 min each; the orchestrator reran it with a fourth hash seed (`research/state/ba-run.md`).
+
+**What was reproduced.** Every canonical number of §0 R3–R7 and §3 P2–P7:
+- 39 248 pair classes;
+- the split 34 064 / 5184 into 54 / 65 x′-classes;
+- the per-class fibre data and the stuck W′;
+- 34 064 / 34 051 active pair classes;
+- 1718 / 3108 stuck triples, with the split 1628 + 90;
+- all pair classes in OKP.
+
+**Verdicts.**
+- Lemma 2.3 VALID (conditional) 0.92; Lemma 2.4 VALID 0.93; Lemma 2.5 VALID 0.90; Lemmas 2.6 and 2.7 VALID 0.95.
+- The six rules of §2.6 VALID, 0.90–0.95.
+- **Theorem 2.9 VALID, conditional, 0.90 for each of (e)(II)+3780 and (e)(II)+2240.**
+- Certificates on four tuples of the referee's own construction VALID, 0.92.
+- **Proposition AZ-2: GAP (repairable) as stated, because two conditions are missing.** With them it is VALID as a CONDITIONAL statement, 0.85. The missing conditions are:
+  - F4: the factorization of the period map through the 8-dimensional Hurwitz space (rStation 75 Lemma 2.3 / rStation 115 §2.2, CLAIMED);
+  - F5: U is the natural representation or a Galois twist of it; certificates transfer to the twists.
+- No FALSE item.
+
+**Further repairable gaps.**
+- F1 and F2: the reflections of G″ and the Inn lemma were deferred to earlier work in the packet. Both are true and were re-proved by the referee.
+- F3: Lemma 2.5 should state that each produced subgroup is also checked to lie in S.
+
+**Observations.**
+- Rule D of §2.6 was never needed in the referee's runs, and the round counts depend on the schedule.
+- The UNVERIFIED development remark of §3 P4 holds for 3780 (stuck W′ = D₆+2A₁, D₄+4A₁, 2A₃+2A₁, made of reflections commuting with c). It fails for 2240, where the stuck W′ are E₆+A₂ and A₅+A₂+A₁. In both cases c commutes with x′.
+- The R12 / §5 status statements above are superseded: (e)(II) is now working-level VERIFIED, CONDITIONAL, with conditions F4 and F5 added to Proposition AZ-2.
+- The clean statement, with F1–F5 folded in, is §4.10 of `research/notes/az3-q2-descent-standalone-v2.md`.

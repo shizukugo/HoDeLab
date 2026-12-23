@@ -559,3 +559,18 @@ Notes. The AX-1 runtimes were measured with up to 18 jobs in parallel on a 12-co
 - [Weg17] P. Wegener, Prop. 2.4.11 (as restated in DL24 Prop. 6); not fetched; no BIBLIOGRAPHY.bib key.
 - Hasse norm theorem: E. Assing, *Algebra 2: Class Field Theory*, https://www.math.uni-bonn.de/people/assing/lectures/algebra2.pdf (sha256 `38e5bb59db53f9d0b7601e1fa1027de6b173c7c14d7e0dd5449c31257a0db149`); Hilbert symbol: https://people.maths.bris.ac.uk/~malab/PDFs/Algae_are_more_numb_19.pdf (sha256 `9694f749690d252ac22d9c3e69ec838a1894b02ca0c5cb852f9ba3cc3124f252`); Brauer reduction: C. Lassueur, https://classueur.github.io/maths/teaching/SumSchools/YAC21/ModDarYAC21.pdf (sha256 `22f8e4f5afc7ea274f06bf1286dc06c84d80ce4581b5e2c9df62c1707f15fa10`). All fetched by AY-2 on 2026-12-22 (AY-2 §6); BIBLIOGRAPHY.bib keys AssingCFTNotes, BristolHilbertSymbolHandout, LassueurModularRepNotes. AX-2 also cited Wikipedia pages for the Hasse norm theorem and the Hilbert symbol (BIBLIOGRAPHY.bib `WikipediaHasseNormTheorem`; hashes in AX-2 §11).
 - Project notes: `research/notes/at2-proposition-am-standalone-v2.md` (Theorem A v2, B1, B2, Corollary C; reviews as quoted in §1.6), `research/notes/ax1-q2-descent-components.md`, `research/notes/ax2-q2-descent-discriminants.md` (with appended erratum), `research/notes/ay3-e-we8mu8-components.md`, `research/reviews/ay1-ax1-components-blind.md`, `research/reviews/ay2-ax2-discriminants-blind.md`, `research/notes/ay-q2-synthesis.md`, `research/checkpoints/325-phase-ay.md`; Phase AZ: `research/reviews/az1-e-we8mu8-blind.md` (AZ-1), `research/notes/az2-e2-components.md` (AZ-2), `research/notes/az-q2-closure-synthesis.md`, `research/checkpoints/326-phase-az.md`.
+
+---
+
+## Orchestrator note (appended 2026-12-23, Phase BA; text above unchanged)
+
+This version 1 received a whole-document blind review in Phase BA (`research/reviews/ba2-q2-note-blind.md`): **GAP (repairable), confidence 0.80**.
+- No FALSE statement was found, and the four folded-in corrections were found correct.
+- The review lists 54 fixes. One is mathematical (fix 38): the wording of Proposition 3 step 5, where "pairs to zero with all of H¹(L^∨)" does not follow, and the adjointness argument is needed. The other 53 concern clarity (30) and cosmetics (23):
+  - status labels stronger than the in-note evidence (Theorem 4.11 / Proposition AZ-2, §7 Q4.2–Q4.3, "verified" for Theorem 6);
+  - the abstract stating Theorem 6 without its conditions;
+  - three dependencies missing from §7;
+  - l.231 "[WY23], not fetched", which contradicts l.55;
+  - missing references, numbering and symbol clashes, internal jargon and paths.
+- All 54 fixes are applied in the clean version 2, `research/notes/az3-q2-descent-standalone-v2.md`, which also records the Phase BA review of the (e)(II) result.
+- The text of this version 1 is kept unchanged as the historical record. Its statements stand as corrected by version 2.

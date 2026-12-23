@@ -1,0 +1,210 @@
+Phase BA manifest of research/experiments/, prefixes ak..az and ba..bz (this script and its output excluded)
+files: 56 (.py: 24, .out: 32)
+
+== FILES (sha256, bytes, lines) ==
+f50620512337f3c316a4afa367d40011cec46bce4e952226feb3b708acc7e665    102409 bytes      570 lines  ak1-qi-we8-survey.out
+79a8696966deb7f88c53a39ec2b1602e1d2d17d035a26ed208442ea7d977bcf2     48572 bytes      930 lines  ak1-qi-we8-survey.py
+6f49a6c417b5a20405625849833fc66ab2be62e64a881ef0491e4403cc6329ee     11615 bytes      137 lines  ak2-qi-18pt-eightfold.out
+148c745b5cf5771379b4113d9a5e62dcf6bba3c738cd030aa3986c94d90843b1     36116 bytes      687 lines  ak2-qi-18pt-eightfold.py
+4b2ba2b3b749006a965a7a790a633fffc95c11eacb15ae42b0c3fcd88f53b3e5     31362 bytes      254 lines  al2-qsqrt5-scout.out
+edced26b822b709bb8e3e6ddf9df3ff88576896af6c6aadc078f995e934e1b45     51180 bytes      975 lines  al2-qsqrt5-scout.py
+f31577dde968f1b0e38be8ac572f0beb00f36f5f338ff3653e1cbd406bf0960c     80819 bytes      741 lines  al3-qsqrt15-scout.out
+892c1fa9d3094cb8b34450ef1b95a5eb5cd58f2f7059fbfcccfa5b0d9685308c     41588 bytes      771 lines  al3-qsqrt15-scout.py
+3741516cf93db596fae6bf167bb3da1acc0c79b7a97c75a3c594015b47d783ab     14203 bytes      140 lines  am2-q15-components.out
+286fd3a3bc9897d7124af8297b7104f0e8d76e0e65603fa88f119e106703cfec     43378 bytes      837 lines  am2-q15-components.py
+f7e7afb0778cd08828ed8f59e18033045a9d42cc49f2da357a43546f3289a232     23338 bytes      176 lines  am3-q5-components.out
+d1fd42a1c4f89603639c9ce690166fcae8efee40d3e1106e84bee3ea2c135184     52327 bytes     1053 lines  am3-q5-components.py
+9e9584b565884ec43ca50c02e6230b920251cd3b95351b87e207a2e582de6f2d     20134 bytes      216 lines  an3-q15-reimpl.out
+a54d553d51b6958b9a9681721e2a79370d928eb79466edc7f4abfca74b887fbb     66668 bytes     1932 lines  an3-q15-reimpl.py
+f3df4af8d9042c36b0cf8f2351d9f1fe36e372499970528bc8da127893554804    287025 bytes     1642 lines  an5-divisor-boundary.out
+f5a4a8e6edabcfe5834a376fcef9b90c03f2cbd7e623d20682b4aa9a75b833fc     23614 bytes      415 lines  an5-divisor-boundary.py
+df17b5f11669bc0778bbaca148b4a9d83c6105fc68ab5688c6820f31d0e92c1a      7923 bytes       79 lines  au2-g27-silent-infinitesimal.out
+47792cb0a8e1ba82605f6b2fc8099b5e4db048ca961bf5740a071211362cc4a8     23808 bytes      420 lines  au2-g27-silent-infinitesimal.py
+b651284b7134ef30ff723bfbeacd7071f90d9f4e00dbd6ae99beff58a611040b       256 bytes        5 lines  au3-divisor-global-obstruction.out
+ca931e041c652769b66a46c5a261a422828c6fa7e5d42fae0849cd07880ad20f      3436 bytes       75 lines  au3-divisor-global-obstruction.py
+b333c570cec1d7b63e90e15e8be46030b411267f84f0b0a4156c2d4d05edbbfe     25009 bytes      257 lines  av2-g27-explicit-point.out
+5440c8dbba7c3144c15088e6ece9bffeb730a62c8149a537f6dc38125896a683     10924 bytes      209 lines  av2-g27-explicit-point.py
+f99d4a24825827e1edbc1b24f9b57b2440fc73d55d232034347ba0dc45adac77     17679 bytes      162 lines  av3-h1h2-r6-check.out
+aaa6e21a5580a8c78d8d30aa9ed872259acf55fd26640d82ab7e1f664df62636     29608 bytes      523 lines  av3-h1h2-r6-check.py
+3be5fefcbef99ff2b089217cfa19c3304c85d8755489c4cbc85d1576650426a6      9826 bytes      148 lines  aw2-new-cover-families.out
+a7137b54c3962511417ce6dba758d5b40ec5ff6f62b5e2f751584da7c0943bf3     17673 bytes      332 lines  aw2-new-cover-families.py
+e6a1a39a283487ffe7b91162e4cfb80fa8b417a085e702a25c208dca450cbfab      8562 bytes       54 lines  aw3-transfer-and-geometric.out
+e598d0d8acc5276bf52badba6b12f65cfced04ff922809370bc36d586b14df98     29095 bytes      582 lines  aw3-transfer-and-geometric.py
+b576548d48b80f20422b8369f0664a638ecaf042d62507402bdde661f208baef     52507 bytes      224 lines  ax1-d-g31mu8-I.out
+3709bcc1620e82a492f36bc5efc5866690272381d3cc41fc98b4000877399c3f    360148 bytes     1111 lines  ax1-d-g31mu8-II.1.out
+3015d4fbb7f36de300ea25133297f8671371f75a1e58a4d773ccf9d9bc96e999    108191 bytes      408 lines  ax1-d-g31mu8-II.2.out
+63dd3da0c98a32fb9df21ec354aa8844f311ce82792a033e56aabe2d06247948     49702 bytes      226 lines  ax1-d-g31mu8-II.3.out
+546302cfd696de5a64b9d8fe53029eb1b5120cec250ad8e20432f6bdf755beeb     34096 bytes      163 lines  ax1-d-g31mu8-II.4.out
+6d74565b07297ccabb2e86e1b79d3d96ef96c60d1dae14d64e1f275c073131ba     49140 bytes      232 lines  ax1-d-g31mu8-III.1.out
+be83f43ac3a0fd39bbc64761f538529c30f6867301ea8c02fe7f55ded1b76001     25865 bytes      140 lines  ax1-d-g31mu8-III.2.out
+14786da420767d7b18242492b1905c28ebcf73b99d73d6ebdf54e72813491525     51573 bytes      208 lines  ax1-d-g31mu8-III.3.out
+eaf8879909d64ce7f79ecf48f292cb4df6210fcdbf29b9a21303a3ab88d2a9c4     15614 bytes      102 lines  ax1-d-g31mu8-III.4.out
+bd743baa81abc378235a5f10cf1673d1adc5390b7360239276e49717b4dcf48f     50674 bytes      941 lines  ax1-d-g31mu8.py
+4c3084fb6b1d9a41469fbd3818e7590b2e55003a51ab59f38f391991e534fa6c      6555 bytes       81 lines  ax1-f-f4mu4.out
+80cb564d859a95342ee0c697c1e8cf8e07ba0e53feff0734157ed171335e6b8b     22208 bytes      410 lines  ax1-f-f4mu4.py
+bb8896f9120d2c1c550e953942b5de15f548598089a72601e09000fa16c2bd6f    153417 bytes      446 lines  ax1-q2-certificates.out
+4e4df778bfc5101b73b413b1bc9c634b43acd0def868aa8a365204b2a29c0582     36787 bytes      668 lines  ax1-q2-certificates.py
+eb9d0212fb36f480157dc53f5004e8c716a507fb750697013a2e8b4a2533d6dd    118813 bytes      933 lines  ax2-q2-descent-discriminants.out
+c4f95a54c912eb162a577089f350f114019db4de84828c317eb7dfccdf5033cd     65413 bytes     1195 lines  ax2-q2-descent-discriminants.py
+f736293ba8f377ccb68a97aa1a1718eda31da349c55861354924bd6b7d618b74     72079 bytes      220 lines  ay1-ax1-reimpl.out
+03d30d03d5997fda941ba3e967b9e744677b8ee1eab0dc707a74adbbe866a58f     82849 bytes     1709 lines  ay1-ax1-reimpl.py
+4654343f29a6fe995ca1fb3385b3601f8d2c5f06e8e03ba7554e971ec576de5a     26241 bytes      210 lines  ay2-ax2-reimpl.out
+ccff9fc00c6953d9b12024b11c8aa79f4a5c02b8e80fe20ed9d974d27dd4dbaa     92448 bytes     2558 lines  ay2-ax2-reimpl.py
+633908b7736e41b37b2fbe87cf9aecc56bd3e30642ba5e69315d607e094ddb31     68552 bytes      226 lines  ay3-e-we8mu8-components.out
+384ae7ee373896614c690a674c5ce9ae3fba2f4b9d1f8dd8a7a9f79bd9526fe3     55919 bytes      982 lines  ay3-e-we8mu8-components.py
+17509aa032b68c75f2ac3a67ed43b3ccce50332c1d01cd32fefc2bc3d662eae4     59844 bytes      513 lines  az1-ay3-reimpl.out
+9b81769a822a13c9ca2395b87e88c258e403d14cceed400d234eac1d0657aa5c     68520 bytes     1794 lines  az1-ay3-reimpl.py
+c8b6e13f07fae7b17e4adbcf6efe54ab5f8ff43678be62c8069a42337c48229c     42202 bytes      257 lines  az2-e2-components.out
+9a8f84a6aaeba535d1597eab5e48ca0159a364ca48fda0c2f4f18862a26cdfd5     69755 bytes     1224 lines  az2-e2-components.py
+c9ad14a17ecad25c1bd43366acfc7dff93b1bf3f078fe0031fcb5b2989879d39     39418 bytes      261 lines  ba1-az2-reimpl.out
+3a379ba68d4a36a784fc1a51dd3fecda7a7036497921e49a6879ab2a112967f4     85008 bytes     1872 lines  ba1-az2-reimpl.py
+
+== FLOATING-POINT AUDIT OF THE .py FILES (mechanical; see the header for how flags are classified) ==
+-- ak1-qi-we8-survey.py : numpy imported: no ; flags: true division '/' 4, timing call 7
+   [true division '/'] line 222: n = x[0]*x[0] + x[1]*x[1]; assert n != 0; return (x[0]/n, -x[1]/n)
+   [true division '/'] line 716: tot = add(tot, (v[0] / dg**(r-2), v[1] / dg**(r-2)))
+   [true division '/'] line 720: N = N / ORDER_G
+   [true division '/'] line 796: x = Fr(H) * (r - 2 - sum(Fr(1, cls[k]['order']) for k in kc)) / 2 + 1
+   [timing call] line 53: T0 = time.time()
+   [timing call] line 54: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+   [timing call] line 201: t = time.time()
+   [timing call] line 211: log('GAP', tag, 'done in %.1fs' % (time.time() - t))
+   [timing call] line 831: t_an = time.time()
+   [timing call] line 872: log('analysis of tuples done in %.1fs' % (time.time() - t_an))
+   [timing call] line 927: log('total %.1fs' % (time.time() - T0))
+-- ak2-qi-18pt-eightfold.py : numpy imported: no ; flags: float literal 1, true division '/' 2, float-valued random draw 1, timing call 2
+   [float literal] line 270: if rng.random() < 0.5:   # sigma_i: (g_i, g_{i+1}) -> (g_i g_{i+1} g_i^-1, g_i)
+   [true division '/'] line 53: n = nrm(x); assert n != 0; return (x[0]/n, -x[1]/n)
+   [true division '/'] line 132: f = M[i][c] / M[r][c]; M[i] = [a - f*b for a, b in zip(M[i], M[r])]
+   [float-valued random draw] line 270: if rng.random() < 0.5:   # sigma_i: (g_i, g_{i+1}) -> (g_i g_{i+1} g_i^-1, g_i)
+   [timing call] line 39: T_START = time.time()
+   [timing call] line 41: print('[%s: %.1fs]' % (label, time.time() - T_START), file=sys.stderr, flush=True)
+-- al2-qsqrt5-scout.py : numpy imported: no ; flags: true division '/' 1, timing call 2
+   [true division '/'] line 342: return fmul(fconj(x), (n0/mm_, -n1/mm_, Fr(0), Fr(0)))
+   [timing call] line 40: T_START = time.time()
+   [timing call] line 41: def stamp(label): print('[%s: %.1fs]' % (label, time.time() - T_START), file=sys.stderr, flush=True)
+-- al3-qsqrt15-scout.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 49: T0 = time.time()
+   [timing call] line 50: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- am2-q15-components.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 55: T0 = time.time()
+   [timing call] line 56: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- am3-q5-components.py : numpy imported: no ; flags: true division '/' 1, timing call 2
+   [true division '/'] line 68: return fmul(fconj(x), (n0/mm_, -n1/mm_, Fr(0), Fr(0)))
+   [timing call] line 49: T_START = time.time()
+   [timing call] line 50: def stamp(label): print('[%s: %.1fs]' % (label, time.time() - T_START), file=sys.stderr, flush=True)
+-- an3-q15-reimpl.py : numpy imported: no ; flags: true division '/' 1, timing call 2
+   [true division '/'] line 346: fm = f * (1 / f.coeffs()[-1])
+   [timing call] line 20: T_START = time.time()
+   [timing call] line 24: print("[%9.1fs] %s" % (time.time() - T_START, msg), file=sys.stderr, flush=True)
+-- an5-divisor-boundary.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 27: T0 = time.time()
+   [timing call] line 28: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- au2-g27-silent-infinitesimal.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 24: T0 = time.time()
+   [timing call] line 25: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- au3-divisor-global-obstruction.py : numpy imported: no ; flags: true division '/' 1
+   [true division '/'] line 51: v = [Fr(0)]*9; v[k] = Fr(1); v[p] = -flat[k]/flat[p]
+-- av2-g27-explicit-point.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 22: T0 = time.time()
+   [timing call] line 209: print('[time %.0fs]' % (time.time() - T0), file=sys.stderr)
+-- av3-h1h2-r6-check.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 29: T0 = time.time()
+   [timing call] line 30: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- aw2-new-cover-families.py : numpy imported: no ; flags: timing call 5
+   [timing call] line 31: T0 = time.time()
+   [timing call] line 104: print('[scan GAP: %.1fs]' % (time.time() - T0), file=sys.stderr)
+   [timing call] line 211: print('[dp: %.1fs]' % (time.time() - T0), file=sys.stderr)
+   [timing call] line 250: print('[sc: %.1fs]' % (time.time() - T0), file=sys.stderr)
+   [timing call] line 331: print('runtime %.1fs' % (time.time() - T0), file=sys.stderr)  # wall-clock to stderr so .out is byte-reproducible
+-- aw3-transfer-and-geometric.py : numpy imported: no ; flags: true division '/' 3, timing call 2
+   [true division '/'] line 46: n = nrm(x); assert n != 0; return (x[0]/n, -x[1]/n)
+   [true division '/'] line 120: f = M[i][c] / M[r][c]; M[i] = [a - f*b for a, b in zip(M[i], M[r])]
+   [true division '/'] line 449: return [[sub(ONE if i == j else Z, (lambda z: (2 * z[0] / n, 2 * z[1] / n))(mul(a[i], conj(a[j]))))
+   [timing call] line 33: T_START = time.time()
+   [timing call] line 34: def stamp(label): print('[%s: %.1fs]' % (label, time.time() - T_START), file=sys.stderr, flush=True)
+-- ax1-d-g31mu8.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 42: T0 = time.time()
+   [timing call] line 43: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- ax1-f-f4mu4.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 36: T0 = time.time()
+   [timing call] line 37: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- ax1-q2-certificates.py : numpy imported: no ; flags: timing call 2
+   [timing call] line 40: T0 = time.time()
+   [timing call] line 41: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- ax2-q2-descent-discriminants.py : numpy imported: no ; flags: true division '/' 2, timing call 2
+   [true division '/'] line 76: return smul(1 / n[0], y)
+   [true division '/'] line 260: m = int(s[0] / o)
+   [timing call] line 42: T0 = time.monotonic_ns()
+   [timing call] line 43: def stamp(label): print('[%s: %d ms]' % (label, (time.monotonic_ns() - T0) // 1000000), file=sys.stderr, flush=True)
+-- ay1-ax1-reimpl.py : numpy imported: yes ; flags: true division '/' 2, timing call 4
+   [true division '/'] line 36: return tuple(Fr(x) / n[0] for x in p)
+   [true division '/'] line 97: c = Fr(2) / vv[0]
+   [timing call] line 5: T0 = time.time()
+   [timing call] line 7: print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+   [timing call] line 1424: t_start = time.time()
+   [timing call] line 1510: return name, lines, dict(nfib=nfib, U=len(reps), ngen=ngen, ncert=ncert, nb1=nb1), time.time() - t_start
+-- ay2-ax2-reimpl.py : numpy imported: no ; flags: float literal 1, true division '/' 2, float-valued random draw 1, timing call 7
+   [float literal] line 1622: T = hurwitz(T, i, ops, inverse=rng.random() < 0.5)
+   [true division '/'] line 872: mult = val / m
+   [true division '/'] line 996: return FP(s.x / n, -s.y / n)
+   [float-valued random draw] line 1622: T = hurwitz(T, i, ops, inverse=rng.random() < 0.5)
+   [timing call] line 24: T0 = time.time()
+   [timing call] line 32: sys.stderr.write("[%7.1fs] %s\n" % (time.time() - T0, s))
+   [timing call] line 666: t0 = time.time()
+   [timing call] line 670: log("GAP %s: %.1fs" % (tag, time.time() - t0))
+   [timing call] line 2241: t0 = time.time()
+   [timing call] line 2287: log("  %s #%d.%d %.1fs" % (cf["name"], ci, wi + 1, time.time() - t0))
+   [timing call] line 2554: log("total wall time %.1fs" % (time.time() - T0))
+-- ay3-e-we8mu8-components.py : numpy imported: yes ; flags: timing call 2
+   [timing call] line 43: T0 = time.time()
+   [timing call] line 44: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- az1-ay3-reimpl.py : numpy imported: yes ; flags: true division '/' 2, timing call 2
+   [true division '/'] line 162: M[r] = [x / pv for x in M[r]]
+   [true division '/'] line 548: return fscal(1 / n[0], p)
+   [timing call] line 34: T_START = time.time()
+   [timing call] line 38: sys.stderr.write("[%8.1fs] %s\n" % (time.time() - T_START, msg))
+-- az2-e2-components.py : numpy imported: yes ; flags: timing call 2
+   [timing call] line 49: T0 = time.time()
+   [timing call] line 50: def log(*a): print('[%7.1fs]' % (time.time() - T0), *a, file=sys.stderr, flush=True)
+-- ba1-az2-reimpl.py : numpy imported: yes ; flags: true division '/' 4, numpy float op 1, timing call 5
+   [true division '/'] line 88: pv = M[c][c]; M[c] = [x / pv for x in M[c]]
+   [true division '/'] line 218: pv = M[r][c]; M[r] = [x / pv for x in M[r]]
+   [true division '/'] line 259: f = rows[i][c] / rows[rank][c]
+   [true division '/'] line 441: e.append(sum(((-1) ** (j - 1)) * e[k - j] * tr[j - 1] for j in range(1, k + 1)) / k)
+   [numpy float op] line 1472: Zs = np.linalg.matrix_power(ZC, int(s)) if s else np.eye(4, dtype=np.int64)
+   [timing call] line 31: T_START = time.time()
+   [timing call] line 37: print('[%7.1fs] %s' % (time.time() - T_START, msg), file=sys.stderr, flush=True)
+   [timing call] line 1288: rc = collections.Counter(); t0 = time.time()
+   [timing call] line 1290: if time.time() - t0 > 20:
+   [timing call] line 1291: tlog('slow pair class %d: %.1fs %s' % (int(todo[i]), time.time() - t0, sorted(rc.items())))
+
+== SUMMARY (counts of flagged lines per category) ==
+script | float literal | float() call | true division '/' | negative power | math/cmath non-integer | numpy float op | round() call | float-valued random draw | timing call | numpy
+ak1-qi-we8-survey.py | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 7 | no
+ak2-qi-18pt-eightfold.py | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 2 | no
+al2-qsqrt5-scout.py | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | no
+al3-qsqrt15-scout.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+am2-q15-components.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+am3-q5-components.py | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | no
+an3-q15-reimpl.py | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | no
+an5-divisor-boundary.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+au2-g27-silent-infinitesimal.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+au3-divisor-global-obstruction.py | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | no
+av2-g27-explicit-point.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+av3-h1h2-r6-check.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+aw2-new-cover-families.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | no
+aw3-transfer-and-geometric.py | 0 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 2 | no
+ax1-d-g31mu8.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+ax1-f-f4mu4.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+ax1-q2-certificates.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | no
+ax2-q2-descent-discriminants.py | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 | no
+ay1-ax1-reimpl.py | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 4 | yes
+ay2-ax2-reimpl.py | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 7 | no
+ay3-e-we8mu8-components.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | yes
+az1-ay3-reimpl.py | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 2 | yes
+az2-e2-components.py | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | yes
+ba1-az2-reimpl.py | 0 | 0 | 4 | 0 | 0 | 1 | 0 | 0 | 5 | yes
+
+every .out file belongs to a listed script, and every listed script has a committed .out file: True
+ALL ASSERTIONS PASSED
