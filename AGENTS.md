@@ -28,4 +28,5 @@ Guidance for agents working in this repository: an open-ended research investiga
 ## Workflow
 - Use subagents for independent proofs and separate adversarial review; reviewers must not adopt the author's conclusions.
 - Reports in English; user-facing summaries may be bilingual if requested.
+- The repository is public under CC BY 4.0 (`LICENSE`, `README.md`). Never write absolute local paths, user or host names, or secrets into tracked files, blind packets or reviewer instructions; use repository-relative paths. Release record: `research/state/public-release.md`.
 - Do not build software infrastructure; ordinary Markdown/JSON files only.
